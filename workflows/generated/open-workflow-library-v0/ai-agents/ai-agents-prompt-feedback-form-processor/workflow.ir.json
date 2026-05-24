@@ -1,0 +1,130 @@
+{
+  "id": "9242ec9e-91e8-5e5d-b814-ae41fd28a912",
+  "name": "Prompt Feedback Form Processor (Template)",
+  "description": "Prompt Feedback Form Processor: a reusable AI agent operations template that receive an action request via webhook and apply the action, confirm, and respond with applied status.",
+  "frameworkSource": "generated",
+  "goal": "Receive an action request via webhook",
+  "trigger": {
+    "kind": "webhook",
+    "config": {}
+  },
+  "steps": [
+    {
+      "id": "trigger",
+      "kind": "source",
+      "name": "Action Webhook",
+      "frameworkNodeType": "n8n-nodes-base.webhook",
+      "params": {},
+      "next": [
+        "idempotency"
+      ]
+    },
+    {
+      "id": "idempotency",
+      "kind": "code",
+      "name": "Compute Idempotency Key",
+      "frameworkNodeType": "n8n-nodes-base.code",
+      "params": {},
+      "next": [
+        "check"
+      ]
+    },
+    {
+      "id": "check",
+      "kind": "branch",
+      "name": "Already Processed",
+      "frameworkNodeType": "n8n-nodes-base.if",
+      "params": {},
+      "next": [
+        "dup",
+        "apply"
+      ]
+    },
+    {
+      "id": "dup",
+      "kind": "respond",
+      "name": "Respond Duplicate",
+      "frameworkNodeType": "n8n-nodes-base.respondToWebhook",
+      "params": {},
+      "next": []
+    },
+    {
+      "id": "apply",
+      "kind": "http",
+      "name": "Apply Action",
+      "frameworkNodeType": "n8n-nodes-base.httpRequest",
+      "params": {},
+      "next": [
+        "confirm"
+      ]
+    },
+    {
+      "id": "confirm",
+      "kind": "http",
+      "name": "Confirm Action",
+      "frameworkNodeType": "n8n-nodes-base.httpRequest",
+      "params": {},
+      "next": [
+        "respond_ok"
+      ]
+    },
+    {
+      "id": "respond_ok",
+      "kind": "respond",
+      "name": "Respond Applied",
+      "frameworkNodeType": "n8n-nodes-base.respondToWebhook",
+      "params": {},
+      "next": []
+    }
+  ],
+  "integrations": [
+    "http",
+    "inline-code",
+    "llm-service",
+    "warehouse",
+    "webhook"
+  ],
+  "credentialsRequired": [
+    {
+      "name": "generic_http_credentials",
+      "kind": "apiKey",
+      "service": "llm-service"
+    },
+    {
+      "name": "generic_http_credentials",
+      "kind": "apiKey",
+      "service": "warehouse"
+    }
+  ],
+  "inputs": [
+    {
+      "name": "payload",
+      "type": "object",
+      "required": true,
+      "description": "Workflow input payload. Shape depends on trigger and pattern."
+    }
+  ],
+  "outputs": [
+    {
+      "name": "result",
+      "type": "object",
+      "description": "Final status object produced by the workflow."
+    }
+  ],
+  "risks": [
+    "risk-level:high",
+    "uses-placeholder-credentials",
+    "not-production-tested"
+  ],
+  "tags": [
+    "category:ai-agents",
+    "pattern:webhook-idempotent-action",
+    "expansion-pack-v0",
+    "generated"
+  ],
+  "sourceWorkflowPath": "workflows/generated/open-workflow-library-v0/ai-agents/ai-agents-prompt-feedback-form-processor/workflow.json",
+  "generationStatus": "generated",
+  "validationStatus": "unvalidated",
+  "createdAt": "2026-05-24T00:00:00Z",
+  "updatedAt": "2026-05-24T00:00:00Z"
+}

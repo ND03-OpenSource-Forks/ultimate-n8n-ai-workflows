@@ -96,7 +96,7 @@
           "parameters": [
             {
               "name": "Authorization",
-              "value": "=Bearer YOUR_PRODUCT_HUNT_API_KEY"
+              "value": "=Bearer YOUR_BEARER_TOKEN"
             },
             {
               "name": "User-Agent",

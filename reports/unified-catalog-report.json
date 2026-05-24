@@ -1,0 +1,832 @@
+{
+  "generatedAt": "2026-05-24T10:35:11Z",
+  "sources": {
+    "main": "catalog/workflows.index.json",
+    "generated": "catalog/generated-workflows.index.json",
+    "mainCount": 3181,
+    "generatedCount": 420,
+    "duplicatesSkipped": 420
+  },
+  "summary": {
+    "count": 3181,
+    "origins": {
+      "generated-pack": 420,
+      "existing-library": 2761
+    },
+    "frameworks": {
+      "n8n": 3181
+    },
+    "topCategories": {
+      "ai-agents": 1288,
+      "automation": 942,
+      "workflows": 296,
+      "data-integration": 75,
+      "New Workflow": 55,
+      "communication": 41,
+      "document-processing": 30,
+      "data-transformation": 24,
+      "legal-admin": 20,
+      "finance-admin": 20,
+      "api-webhooks": 20,
+      "it-ops-security": 20,
+      "saas-ops": 20,
+      "customer-success": 20,
+      "internal-tools": 20
+    },
+    "risks": {
+      "high": 233,
+      "medium": 1311,
+      "low": 1637
+    },
+    "reviewStatus": {
+      "review-suggested": 381,
+      "ok-for-import": 2800
+    },
+    "triggers": {
+      "webhook": 593,
+      "manual": 1163,
+      "email": 32,
+      "cron": 569,
+      "unknown": 808,
+      "interval": 16
+    },
+    "qualityScore": {
+      "min": 64,
+      "max": 92,
+      "avg": 86.05,
+      "below60": 0,
+      "below80": 381
+    }
+  },
+  "previewLowestQuality": [
+    {
+      "id": "f2339d41-c7c3-5692-8bca-8944471c5099",
+      "title": "Client Intake Form Processor (Template)",
+      "category": "legal-admin",
+      "origin": "generated-pack",
+      "qualityScore": 64,
+      "reviewStatus": "review-suggested",
+      "qualityFlags": [
+        "risk-level-high",
+        "inline-code-node",
+        "webhook-trigger",
+        "missing-safety-note-regulated",
+        "not-behaviorally-validated"
+      ],
+      "sourcePath": "workflows/generated/open-workflow-library-v0/legal-admin/legal-admin-client-intake-form-processor/workflow.json"
+    },
+    {
+      "id": "5d054596-0077-57a8-9618-2908c06fc2bf",
+      "title": "Closed Account Archival (Template)",
+      "category": "finance-admin",
+      "origin": "generated-pack",
+      "qualityScore": 64,
+      "reviewStatus": "review-suggested",
+      "qualityFlags": [
+        "risk-level-high",
+        "inline-code-node",
+        "webhook-trigger",
+        "missing-safety-note-regulated",
+        "not-behaviorally-validated"
+      ],
+      "sourcePath": "workflows/generated/open-workflow-library-v0/finance-admin/finance-admin-closed-account-archival/workflow.json"
+    },
+    {
+      "id": "e791df51-93bc-5d32-a223-50c8d9b598b6",
+      "title": "Closed Matter Archival (Template)",
+      "category": "legal-admin",
+      "origin": "generated-pack",
+      "qualityScore": 64,
+      "reviewStatus": "review-suggested",
+      "qualityFlags": [
+        "risk-level-high",
+        "inline-code-node",
+        "webhook-trigger",
+        "missing-safety-note-regulated",
+        "not-behaviorally-validated"
+      ],
+      "sourcePath": "workflows/generated/open-workflow-library-v0/legal-admin/legal-admin-closed-matter-archival/workflow.json"
+    },
+    {
+      "id": "4f35059a-1573-587f-bad9-ae4ab929d291",
+      "title": "Contract Sync To Spreadsheet (Template)",
+      "category": "legal-admin",
+      "origin": "generated-pack",
+      "qualityScore": 64,
+      "reviewStatus": "review-suggested",
+      "qualityFlags": [
+        "risk-level-high",
+        "inline-code-node",
+        "webhook-trigger",
+        "missing-safety-note-regulated",
+        "not-behaviorally-validated"
+      ],
+      "sourcePath": "workflows/generated/open-workflow-library-v0/legal-admin/legal-admin-contract-sync-to-spreadsheet/workflow.json"
+    },
+    {
+      "id": "e42bed54-b3e8-53c9-ab0e-a7aed74fe6a7",
+      "title": "Expense Category Auto-Tagger (Template)",
+      "category": "finance-admin",
+      "origin": "generated-pack",
+      "qualityScore": 64,
+      "reviewStatus": "review-suggested",
+      "qualityFlags": [
+        "risk-level-high",
+        "inline-code-node",
+        "webhook-trigger",
+        "missing-safety-note-regulated",
+        "not-behaviorally-validated"
+      ],
+      "sourcePath": "workflows/generated/open-workflow-library-v0/finance-admin/finance-admin-expense-category-auto-tagger/workflow.json"
+    },
+    {
+      "id": "581ef7dc-e897-54da-a68e-e261704e1063",
+      "title": "Matter Area Auto-Tagger (Template)",
+      "category": "legal-admin",
+      "origin": "generated-pack",
+      "qualityScore": 64,
+      "reviewStatus": "review-suggested",
+      "qualityFlags": [
+        "risk-level-high",
+        "inline-code-node",
+        "webhook-trigger",
+        "missing-safety-note-regulated",
+        "not-behaviorally-validated"
+      ],
+      "sourcePath": "workflows/generated/open-workflow-library-v0/legal-admin/legal-admin-matter-area-auto-tagger/workflow.json"
+    },
+    {
+      "id": "968dfaca-4e04-500d-b3d2-e8db1b4a1427",
+      "title": "Transactions Sync To Warehouse (Template)",
+      "category": "finance-admin",
+      "origin": "generated-pack",
+      "qualityScore": 64,
+      "reviewStatus": "review-suggested",
+      "qualityFlags": [
+        "risk-level-high",
+        "inline-code-node",
+        "webhook-trigger",
+        "missing-safety-note-regulated",
+        "not-behaviorally-validated"
+      ],
+      "sourcePath": "workflows/generated/open-workflow-library-v0/finance-admin/finance-admin-transactions-sync-to-warehouse/workflow.json"
+    },
+    {
+      "id": "512a6400-a2af-57fd-b923-1405f7c21c74",
+      "title": "Vendor Form Processor (Template)",
+      "category": "finance-admin",
+      "origin": "generated-pack",
+      "qualityScore": 64,
+      "reviewStatus": "review-suggested",
+      "qualityFlags": [
+        "risk-level-high",
+        "inline-code-node",
+        "webhook-trigger",
+        "missing-safety-note-regulated",
+        "not-behaviorally-validated"
+      ],
+      "sourcePath": "workflows/generated/open-workflow-library-v0/finance-admin/finance-admin-vendor-form-processor/workflow.json"
+    },
+    {
+      "id": "1354_HTTP_Respondtowebhook_Automate_Webhook-5840185edf",
+      "title": "Bitrix24 Chatbot Application Workflow example with Webhook Integration",
+      "category": "workflows",
+      "origin": "existing-library",
+      "qualityScore": 66,
+      "reviewStatus": "review-suggested",
+      "qualityFlags": [
+        "missing-description",
+        "non-standard-category",
+        "risk-level-high",
+        "inline-code-node",
+        "webhook-trigger"
+      ],
+      "sourcePath": "workflows/1354_HTTP_Respondtowebhook_Automate_Webhook.json"
+    },
+    {
+      "id": "1355_Splitout_Webhook_Automate_Webhook-94e0513b9f",
+      "title": "Bitrix24 Open Chanel RAG Chatbot Application Workflow example with Webhook Integration",
+      "category": "workflows",
+      "origin": "existing-library",
+      "qualityScore": 66,
+      "reviewStatus": "review-suggested",
+      "qualityFlags": [
+        "missing-description",
+        "non-standard-category",
+        "risk-level-high",
+        "inline-code-node",
+        "webhook-trigger"
+      ],
+      "sourcePath": "workflows/1355_Splitout_Webhook_Automate_Webhook.json"
+    },
+    {
+      "id": "1356_Code_Webhook_Import_Webhook-d0a4eb40a8",
+      "title": "Bitrix24 Task Form Widget Application Workflow example with Webhook Integration",
+      "category": "workflows",
+      "origin": "existing-library",
+      "qualityScore": 66,
+      "reviewStatus": "review-suggested",
+      "qualityFlags": [
+        "missing-description",
+        "non-standard-category",
+        "risk-level-high",
+        "inline-code-node",
+        "webhook-trigger"
+      ],
+      "sourcePath": "workflows/1356_Code_Webhook_Import_Webhook.json"
+    },
+    {
+      "id": "1257_Code_Webhook_Automation_Webhook-34d45fc9e3",
+      "title": "Code Webhook Automation Webhook",
+      "category": "workflows",
+      "origin": "existing-library",
+      "qualityScore": 66,
+      "reviewStatus": "review-suggested",
+      "qualityFlags": [
+        "missing-description",
+        "non-standard-category",
+        "risk-level-high",
+        "inline-code-node",
+        "webhook-trigger"
+      ],
+      "sourcePath": "workflows/1257_Code_Webhook_Automation_Webhook.json"
+    },
+    {
+      "id": "1299_Code_Webhook_Automation_Webhook-2475a1850e",
+      "title": "Code Webhook Automation Webhook",
+      "category": "workflows",
+      "origin": "existing-library",
+      "qualityScore": 66,
+      "reviewStatus": "review-suggested",
+      "qualityFlags": [
+        "missing-description",
+        "non-standard-category",
+        "risk-level-high",
+        "inline-code-node",
+        "webhook-trigger"
+      ],
+      "sourcePath": "workflows/1299_Code_Webhook_Automation_Webhook.json"
+    },
+    {
+      "id": "1366_Wait_Code_Automation_Webhook-15dfc99d76",
+      "title": "OpenAI Assistant for Hubspot Chat",
+      "category": "workflows",
+      "origin": "existing-library",
+      "qualityScore": 66,
+      "reviewStatus": "review-suggested",
+      "qualityFlags": [
+        "missing-description",
+        "non-standard-category",
+        "risk-level-high",
+        "inline-code-node",
+        "webhook-trigger"
+      ],
+      "sourcePath": "workflows/1366_Wait_Code_Automation_Webhook.json"
+    },
+    {
+      "id": "1258_Splitout_Code_Automation_Webhook-395d7cce35",
+      "title": "Splitout Code Automation Webhook",
+      "category": "workflows",
+      "origin": "existing-library",
+      "qualityScore": 66,
+      "reviewStatus": "review-suggested",
+      "qualityFlags": [
+        "missing-description",
+        "non-standard-category",
+        "risk-level-high",
+        "inline-code-node",
+        "webhook-trigger"
+      ],
+      "sourcePath": "workflows/1258_Splitout_Code_Automation_Webhook.json"
+    },
+    {
+      "id": "1283_Splitout_Webhook_Automation_Webhook-43b3d41a12",
+      "title": "Splitout Webhook Automation Webhook",
+      "category": "workflows",
+      "origin": "existing-library",
+      "qualityScore": 66,
+      "reviewStatus": "review-suggested",
+      "qualityFlags": [
+        "missing-description",
+        "non-standard-category",
+        "risk-level-high",
+        "inline-code-node",
+        "webhook-trigger"
+      ],
+      "sourcePath": "workflows/1283_Splitout_Webhook_Automation_Webhook.json"
+    },
+    {
+      "id": "1274_Webhook_Code_Automate_Webhook-39735f5741",
+      "title": "Webhook Code Automate Webhook",
+      "category": "workflows",
+      "origin": "existing-library",
+      "qualityScore": 66,
+      "reviewStatus": "review-suggested",
+      "qualityFlags": [
+        "missing-description",
+        "non-standard-category",
+        "risk-level-high",
+        "inline-code-node",
+        "webhook-trigger"
+      ],
+      "sourcePath": "workflows/1274_Webhook_Code_Automate_Webhook.json"
+    },
+    {
+      "id": "workflow-cb441c1c9d",
+      "title": "workflow",
+      "category": "New Workflow",
+      "origin": "existing-library",
+      "qualityScore": 66,
+      "reviewStatus": "review-suggested",
+      "qualityFlags": [
+        "missing-description",
+        "non-standard-category",
+        "risk-level-high",
+        "inline-code-node",
+        "webhook-trigger"
+      ],
+      "sourcePath": "New Workflow/1093-build-a-self-hosted-url-shortener-with-a-dashboard/workflow.json"
+    },
+    {
+      "id": "1185_Telegram_Wait_Automate_Webhook-edee724532",
+      "title": "\ud83e\udd16 AI Powered RAG Chatbot for Your Docs + Google Drive + Gemini + Qdrant",
+      "category": "workflows",
+      "origin": "existing-library",
+      "qualityScore": 66,
+      "reviewStatus": "review-suggested",
+      "qualityFlags": [
+        "missing-description",
+        "non-standard-category",
+        "risk-level-high",
+        "inline-code-node",
+        "webhook-trigger"
+      ],
+      "sourcePath": "workflows/1185_Telegram_Wait_Automate_Webhook.json"
+    },
+    {
+      "id": "1789_Code_Webhook_Automate_Webhook-52405f8950",
+      "title": "(G) LineChatBot + Google Sheets (as a memory)",
+      "category": "automation",
+      "origin": "existing-library",
+      "qualityScore": 70,
+      "reviewStatus": "review-suggested",
+      "qualityFlags": [
+        "missing-description",
+        "risk-level-high",
+        "inline-code-node",
+        "webhook-trigger"
+      ],
+      "sourcePath": "automation/1789_Code_Webhook_Automate_Webhook.json"
+    },
+    {
+      "id": "1504_Stopanderror_Code_Automation_Webhook-b3ff00db1e",
+      "title": "2. Refresh Pipedrive tokens",
+      "category": "automation",
+      "origin": "existing-library",
+      "qualityScore": 70,
+      "reviewStatus": "review-suggested",
+      "qualityFlags": [
+        "missing-description",
+        "risk-level-high",
+        "inline-code-node",
+        "webhook-trigger"
+      ],
+      "sourcePath": "automation/1504_Stopanderror_Code_Automation_Webhook.json"
+    },
+    {
+      "id": "AI-Powered-RAG-Chatbot-for-Your-Docs-Google-Driv-366a8b54ae",
+      "title": "AI Powered RAG Chatbot for Your Docs + Google Drive + Gemini + Qdrant",
+      "category": "automation",
+      "origin": "existing-library",
+      "qualityScore": 70,
+      "reviewStatus": "review-suggested",
+      "qualityFlags": [
+        "missing-description",
+        "risk-level-high",
+        "inline-code-node",
+        "webhook-trigger"
+      ],
+      "sourcePath": "automation/AI Powered RAG Chatbot for Your Docs + Google Drive + Gemini + Qdrant.json"
+    },
+    {
+      "id": "AI-Powered-YouTube-Video-Summarization-Analysis-f79cd6e8af",
+      "title": "AI Powered YouTube Video Summarization & Analysis",
+      "category": "automation",
+      "origin": "existing-library",
+      "qualityScore": 70,
+      "reviewStatus": "review-suggested",
+      "qualityFlags": [
+        "missing-description",
+        "risk-level-high",
+        "inline-code-node",
+        "webhook-trigger"
+      ],
+      "sourcePath": "automation/AI-Powered YouTube Video Summarization & Analysis.json"
+    },
+    {
+      "id": "1930_Splitout_Code_Automate_Webhook-87e66bf7a6",
+      "title": "AI powered SEO Keyword Research Automation - The vibe Marketer",
+      "category": "automation",
+      "origin": "existing-library",
+      "qualityScore": 70,
+      "reviewStatus": "review-suggested",
+      "qualityFlags": [
+        "missing-description",
+        "risk-level-high",
+        "inline-code-node",
+        "webhook-trigger"
+      ],
+      "sourcePath": "automation/1930_Splitout_Code_Automate_Webhook.json"
+    },
+    {
+      "id": "1898_Splitout_Code_Automation_Webhook-ad314d5024",
+      "title": "Amazon keywords",
+      "category": "automation",
+      "origin": "existing-library",
+      "qualityScore": 70,
+      "reviewStatus": "review-suggested",
+      "qualityFlags": [
+        "missing-description",
+        "risk-level-high",
+        "inline-code-node",
+        "webhook-trigger"
+      ],
+      "sourcePath": "automation/1898_Splitout_Code_Automation_Webhook.json"
+    },
+    {
+      "id": "0946_Code_Webhook_Send_Webhook-f08bd8f4fd",
+      "title": "Analyze_email_headers_for_IPs_and_spoofing__3",
+      "category": "ai-agents",
+      "origin": "existing-library",
+      "qualityScore": 70,
+      "reviewStatus": "review-suggested",
+      "qualityFlags": [
+        "missing-description",
+        "risk-level-high",
+        "inline-code-node",
+        "webhook-trigger"
+      ],
+      "sourcePath": "workflows/ai-agents/0946_Code_Webhook_Send_Webhook.json"
+    },
+    {
+      "id": "2008_Code_Webhook_Automate_Webhook-36d1e96135",
+      "title": "Automated Work Attendance with Location Triggers",
+      "category": "automation",
+      "origin": "existing-library",
+      "qualityScore": 70,
+      "reviewStatus": "review-suggested",
+      "qualityFlags": [
+        "missing-description",
+        "risk-level-high",
+        "inline-code-node",
+        "webhook-trigger"
+      ],
+      "sourcePath": "automation/2008_Code_Webhook_Automate_Webhook.json"
+    },
+    {
+      "id": "1722_Webhook_Code_Automation_Webhook-e885e4433d",
+      "title": "Basic PDF Digital Sign Service",
+      "category": "automation",
+      "origin": "existing-library",
+      "qualityScore": 70,
+      "reviewStatus": "review-suggested",
+      "qualityFlags": [
+        "missing-description",
+        "risk-level-high",
+        "inline-code-node",
+        "webhook-trigger"
+      ],
+      "sourcePath": "automation/1722_Webhook_Code_Automation_Webhook.json"
+    },
+    {
+      "id": "0910_Bitly_Datetime_Update_Webhook-028fc63ef3",
+      "title": "Bitly Datetime Update Webhook",
+      "category": "ai-agents",
+      "origin": "existing-library",
+      "qualityScore": 70,
+      "reviewStatus": "review-suggested",
+      "qualityFlags": [
+        "missing-description",
+        "risk-level-high",
+        "inline-code-node",
+        "webhook-trigger"
+      ],
+      "sourcePath": "workflows/ai-agents/0910_Bitly_Datetime_Update_Webhook.json"
+    },
+    {
+      "id": "1827_HTTP_Respondtowebhook_Automate_Webhook-658d0e7b69",
+      "title": "Bitrix24 Chatbot Application Workflow example with Webhook Integration",
+      "category": "automation",
+      "origin": "existing-library",
+      "qualityScore": 70,
+      "reviewStatus": "review-suggested",
+      "qualityFlags": [
+        "missing-description",
+        "risk-level-high",
+        "inline-code-node",
+        "webhook-trigger"
+      ],
+      "sourcePath": "automation/1827_HTTP_Respondtowebhook_Automate_Webhook.json"
+    },
+    {
+      "id": "1862_Code_Respondtowebhook_Automation_Webhook-9eded21762",
+      "title": "Calculate the Centroid of a Set of Vectors",
+      "category": "automation",
+      "origin": "existing-library",
+      "qualityScore": 70,
+      "reviewStatus": "review-suggested",
+      "qualityFlags": [
+        "missing-description",
+        "risk-level-high",
+        "inline-code-node",
+        "webhook-trigger"
+      ],
+      "sourcePath": "automation/1862_Code_Respondtowebhook_Automation_Webhook.json"
+    },
+    {
+      "id": "0935_HTTP_GoogleSheets_Sync_Webhook-d3d2a75859",
+      "title": "Clockify to Syncro",
+      "category": "ai-agents",
+      "origin": "existing-library",
+      "qualityScore": 70,
+      "reviewStatus": "review-suggested",
+      "qualityFlags": [
+        "missing-description",
+        "risk-level-high",
+        "inline-code-node",
+        "webhook-trigger"
+      ],
+      "sourcePath": "workflows/ai-agents/0935_HTTP_GoogleSheets_Sync_Webhook.json"
+    },
+    {
+      "id": "0924_Code_Respondtowebhook_Process_Webhook-26cc18ad33",
+      "title": "Code Respondtowebhook Process Webhook",
+      "category": "ai-agents",
+      "origin": "existing-library",
+      "qualityScore": 70,
+      "reviewStatus": "review-suggested",
+      "qualityFlags": [
+        "missing-description",
+        "risk-level-high",
+        "inline-code-node",
+        "webhook-trigger"
+      ],
+      "sourcePath": "workflows/ai-agents/0924_Code_Respondtowebhook_Process_Webhook.json"
+    },
+    {
+      "id": "0373_Code_Webhook_Automation_Webhook-ba90f87249",
+      "title": "Code Webhook Automation Webhook",
+      "category": "ai-agents",
+      "origin": "existing-library",
+      "qualityScore": 70,
+      "reviewStatus": "review-suggested",
+      "qualityFlags": [
+        "missing-description",
+        "risk-level-high",
+        "inline-code-node",
+        "webhook-trigger"
+      ],
+      "sourcePath": "workflows/ai-agents/0373_Code_Webhook_Automation_Webhook.json"
+    },
+    {
+      "id": "0630_Code_Webhook_Create_Scheduled-516bc7e39e",
+      "title": "Code Webhook Create Scheduled",
+      "category": "ai-agents",
+      "origin": "existing-library",
+      "qualityScore": 70,
+      "reviewStatus": "review-suggested",
+      "qualityFlags": [
+        "missing-description",
+        "risk-level-high",
+        "inline-code-node",
+        "webhook-trigger"
+      ],
+      "sourcePath": "workflows/ai-agents/0630_Code_Webhook_Create_Scheduled.json"
+    },
+    {
+      "id": "0273_Code_Webhook_Create_Webhook-e3f4f2095b",
+      "title": "Code Webhook Create Webhook",
+      "category": "ai-agents",
+      "origin": "existing-library",
+      "qualityScore": 70,
+      "reviewStatus": "review-suggested",
+      "qualityFlags": [
+        "missing-description",
+        "risk-level-high",
+        "inline-code-node",
+        "webhook-trigger"
+      ],
+      "sourcePath": "workflows/ai-agents/0273_Code_Webhook_Create_Webhook.json"
+    },
+    {
+      "id": "0296_Code_Webhook_Create_Webhook-0053f945af",
+      "title": "Code Webhook Create Webhook",
+      "category": "ai-agents",
+      "origin": "existing-library",
+      "qualityScore": 70,
+      "reviewStatus": "review-suggested",
+      "qualityFlags": [
+        "missing-description",
+        "risk-level-high",
+        "inline-code-node",
+        "webhook-trigger"
+      ],
+      "sourcePath": "workflows/ai-agents/0296_Code_Webhook_Create_Webhook.json"
+    },
+    {
+      "id": "0299_Code_Webhook_Create_Webhook-e41e63e48e",
+      "title": "Code Webhook Create Webhook",
+      "category": "ai-agents",
+      "origin": "existing-library",
+      "qualityScore": 70,
+      "reviewStatus": "review-suggested",
+      "qualityFlags": [
+        "missing-description",
+        "risk-level-high",
+        "inline-code-node",
+        "webhook-trigger"
+      ],
+      "sourcePath": "workflows/ai-agents/0299_Code_Webhook_Create_Webhook.json"
+    },
+    {
+      "id": "0548_Code_Webhook_Create_Webhook-555708d006",
+      "title": "Code Webhook Create Webhook",
+      "category": "ai-agents",
+      "origin": "existing-library",
+      "qualityScore": 70,
+      "reviewStatus": "review-suggested",
+      "qualityFlags": [
+        "missing-description",
+        "risk-level-high",
+        "inline-code-node",
+        "webhook-trigger"
+      ],
+      "sourcePath": "workflows/ai-agents/0548_Code_Webhook_Create_Webhook.json"
+    },
+    {
+      "id": "0669_Code_Webhook_Create_Webhook-6158ea4e97",
+      "title": "Code Webhook Create Webhook",
+      "category": "ai-agents",
+      "origin": "existing-library",
+      "qualityScore": 70,
+      "reviewStatus": "review-suggested",
+      "qualityFlags": [
+        "missing-description",
+        "risk-level-high",
+        "inline-code-node",
+        "webhook-trigger"
+      ],
+      "sourcePath": "workflows/ai-agents/0669_Code_Webhook_Create_Webhook.json"
+    },
+    {
+      "id": "0693_Code_Webhook_Create_Webhook-02d7095805",
+      "title": "Code Webhook Create Webhook",
+      "category": "ai-agents",
+      "origin": "existing-library",
+      "qualityScore": 70,
+      "reviewStatus": "review-suggested",
+      "qualityFlags": [
+        "missing-description",
+        "risk-level-high",
+        "inline-code-node",
+        "webhook-trigger"
+      ],
+      "sourcePath": "workflows/ai-agents/0693_Code_Webhook_Create_Webhook.json"
+    },
+    {
+      "id": "0696_Code_Webhook_Create_Webhook-82e1b43dee",
+      "title": "Code Webhook Create Webhook",
+      "category": "ai-agents",
+      "origin": "existing-library",
+      "qualityScore": 70,
+      "reviewStatus": "review-suggested",
+      "qualityFlags": [
+        "missing-description",
+        "risk-level-high",
+        "inline-code-node",
+        "webhook-trigger"
+      ],
+      "sourcePath": "workflows/ai-agents/0696_Code_Webhook_Create_Webhook.json"
+    },
+    {
+      "id": "0922_Code_Webhook_Create_Webhook-7b4ced087a",
+      "title": "Code Webhook Create Webhook",
+      "category": "ai-agents",
+      "origin": "existing-library",
+      "qualityScore": 70,
+      "reviewStatus": "review-suggested",
+      "qualityFlags": [
+        "missing-description",
+        "risk-level-high",
+        "inline-code-node",
+        "webhook-trigger"
+      ],
+      "sourcePath": "workflows/ai-agents/0922_Code_Webhook_Create_Webhook.json"
+    },
+    {
+      "id": "0926_Code_Webhook_Create_Webhook-525a12b6bc",
+      "title": "Code Webhook Create Webhook",
+      "category": "ai-agents",
+      "origin": "existing-library",
+      "qualityScore": 70,
+      "reviewStatus": "review-suggested",
+      "qualityFlags": [
+        "missing-description",
+        "risk-level-high",
+        "inline-code-node",
+        "webhook-trigger"
+      ],
+      "sourcePath": "workflows/ai-agents/0926_Code_Webhook_Create_Webhook.json"
+    },
+    {
+      "id": "0491_Code_Webhook_Monitor_Webhook-fadaaaa375",
+      "title": "Code Webhook Monitor Webhook",
+      "category": "ai-agents",
+      "origin": "existing-library",
+      "qualityScore": 70,
+      "reviewStatus": "review-suggested",
+      "qualityFlags": [
+        "missing-description",
+        "risk-level-high",
+        "inline-code-node",
+        "webhook-trigger"
+      ],
+      "sourcePath": "workflows/ai-agents/0491_Code_Webhook_Monitor_Webhook.json"
+    },
+    {
+      "id": "1653_Code_Webhook_Send_Webhook-227a602564",
+      "title": "Code Webhook Send Webhook",
+      "category": "automation",
+      "origin": "existing-library",
+      "qualityScore": 70,
+      "reviewStatus": "review-suggested",
+      "qualityFlags": [
+        "missing-description",
+        "risk-level-high",
+        "inline-code-node",
+        "webhook-trigger"
+      ],
+      "sourcePath": "automation/1653_Code_Webhook_Send_Webhook.json"
+    },
+    {
+      "id": "0571_Code_Webhook_Send_Webhook-d1c3f13e7d",
+      "title": "Code Webhook Send Webhook",
+      "category": "ai-agents",
+      "origin": "existing-library",
+      "qualityScore": 70,
+      "reviewStatus": "review-suggested",
+      "qualityFlags": [
+        "missing-description",
+        "risk-level-high",
+        "inline-code-node",
+        "webhook-trigger"
+      ],
+      "sourcePath": "workflows/ai-agents/0571_Code_Webhook_Send_Webhook.json"
+    },
+    {
+      "id": "0686_Code_Webhook_Update_Webhook-a4d7ac58c6",
+      "title": "Code Webhook Update Webhook",
+      "category": "ai-agents",
+      "origin": "existing-library",
+      "qualityScore": 70,
+      "reviewStatus": "review-suggested",
+      "qualityFlags": [
+        "missing-description",
+        "risk-level-high",
+        "inline-code-node",
+        "webhook-trigger"
+      ],
+      "sourcePath": "workflows/ai-agents/0686_Code_Webhook_Update_Webhook.json"
+    },
+    {
+      "id": "1725_HTTP_Code_Process_Webhook-5e4d2c1a5b",
+      "title": "Convert Parquet, Avro, ORC & Feather via ParquetReader to JSON",
+      "category": "automation",
+      "origin": "existing-library",
+      "qualityScore": 70,
+      "reviewStatus": "review-suggested",
+      "qualityFlags": [
+        "missing-description",
+        "risk-level-high",
+        "inline-code-node",
+        "webhook-trigger"
+      ],
+      "sourcePath": "automation/1725_HTTP_Code_Process_Webhook.json"
+    },
+    {
+      "id": "0042_Crypto_Airtable_Update_Webhook-70e5cf3426",
+      "title": "Crypto Airtable Update Webhook",
+      "category": "ai-agents",
+      "origin": "existing-library",
+      "qualityScore": 70,
+      "reviewStatus": "review-suggested",
+      "qualityFlags": [
+        "missing-description",
+        "risk-level-high",
+        "inline-code-node",
+        "webhook-trigger"
+      ],
+      "sourcePath": "workflows/ai-agents/0042_Crypto_Airtable_Update_Webhook.json"
+    }
+  ]
+}

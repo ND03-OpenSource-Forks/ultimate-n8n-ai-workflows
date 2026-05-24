@@ -1,0 +1,105 @@
+name: Workflow submission
+description: Propose adding a workflow file to this repository.
+title: "[workflow] "
+labels:
+  - workflow-submission
+  - needs-triage
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Workflow submissions must pass the project's audit cleanly and
+        carry no real credentials. Review
+        [`CONTRIBUTING.md`](../CONTRIBUTING.md) before opening this issue.
+  - type: input
+    id: title
+    attributes:
+      label: Workflow title
+      placeholder: e.g. "Lead intake with HubSpot enrichment"
+    validations:
+      required: true
+  - type: dropdown
+    id: framework
+    attributes:
+      label: Framework
+      options:
+        - n8n
+        - dify
+        - langgraph
+        - node-red
+        - make
+        - zapier
+        - pipedream
+        - airflow
+        - temporal
+        - other / unknown
+    validations:
+      required: true
+  - type: input
+    id: category
+    attributes:
+      label: Category
+      description: e.g. sales, customer-support, homecare-admin, finance-admin, devops, etc.
+    validations:
+      required: true
+  - type: dropdown
+    id: risk
+    attributes:
+      label: Risk level (operator-declared)
+      options:
+        - low
+        - medium
+        - high
+        - regulated-domain (healthcare / homecare / legal / finance / security)
+    validations:
+      required: true
+  - type: textarea
+    id: integrations
+    attributes:
+      label: Required integrations
+      description: List by symbolic service name only. Do not paste credentials.
+      placeholder: |
+        - hubspot (API key)
+        - slack (OAuth)
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: Workflow summary
+      description: What does the workflow do? What is its trigger? What is its output?
+    validations:
+      required: true
+  - type: textarea
+    id: behavioural_testing
+    attributes:
+      label: Behavioural testing status
+      description: Have you imported and executed this workflow in n8n (or the relevant framework)? If yes, briefly describe the test environment and outcome. If no, say so.
+      placeholder: |
+        - Imported into: <n8n version / sandbox>
+        - Triggered with: <synthetic payload>
+        - Result: <observed behaviour>
+        OR
+        - Not behaviourally tested.
+    validations:
+      required: true
+  - type: textarea
+    id: safety
+    attributes:
+      label: Safety notes (required for regulated domains)
+      description: For healthcare, homecare, legal, finance, or security workflows, describe the admin-only scope and any compliance considerations the operator must handle.
+    validations:
+      required: false
+  - type: checkboxes
+    id: contributor_checklist
+    attributes:
+      label: Contributor checklist
+      options:
+        - label: I confirm no real credentials, tokens, JWTs, API keys, webhook URLs, customer emails, or phone numbers appear in the proposed workflow.
+          required: true
+        - label: I ran `python tools/audit_workflows.py` locally and the workflow added no new `secretFindings`.
+          required: true
+        - label: I used placeholder values (`REPLACE_WITH_YOUR_VALUE`, `api.example.com`, etc.) where credentials or hosts would appear.
+          required: true
+        - label: If this workflow targets a regulated domain, I added the required admin-only notice in the workflow notes/README.
+          required: false

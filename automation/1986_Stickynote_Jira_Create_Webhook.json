@@ -268,7 +268,7 @@
             },
             "status": "ok",
             "detector": "n8n-test",
-            "imageUrl": "https://static.eu0.signalfx.com/signed/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJjb20uc2lnbmFsZnguYXBwIiwiZXhwIjoxNjk0NjE0NjI2LCJpSWQiOiJGNVZBcTEwQUVBQSIsIm9JZCI6IkY1V0JKZ2lBSUFBIiwiYlQiOiJlbmQifQ.udzyF5-HqKyV_EMRmT51EtgECK9g-wanl8nx_MH0i9Q/async",
+            "imageUrl": "https://static.eu0.signalfx.com/signed/YOUR_JWT_TOKEN/async",
             "severity": "Critical",
             "eventType": "F5Vx1EuAAKc__F5V-TcTAEJ8__n8n-test",
             "sf_schema": 2,

@@ -1,0 +1,79 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+.eggs/
+build/
+dist/
+pip-wheel-metadata/
+.tox/
+.nox/
+.mypy_cache/
+.pytype/
+.pyre/
+.ruff_cache/
+.pytest_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.hypothesis/
+
+# --- Virtual environments ---
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# --- Editor / IDE ---
+.idea/
+.vscode/
+*.code-workspace
+*.swp
+*.swo
+*~
+
+# --- OS files ---
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# --- Local secrets / env (NEVER commit) ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+secrets.json
+secrets.local.json
+credentials.json
+
+# --- Local n8n data (if a contributor runs n8n locally) ---
+.n8n/
+n8n-data/
+n8n.sqlite
+n8n.sqlite-journal
+
+# --- Logs / temp ---
+*.log
+logs/
+*.tmp
+*.bak
+*.cache
+
+# --- Reviewable outputs intentionally NOT ignored ---
+# The following directories are part of this repository's reviewable
+# output and must stay tracked. Do not add them to .gitignore:
+#   - reports/
+#   - catalog/
+#   - wiki/generated/
+#   - workflows/generated/

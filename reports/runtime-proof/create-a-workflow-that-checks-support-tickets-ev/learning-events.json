@@ -1,0 +1,37 @@
+{
+  "generatedAt": "2026-05-24T00:48:38Z",
+  "schema": "schemas/learning-event.schema.json",
+  "slug": "create-a-workflow-that-checks-support-tickets-ev",
+  "total": 1,
+  "events": [
+    {
+      "eventId": "26c0f099-4a73-5a95-8344-56d22763c6a5",
+      "source": "validation",
+      "workflowId": "d3ef2e09-5490-5795-8dd4-1512df8df6d0",
+      "framework": "n8n",
+      "failureType": "review-required",
+      "failureSummary": "static n8n validation warning: workflow contains 1 code node(s); flagged for review",
+      "rootCause": "generator output is structurally valid but missing a safety or completeness property",
+      "confidence": 0.6,
+      "evidence": [
+        {
+          "kind": "validation-error",
+          "ref": "reports/runtime-proof/create-a-workflow-that-checks-support-tickets-ev/workflow.n8n.json",
+          "excerpt": "workflow contains 1 code node(s); flagged for review"
+        },
+        {
+          "kind": "external-link",
+          "ref": "reports/runtime-proof/create-a-workflow-that-checks-support-tickets-ev/repair-proposals.json"
+        }
+      ],
+      "humanReviewStatus": "pending",
+      "appliedToWiki": false,
+      "createdAt": "2026-05-24T00:48:38Z",
+      "proposedRule": {
+        "kind": "wiki-failure-case",
+        "id": "n8n-code-node-review-required",
+        "body": "Code nodes in generated workflows need explicit human review: confirm necessity, cap input size, log responsibly, and keep secrets out of jsCode."
+      }
+    }
+  ]
+}

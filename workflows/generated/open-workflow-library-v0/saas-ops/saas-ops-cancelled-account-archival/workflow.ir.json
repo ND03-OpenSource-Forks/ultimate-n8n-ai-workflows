@@ -1,0 +1,124 @@
+{
+  "id": "a6410ca1-c88b-5c5a-976f-cc80981768f0",
+  "name": "Cancelled Account Archival (Template)",
+  "description": "Cancelled Account Archival: a reusable SaaS operations template that receive an action request via webhook and apply the action, confirm, and respond with applied status.",
+  "frameworkSource": "generated",
+  "goal": "Receive an action request via webhook",
+  "trigger": {
+    "kind": "webhook",
+    "config": {}
+  },
+  "steps": [
+    {
+      "id": "trigger",
+      "kind": "source",
+      "name": "Action Webhook",
+      "frameworkNodeType": "n8n-nodes-base.webhook",
+      "params": {},
+      "next": [
+        "idempotency"
+      ]
+    },
+    {
+      "id": "idempotency",
+      "kind": "code",
+      "name": "Compute Idempotency Key",
+      "frameworkNodeType": "n8n-nodes-base.code",
+      "params": {},
+      "next": [
+        "check"
+      ]
+    },
+    {
+      "id": "check",
+      "kind": "branch",
+      "name": "Already Processed",
+      "frameworkNodeType": "n8n-nodes-base.if",
+      "params": {},
+      "next": [
+        "dup",
+        "apply"
+      ]
+    },
+    {
+      "id": "dup",
+      "kind": "respond",
+      "name": "Respond Duplicate",
+      "frameworkNodeType": "n8n-nodes-base.respondToWebhook",
+      "params": {},
+      "next": []
+    },
+    {
+      "id": "apply",
+      "kind": "http",
+      "name": "Apply Action",
+      "frameworkNodeType": "n8n-nodes-base.httpRequest",
+      "params": {},
+      "next": [
+        "confirm"
+      ]
+    },
+    {
+      "id": "confirm",
+      "kind": "http",
+      "name": "Confirm Action",
+      "frameworkNodeType": "n8n-nodes-base.httpRequest",
+      "params": {},
+      "next": [
+        "respond_ok"
+      ]
+    },
+    {
+      "id": "respond_ok",
+      "kind": "respond",
+      "name": "Respond Applied",
+      "frameworkNodeType": "n8n-nodes-base.respondToWebhook",
+      "params": {},
+      "next": []
+    }
+  ],
+  "integrations": [
+    "app-db",
+    "http",
+    "inline-code",
+    "webhook"
+  ],
+  "credentialsRequired": [
+    {
+      "name": "generic_http_credentials",
+      "kind": "apiKey",
+      "service": "app-db"
+    }
+  ],
+  "inputs": [
+    {
+      "name": "payload",
+      "type": "object",
+      "required": true,
+      "description": "Workflow input payload. Shape depends on trigger and pattern."
+    }
+  ],
+  "outputs": [
+    {
+      "name": "result",
+      "type": "object",
+      "description": "Final status object produced by the workflow."
+    }
+  ],
+  "risks": [
+    "risk-level:high",
+    "uses-placeholder-credentials",
+    "not-production-tested"
+  ],
+  "tags": [
+    "category:saas-ops",
+    "pattern:webhook-idempotent-action",
+    "expansion-pack-v0",
+    "generated"
+  ],
+  "sourceWorkflowPath": "workflows/generated/open-workflow-library-v0/saas-ops/saas-ops-cancelled-account-archival/workflow.json",
+  "generationStatus": "generated",
+  "validationStatus": "unvalidated",
+  "createdAt": "2026-05-24T00:00:00Z",
+  "updatedAt": "2026-05-24T00:00:00Z"
+}

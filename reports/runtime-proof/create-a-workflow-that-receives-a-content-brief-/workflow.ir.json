@@ -1,0 +1,63 @@
+{
+  "id": "7ccd36ce-7184-56ec-8338-09933d302816",
+  "name": "Draft from prompt: Create a workflow that receives a content brief, creates a d",
+  "description": "Create a workflow that receives a content brief, creates a draft task, assigns it to a reviewer, and sends a status update.",
+  "frameworkSource": "generated",
+  "goal": "Create a workflow that receives a content brief, creates a draft task, assigns it to a reviewer, and sends a status update.",
+  "trigger": {
+    "kind": "webhook",
+    "config": {}
+  },
+  "steps": [
+    {
+      "id": "trigger",
+      "kind": "source",
+      "name": "Webhook Trigger",
+      "frameworkNodeType": "draft-trigger-webhook",
+      "params": {},
+      "next": [
+        "step-1"
+      ]
+    },
+    {
+      "id": "step-1",
+      "kind": "http",
+      "name": "Create Record",
+      "frameworkNodeType": "draft-http",
+      "params": {},
+      "next": []
+    }
+  ],
+  "integrations": [],
+  "credentialsRequired": [],
+  "inputs": [
+    {
+      "name": "payload",
+      "type": "object",
+      "required": true,
+      "description": "Draft input payload. Shape not validated."
+    }
+  ],
+  "outputs": [
+    {
+      "name": "result",
+      "type": "object",
+      "description": "Draft output object. Not validated."
+    }
+  ],
+  "risks": [
+    "draft-only",
+    "not-validated",
+    "rule-based-inference"
+  ],
+  "tags": [
+    "category:content-social",
+    "prompt-to-ir-mvp",
+    "draft"
+  ],
+  "sourceWorkflowPath": "",
+  "generationStatus": "planned",
+  "validationStatus": "needs-review",
+  "createdAt": "2026-05-24T00:00:00Z",
+  "updatedAt": "2026-05-24T00:00:00Z"
+}

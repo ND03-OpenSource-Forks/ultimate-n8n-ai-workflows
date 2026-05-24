@@ -1,0 +1,118 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://open-workflow-library.dev/schemas/learning-event.schema.json",
+  "title": "Learning Event",
+  "description": "Evidence captured for the future human-reviewed self-improvement loop. A learning event records a failure, the root cause as best understood, and a proposed rule that could prevent the same class of failure. Learning events are NOT applied automatically. They are evidence; promotion into actual repair rules or wiki entries requires human review.",
+  "type": "object",
+  "required": [
+    "eventId",
+    "source",
+    "failureType",
+    "failureSummary",
+    "humanReviewStatus",
+    "createdAt"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "eventId": {
+      "type": "string",
+      "description": "Stable identifier for this learning event.",
+      "minLength": 1
+    },
+    "source": {
+      "type": "string",
+      "description": "Where this event came from.",
+      "enum": [
+        "validation",
+        "generation",
+        "repair-attempt",
+        "human-report",
+        "ci",
+        "unknown"
+      ]
+    },
+    "workflowId": {
+      "type": "string",
+      "description": "Catalog ID of the workflow the event is associated with, if any."
+    },
+    "framework": {
+      "type": "string",
+      "enum": [
+        "n8n",
+        "dify",
+        "langgraph",
+        "node-red",
+        "make",
+        "zapier",
+        "pipedream",
+        "airflow",
+        "temporal",
+        "unknown"
+      ]
+    },
+    "failureType": {
+      "type": "string",
+      "description": "Coarse category of failure, e.g. 'schema-mismatch', 'http-timeout', 'auth-error', 'llm-output-shape'."
+    },
+    "failureSummary": {
+      "type": "string",
+      "description": "Short human-readable description of what failed."
+    },
+    "rootCause": {
+      "type": "string",
+      "description": "Best-understood root cause. May be revised on review."
+    },
+    "successfulFix": {
+      "type": "string",
+      "description": "The change that resolved the failure, if known."
+    },
+    "proposedRule": {
+      "type": "object",
+      "description": "A candidate repair-rule or wiki entry that would prevent this failure in the future.",
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": ["repair-rule", "wiki-pattern", "wiki-integration", "wiki-failure-case"]
+        },
+        "id": { "type": "string" },
+        "body": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "confidence": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1,
+      "description": "Estimated confidence that the root cause and proposed rule are correct. Calibration is best-effort."
+    },
+    "evidence": {
+      "type": "array",
+      "description": "References supporting the diagnosis: log excerpts (redacted), validation errors, related workflow paths, prior learning events.",
+      "items": {
+        "type": "object",
+        "required": ["kind"],
+        "properties": {
+          "kind": {
+            "type": "string",
+            "enum": ["log", "validation-error", "workflow-ref", "learning-event-ref", "external-link"]
+          },
+          "ref": { "type": "string" },
+          "excerpt": { "type": "string" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "humanReviewStatus": {
+      "type": "string",
+      "enum": ["pending", "approved", "rejected"]
+    },
+    "appliedToWiki": {
+      "type": "boolean",
+      "description": "True only if a maintainer promoted this event into a wiki entry or repair rule."
+    },
+    "createdAt": {
+      "type": "string",
+      "format": "date-time"
+    }
+  }
+}

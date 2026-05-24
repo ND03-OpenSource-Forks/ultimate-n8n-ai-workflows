@@ -1,0 +1,119 @@
+{
+  "id": "a3b43963-1319-55d2-87e1-9f380a71f9a8",
+  "name": "Grade Submission Breach Alert (Template)",
+  "description": "Grade Submission Breach Alert: a reusable education administration template that poll the target status on a schedule and send the alert to the configured channel.",
+  "frameworkSource": "generated",
+  "goal": "Poll the target status on a schedule",
+  "trigger": {
+    "kind": "cron",
+    "config": {}
+  },
+  "steps": [
+    {
+      "id": "trigger",
+      "kind": "source",
+      "name": "Status Schedule",
+      "frameworkNodeType": "n8n-nodes-base.scheduleTrigger",
+      "params": {},
+      "next": [
+        "check"
+      ]
+    },
+    {
+      "id": "check",
+      "kind": "http",
+      "name": "Check Status",
+      "frameworkNodeType": "n8n-nodes-base.httpRequest",
+      "params": {},
+      "next": [
+        "branch"
+      ]
+    },
+    {
+      "id": "branch",
+      "kind": "branch",
+      "name": "Status OK",
+      "frameworkNodeType": "n8n-nodes-base.if",
+      "params": {},
+      "next": [
+        "healthy",
+        "build_alert"
+      ]
+    },
+    {
+      "id": "healthy",
+      "kind": "sink",
+      "name": "Healthy",
+      "frameworkNodeType": "n8n-nodes-base.noOp",
+      "params": {},
+      "next": []
+    },
+    {
+      "id": "build_alert",
+      "kind": "code",
+      "name": "Build Alert",
+      "frameworkNodeType": "n8n-nodes-base.code",
+      "params": {},
+      "next": [
+        "send_alert"
+      ]
+    },
+    {
+      "id": "send_alert",
+      "kind": "http",
+      "name": "Send Alert",
+      "frameworkNodeType": "n8n-nodes-base.httpRequest",
+      "params": {},
+      "next": []
+    }
+  ],
+  "integrations": [
+    "http",
+    "inline-code",
+    "lms",
+    "slack"
+  ],
+  "credentialsRequired": [
+    {
+      "name": "generic_http_credentials",
+      "kind": "apiKey",
+      "service": "lms"
+    },
+    {
+      "name": "generic_http_credentials",
+      "kind": "apiKey",
+      "service": "slack"
+    }
+  ],
+  "inputs": [
+    {
+      "name": "payload",
+      "type": "object",
+      "required": true,
+      "description": "Workflow input payload. Shape depends on trigger and pattern."
+    }
+  ],
+  "outputs": [
+    {
+      "name": "result",
+      "type": "object",
+      "description": "Final status object produced by the workflow."
+    }
+  ],
+  "risks": [
+    "risk-level:medium",
+    "uses-placeholder-credentials",
+    "not-production-tested"
+  ],
+  "tags": [
+    "category:education",
+    "pattern:schedule-status-alert",
+    "expansion-pack-v0",
+    "generated"
+  ],
+  "sourceWorkflowPath": "workflows/generated/open-workflow-library-v0/education/education-grade-submission-breach-alert/workflow.json",
+  "generationStatus": "generated",
+  "validationStatus": "unvalidated",
+  "createdAt": "2026-05-24T00:00:00Z",
+  "updatedAt": "2026-05-24T00:00:00Z"
+}

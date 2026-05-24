@@ -1,0 +1,119 @@
+{
+  "id": "f28d22bb-4123-58be-b64d-bf9a0f60741c",
+  "name": "Abandoned Cart Follow-Up (Template)",
+  "description": "Abandoned Cart Follow-Up: a reusable marketing operations template that run on a recurring schedule and send the digest when there is content, otherwise stop.",
+  "frameworkSource": "generated",
+  "goal": "Run on a recurring schedule",
+  "trigger": {
+    "kind": "cron",
+    "config": {}
+  },
+  "steps": [
+    {
+      "id": "trigger",
+      "kind": "source",
+      "name": "Daily Schedule",
+      "frameworkNodeType": "n8n-nodes-base.scheduleTrigger",
+      "params": {},
+      "next": [
+        "list"
+      ]
+    },
+    {
+      "id": "list",
+      "kind": "http",
+      "name": "List Items",
+      "frameworkNodeType": "n8n-nodes-base.httpRequest",
+      "params": {},
+      "next": [
+        "format"
+      ]
+    },
+    {
+      "id": "format",
+      "kind": "code",
+      "name": "Filter And Format",
+      "frameworkNodeType": "n8n-nodes-base.code",
+      "params": {},
+      "next": [
+        "check"
+      ]
+    },
+    {
+      "id": "check",
+      "kind": "branch",
+      "name": "Non Empty",
+      "frameworkNodeType": "n8n-nodes-base.if",
+      "params": {},
+      "next": [
+        "send",
+        "skip"
+      ]
+    },
+    {
+      "id": "send",
+      "kind": "http",
+      "name": "Send Digest",
+      "frameworkNodeType": "n8n-nodes-base.httpRequest",
+      "params": {},
+      "next": []
+    },
+    {
+      "id": "skip",
+      "kind": "sink",
+      "name": "Nothing To Send",
+      "frameworkNodeType": "n8n-nodes-base.noOp",
+      "params": {},
+      "next": []
+    }
+  ],
+  "integrations": [
+    "ecommerce",
+    "email",
+    "http",
+    "inline-code"
+  ],
+  "credentialsRequired": [
+    {
+      "name": "generic_http_credentials",
+      "kind": "apiKey",
+      "service": "ecommerce"
+    },
+    {
+      "name": "generic_http_credentials",
+      "kind": "apiKey",
+      "service": "email"
+    }
+  ],
+  "inputs": [
+    {
+      "name": "payload",
+      "type": "object",
+      "required": true,
+      "description": "Workflow input payload. Shape depends on trigger and pattern."
+    }
+  ],
+  "outputs": [
+    {
+      "name": "result",
+      "type": "object",
+      "description": "Final status object produced by the workflow."
+    }
+  ],
+  "risks": [
+    "risk-level:medium",
+    "uses-placeholder-credentials",
+    "not-production-tested"
+  ],
+  "tags": [
+    "category:marketing",
+    "pattern:schedule-digest-format",
+    "expansion-pack-v0",
+    "generated"
+  ],
+  "sourceWorkflowPath": "workflows/generated/open-workflow-library-v0/marketing/marketing-abandoned-cart-follow-up/workflow.json",
+  "generationStatus": "generated",
+  "validationStatus": "unvalidated",
+  "createdAt": "2026-05-24T00:00:00Z",
+  "updatedAt": "2026-05-24T00:00:00Z"
+}

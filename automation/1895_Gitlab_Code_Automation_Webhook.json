@@ -55,7 +55,7 @@
       "parameters": {
         "url": "=     https://gitlab.com/api/v4/projects/{{ encodeURIComponent($json.body.project.path_with_namespace) }}/merge_requests/{{ $json.body.object_attributes.iid }}/changes",
         "options": {},
-        "jsonHeaders": "{\n  \"Authorization\": \"Bearer glpat-xxxxxxxxxxxxxxxxxxxxxxxxxxxx\"\n}",
+        "jsonHeaders": "{\n  \"Authorization\": \"Bearer YOUR_BEARER_TOKEN\"\n}",
         "sendHeaders": true,
         "specifyHeaders": "json"
       },

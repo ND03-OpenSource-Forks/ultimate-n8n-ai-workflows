@@ -1,0 +1,251 @@
+{
+  "generatedAt": "2026-05-24T10:35:15Z",
+  "schema": "open-workflow-library/public-claims-audit-v1",
+  "summary": {
+    "filesScanned": 48,
+    "matchesTotal": 28,
+    "byCategory": {
+      "allowed": 28
+    },
+    "byPhrase": {
+      "behaviourally validated": 6,
+      "certified": 5,
+      "legal advice": 5,
+      "production-ready": 3,
+      "financial advice": 3,
+      "fully autonomous": 2,
+      "self-healing": 2,
+      "behaviourally tested": 2
+    }
+  },
+  "matches": {
+    "risky": [],
+    "review": [],
+    "allowed": [
+      {
+        "path": "CONTRIBUTING.md",
+        "lineNumber": 15,
+        "line": "- No \"production-ready\", \"behaviourally validated\", \"fully autonomous\",",
+        "phrase": "production-ready",
+        "category": "allowed",
+        "reason": "risky-phrase-in-disclaimer-window"
+      },
+      {
+        "path": "CONTRIBUTING.md",
+        "lineNumber": 15,
+        "line": "- No \"production-ready\", \"behaviourally validated\", \"fully autonomous\",",
+        "phrase": "fully autonomous",
+        "category": "allowed",
+        "reason": "risky-phrase-in-disclaimer-window"
+      },
+      {
+        "path": "CONTRIBUTING.md",
+        "lineNumber": 15,
+        "line": "- No \"production-ready\", \"behaviourally validated\", \"fully autonomous\",",
+        "phrase": "behaviourally validated",
+        "category": "allowed",
+        "reason": "risky-phrase-in-disclaimer-window"
+      },
+      {
+        "path": "CONTRIBUTING.md",
+        "lineNumber": 16,
+        "line": "\"self-healing\", \"certified\", or regulatory-compliance language. If",
+        "phrase": "self-healing",
+        "category": "allowed",
+        "reason": "risky-phrase-in-disclaimer-window"
+      },
+      {
+        "path": "CONTRIBUTING.md",
+        "lineNumber": 16,
+        "line": "\"self-healing\", \"certified\", or regulatory-compliance language. If",
+        "phrase": "certified",
+        "category": "allowed",
+        "reason": "risky-phrase-in-disclaimer-window"
+      },
+      {
+        "path": "SECURITY.md",
+        "lineNumber": 64,
+        "line": "- Clinical, legal, or financial advice. Workflows tagged for healthcare,",
+        "phrase": "financial advice",
+        "category": "allowed",
+        "reason": "risky-phrase-in-disclaimer-window"
+      },
+      {
+        "path": "SECURITY.md",
+        "lineNumber": 88,
+        "line": "**starting point**, not a certified system:",
+        "phrase": "certified",
+        "category": "allowed",
+        "reason": "risky-phrase-in-disclaimer-window"
+      },
+      {
+        "path": "docs/demo.md",
+        "lineNumber": 159,
+        "line": "certified outputs.",
+        "phrase": "certified",
+        "category": "allowed",
+        "reason": "risky-phrase-in-disclaimer-section"
+      },
+      {
+        "path": "docs/license-note.md",
+        "lineNumber": 4,
+        "line": "`LICENSE` file. It is **not legal advice.** It is a maintainer-facing",
+        "phrase": "legal advice",
+        "category": "allowed",
+        "reason": "risky-phrase-in-disclaimer-window"
+      },
+      {
+        "path": "docs/license-note.md",
+        "lineNumber": 52,
+        "line": "- It does not provide legal advice. Consult a lawyer if needed.",
+        "phrase": "legal advice",
+        "category": "allowed",
+        "reason": "risky-phrase-in-disclaimer-window"
+      },
+      {
+        "path": "docs/maintainer-release-checklist.md",
+        "lineNumber": 67,
+        "line": "- [ ] No new \"production-ready\", \"fully autonomous\", \"self-healing\",",
+        "phrase": "production-ready",
+        "category": "allowed",
+        "reason": "risky-phrase-in-disclaimer-window"
+      },
+      {
+        "path": "docs/maintainer-release-checklist.md",
+        "lineNumber": 67,
+        "line": "- [ ] No new \"production-ready\", \"fully autonomous\", \"self-healing\",",
+        "phrase": "fully autonomous",
+        "category": "allowed",
+        "reason": "risky-phrase-in-disclaimer-window"
+      },
+      {
+        "path": "docs/maintainer-release-checklist.md",
+        "lineNumber": 67,
+        "line": "- [ ] No new \"production-ready\", \"fully autonomous\", \"self-healing\",",
+        "phrase": "self-healing",
+        "category": "allowed",
+        "reason": "risky-phrase-in-disclaimer-window"
+      },
+      {
+        "path": "docs/maintainer-release-checklist.md",
+        "lineNumber": 68,
+        "line": "\"behaviourally validated\", \"certified\", or compliance-claim",
+        "phrase": "behaviourally validated",
+        "category": "allowed",
+        "reason": "risky-phrase-in-disclaimer-window"
+      },
+      {
+        "path": "docs/maintainer-release-checklist.md",
+        "lineNumber": 68,
+        "line": "\"behaviourally validated\", \"certified\", or compliance-claim",
+        "phrase": "certified",
+        "category": "allowed",
+        "reason": "risky-phrase-in-disclaimer-window"
+      },
+      {
+        "path": "docs/maintainer-release-checklist.md",
+        "lineNumber": 132,
+        "line": "- clinical, legal, or financial advice",
+        "phrase": "financial advice",
+        "category": "allowed",
+        "reason": "risky-phrase-in-disclaimer-section"
+      },
+      {
+        "path": "docs/roadmap.md",
+        "lineNumber": 80,
+        "line": "Out of scope for V1; required before any \"behaviourally validated\"",
+        "phrase": "behaviourally validated",
+        "category": "allowed",
+        "reason": "risky-phrase-in-disclaimer-window"
+      },
+      {
+        "path": "docs/roadmap.md",
+        "lineNumber": 126,
+        "line": "not a certified product.",
+        "phrase": "certified",
+        "category": "allowed",
+        "reason": "risky-phrase-in-disclaimer-section"
+      },
+      {
+        "path": "docs/roadmap.md",
+        "lineNumber": 130,
+        "line": "- Clinical, legal, or financial advice. Workflows tagged for healthcare,",
+        "phrase": "financial advice",
+        "category": "allowed",
+        "reason": "risky-phrase-in-disclaimer-section"
+      },
+      {
+        "path": "wiki/generated/runtime-proof-findings.md",
+        "lineNumber": 49,
+        "line": "behaviourally validated\" disclaimer.",
+        "phrase": "behaviourally validated",
+        "category": "allowed",
+        "reason": "risky-phrase-in-disclaimer-window"
+      },
+      {
+        "path": "wiki/generated/runtime-proof-findings.md",
+        "lineNumber": 80,
+        "line": "- Require a sticky note containing a \"not behaviourally validated\"",
+        "phrase": "behaviourally validated",
+        "category": "allowed",
+        "reason": "risky-phrase-in-disclaimer-window"
+      },
+      {
+        "path": "reports/final-pre-push-cleanup-v1.md",
+        "lineNumber": 16,
+        "line": "any file. No legal advice given.",
+        "phrase": "legal advice",
+        "category": "allowed",
+        "reason": "risky-phrase-in-disclaimer-window"
+      },
+      {
+        "path": "reports/final-pre-push-cleanup-v1.md",
+        "lineNumber": 114,
+        "line": "removed. Explicitly states that the page is not legal advice.",
+        "phrase": "legal advice",
+        "category": "allowed",
+        "reason": "risky-phrase-in-disclaimer-window"
+      },
+      {
+        "path": "reports/final-pre-push-cleanup-v1.md",
+        "lineNumber": 211,
+        "line": "self-improvement claim. No legal advice given.",
+        "phrase": "legal advice",
+        "category": "allowed",
+        "reason": "risky-phrase-in-disclaimer-window"
+      },
+      {
+        "path": "reports/public-readiness-hardening-v1.md",
+        "lineNumber": 213,
+        "line": "imported into n8n or executed. The \"behaviourally validated\" claim",
+        "phrase": "behaviourally validated",
+        "category": "allowed",
+        "reason": "risky-phrase-in-disclaimer-window"
+      },
+      {
+        "path": "reports/review-queue.md",
+        "lineNumber": 99,
+        "line": "- `medium` `generated-pack-needs-behavioural-test` \u2014 Expansion Pack V0: 420 templates, structurally valid, NOT behaviourally tested.",
+        "phrase": "behaviourally tested",
+        "category": "allowed",
+        "reason": "risky-phrase-in-disclaimer-window"
+      },
+      {
+        "path": "reports/runtime-proof-v1.md",
+        "lineNumber": 65,
+        "line": "behaviourally tested. All URLs and credentials are placeholders.\")",
+        "phrase": "behaviourally tested",
+        "category": "allowed",
+        "reason": "risky-phrase-in-disclaimer-window"
+      },
+      {
+        "path": "reports/unified-catalog-report.md",
+        "lineNumber": 105,
+        "line": "- A high score does **not** mean the workflow is correct or production-ready.",
+        "phrase": "production-ready",
+        "category": "allowed",
+        "reason": "risky-phrase-in-disclaimer-window"
+      }
+    ]
+  }
+}

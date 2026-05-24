@@ -1,0 +1,123 @@
+{
+  "id": "864230ff-74b8-50da-8c96-11f43437ab6e",
+  "name": "Duplicate Ticket Sweep (Template)",
+  "description": "Duplicate Ticket Sweep: a reusable customer support operations template that receive form submission via webhook and respond with created or missing-fields status.",
+  "frameworkSource": "generated",
+  "goal": "Receive form submission via webhook",
+  "trigger": {
+    "kind": "webhook",
+    "config": {}
+  },
+  "steps": [
+    {
+      "id": "trigger",
+      "kind": "source",
+      "name": "Form Webhook",
+      "frameworkNodeType": "n8n-nodes-base.webhook",
+      "params": {},
+      "next": [
+        "normalize"
+      ]
+    },
+    {
+      "id": "normalize",
+      "kind": "transform",
+      "name": "Normalize Form",
+      "frameworkNodeType": "n8n-nodes-base.set",
+      "params": {},
+      "next": [
+        "check"
+      ]
+    },
+    {
+      "id": "check",
+      "kind": "branch",
+      "name": "Required Fields",
+      "frameworkNodeType": "n8n-nodes-base.if",
+      "params": {},
+      "next": [
+        "create",
+        "respond_missing"
+      ]
+    },
+    {
+      "id": "create",
+      "kind": "http",
+      "name": "Create CRM Record",
+      "frameworkNodeType": "n8n-nodes-base.httpRequest",
+      "params": {},
+      "next": [
+        "notify"
+      ]
+    },
+    {
+      "id": "notify",
+      "kind": "http",
+      "name": "Notify Owner",
+      "frameworkNodeType": "n8n-nodes-base.httpRequest",
+      "params": {},
+      "next": [
+        "respond_ok"
+      ]
+    },
+    {
+      "id": "respond_ok",
+      "kind": "respond",
+      "name": "Respond OK",
+      "frameworkNodeType": "n8n-nodes-base.respondToWebhook",
+      "params": {},
+      "next": []
+    },
+    {
+      "id": "respond_missing",
+      "kind": "respond",
+      "name": "Respond Missing",
+      "frameworkNodeType": "n8n-nodes-base.respondToWebhook",
+      "params": {},
+      "next": []
+    }
+  ],
+  "integrations": [
+    "helpdesk",
+    "http",
+    "webhook"
+  ],
+  "credentialsRequired": [
+    {
+      "name": "generic_http_credentials",
+      "kind": "apiKey",
+      "service": "helpdesk"
+    }
+  ],
+  "inputs": [
+    {
+      "name": "payload",
+      "type": "object",
+      "required": true,
+      "description": "Workflow input payload. Shape depends on trigger and pattern."
+    }
+  ],
+  "outputs": [
+    {
+      "name": "result",
+      "type": "object",
+      "description": "Final status object produced by the workflow."
+    }
+  ],
+  "risks": [
+    "risk-level:medium",
+    "uses-placeholder-credentials",
+    "not-production-tested"
+  ],
+  "tags": [
+    "category:customer-support",
+    "pattern:webhook-form-crm-create",
+    "expansion-pack-v0",
+    "generated"
+  ],
+  "sourceWorkflowPath": "workflows/generated/open-workflow-library-v0/customer-support/customer-support-duplicate-ticket-sweep/workflow.json",
+  "generationStatus": "generated",
+  "validationStatus": "unvalidated",
+  "createdAt": "2026-05-24T00:00:00Z",
+  "updatedAt": "2026-05-24T00:00:00Z"
+}

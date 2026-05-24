@@ -1,0 +1,113 @@
+{
+  "id": "71031981-986a-59f4-9018-64d93d9fdb2d",
+  "name": "Requester Enrichment Lookup (Template)",
+  "description": "Requester Enrichment Lookup: a reusable internal tooling operations template that run on a recurring schedule and send the digest when there is content, otherwise stop.",
+  "frameworkSource": "generated",
+  "goal": "Run on a recurring schedule",
+  "trigger": {
+    "kind": "cron",
+    "config": {}
+  },
+  "steps": [
+    {
+      "id": "trigger",
+      "kind": "source",
+      "name": "Daily Schedule",
+      "frameworkNodeType": "n8n-nodes-base.scheduleTrigger",
+      "params": {},
+      "next": [
+        "list"
+      ]
+    },
+    {
+      "id": "list",
+      "kind": "http",
+      "name": "List Items",
+      "frameworkNodeType": "n8n-nodes-base.httpRequest",
+      "params": {},
+      "next": [
+        "format"
+      ]
+    },
+    {
+      "id": "format",
+      "kind": "code",
+      "name": "Filter And Format",
+      "frameworkNodeType": "n8n-nodes-base.code",
+      "params": {},
+      "next": [
+        "check"
+      ]
+    },
+    {
+      "id": "check",
+      "kind": "branch",
+      "name": "Non Empty",
+      "frameworkNodeType": "n8n-nodes-base.if",
+      "params": {},
+      "next": [
+        "send",
+        "skip"
+      ]
+    },
+    {
+      "id": "send",
+      "kind": "http",
+      "name": "Send Digest",
+      "frameworkNodeType": "n8n-nodes-base.httpRequest",
+      "params": {},
+      "next": []
+    },
+    {
+      "id": "skip",
+      "kind": "sink",
+      "name": "Nothing To Send",
+      "frameworkNodeType": "n8n-nodes-base.noOp",
+      "params": {},
+      "next": []
+    }
+  ],
+  "integrations": [
+    "hris",
+    "http",
+    "inline-code"
+  ],
+  "credentialsRequired": [
+    {
+      "name": "generic_http_credentials",
+      "kind": "apiKey",
+      "service": "hris"
+    }
+  ],
+  "inputs": [
+    {
+      "name": "payload",
+      "type": "object",
+      "required": true,
+      "description": "Workflow input payload. Shape depends on trigger and pattern."
+    }
+  ],
+  "outputs": [
+    {
+      "name": "result",
+      "type": "object",
+      "description": "Final status object produced by the workflow."
+    }
+  ],
+  "risks": [
+    "risk-level:medium",
+    "uses-placeholder-credentials",
+    "not-production-tested"
+  ],
+  "tags": [
+    "category:internal-tools",
+    "pattern:schedule-digest-format",
+    "expansion-pack-v0",
+    "generated"
+  ],
+  "sourceWorkflowPath": "workflows/generated/open-workflow-library-v0/internal-tools/internal-tools-requester-enrichment-lookup/workflow.json",
+  "generationStatus": "generated",
+  "validationStatus": "unvalidated",
+  "createdAt": "2026-05-24T00:00:00Z",
+  "updatedAt": "2026-05-24T00:00:00Z"
+}

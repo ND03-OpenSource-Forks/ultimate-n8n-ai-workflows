@@ -1,0 +1,63 @@
+{
+  "id": "182b2e48-e94a-5da5-bb02-63b14da46d98",
+  "name": "Draft from prompt: Create a workflow for homecare admin intake that receives a ",
+  "description": "Create a workflow for homecare admin intake that receives a referral, checks required documents, sends an internal task, and escalates missing information to a human.",
+  "frameworkSource": "generated",
+  "goal": "Create a workflow for homecare admin intake that receives a referral, checks required documents, sends an internal task, and escalates missing information to a human.",
+  "trigger": {
+    "kind": "webhook",
+    "config": {}
+  },
+  "steps": [
+    {
+      "id": "trigger",
+      "kind": "source",
+      "name": "Webhook Trigger",
+      "frameworkNodeType": "draft-trigger-webhook",
+      "params": {},
+      "next": [
+        "step-1"
+      ]
+    },
+    {
+      "id": "step-1",
+      "kind": "http",
+      "name": "Create Record",
+      "frameworkNodeType": "draft-http",
+      "params": {},
+      "next": []
+    }
+  ],
+  "integrations": [],
+  "credentialsRequired": [],
+  "inputs": [
+    {
+      "name": "payload",
+      "type": "object",
+      "required": true,
+      "description": "Draft input payload. Shape not validated."
+    }
+  ],
+  "outputs": [
+    {
+      "name": "result",
+      "type": "object",
+      "description": "Draft output object. Not validated."
+    }
+  ],
+  "risks": [
+    "draft-only",
+    "not-validated",
+    "rule-based-inference"
+  ],
+  "tags": [
+    "category:healthcare-admin",
+    "prompt-to-ir-mvp",
+    "draft"
+  ],
+  "sourceWorkflowPath": "",
+  "generationStatus": "planned",
+  "validationStatus": "needs-review",
+  "createdAt": "2026-05-24T00:00:00Z",
+  "updatedAt": "2026-05-24T00:00:00Z"
+}

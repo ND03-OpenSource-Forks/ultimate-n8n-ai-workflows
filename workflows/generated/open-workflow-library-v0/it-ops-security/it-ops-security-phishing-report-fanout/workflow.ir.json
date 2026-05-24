@@ -1,0 +1,125 @@
+{
+  "id": "f538df38-5d00-5aaa-bad0-721a4be71cfc",
+  "name": "Phishing Report Fan-Out (Template)",
+  "description": "Phishing Report Fan-Out: a reusable IT operations and security template that poll the target status on a schedule and send the alert to the configured channel.",
+  "frameworkSource": "generated",
+  "goal": "Poll the target status on a schedule",
+  "trigger": {
+    "kind": "cron",
+    "config": {}
+  },
+  "steps": [
+    {
+      "id": "trigger",
+      "kind": "source",
+      "name": "Status Schedule",
+      "frameworkNodeType": "n8n-nodes-base.scheduleTrigger",
+      "params": {},
+      "next": [
+        "check"
+      ]
+    },
+    {
+      "id": "check",
+      "kind": "http",
+      "name": "Check Status",
+      "frameworkNodeType": "n8n-nodes-base.httpRequest",
+      "params": {},
+      "next": [
+        "branch"
+      ]
+    },
+    {
+      "id": "branch",
+      "kind": "branch",
+      "name": "Status OK",
+      "frameworkNodeType": "n8n-nodes-base.if",
+      "params": {},
+      "next": [
+        "healthy",
+        "build_alert"
+      ]
+    },
+    {
+      "id": "healthy",
+      "kind": "sink",
+      "name": "Healthy",
+      "frameworkNodeType": "n8n-nodes-base.noOp",
+      "params": {},
+      "next": []
+    },
+    {
+      "id": "build_alert",
+      "kind": "code",
+      "name": "Build Alert",
+      "frameworkNodeType": "n8n-nodes-base.code",
+      "params": {},
+      "next": [
+        "send_alert"
+      ]
+    },
+    {
+      "id": "send_alert",
+      "kind": "http",
+      "name": "Send Alert",
+      "frameworkNodeType": "n8n-nodes-base.httpRequest",
+      "params": {},
+      "next": []
+    }
+  ],
+  "integrations": [
+    "email",
+    "http",
+    "inline-code",
+    "siem",
+    "slack"
+  ],
+  "credentialsRequired": [
+    {
+      "name": "generic_http_credentials",
+      "kind": "apiKey",
+      "service": "email"
+    },
+    {
+      "name": "generic_http_credentials",
+      "kind": "apiKey",
+      "service": "slack"
+    },
+    {
+      "name": "generic_http_credentials",
+      "kind": "apiKey",
+      "service": "siem"
+    }
+  ],
+  "inputs": [
+    {
+      "name": "payload",
+      "type": "object",
+      "required": true,
+      "description": "Workflow input payload. Shape depends on trigger and pattern."
+    }
+  ],
+  "outputs": [
+    {
+      "name": "result",
+      "type": "object",
+      "description": "Final status object produced by the workflow."
+    }
+  ],
+  "risks": [
+    "risk-level:medium",
+    "uses-placeholder-credentials",
+    "not-production-tested"
+  ],
+  "tags": [
+    "category:it-ops-security",
+    "pattern:schedule-status-alert",
+    "expansion-pack-v0",
+    "generated"
+  ],
+  "sourceWorkflowPath": "workflows/generated/open-workflow-library-v0/it-ops-security/it-ops-security-phishing-report-fanout/workflow.json",
+  "generationStatus": "generated",
+  "validationStatus": "unvalidated",
+  "createdAt": "2026-05-24T00:00:00Z",
+  "updatedAt": "2026-05-24T00:00:00Z"
+}

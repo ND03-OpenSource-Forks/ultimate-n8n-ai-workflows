@@ -1,0 +1,1 @@
+Create a workflow that receives website leads, scores them, saves them to CRM, and alerts Slack.

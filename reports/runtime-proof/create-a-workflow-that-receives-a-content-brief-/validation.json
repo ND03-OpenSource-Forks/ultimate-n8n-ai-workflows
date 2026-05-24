@@ -1,0 +1,22 @@
+{
+  "schema": "open-workflow-library/static-n8n-validator-v1",
+  "generatedAt": "2026-05-24T00:48:36Z",
+  "sourcePath": "reports/runtime-proof/create-a-workflow-that-receives-a-content-brief-/workflow.n8n.json",
+  "passed": true,
+  "errors": [],
+  "warnings": [],
+  "reviewFlags": [],
+  "suggestedFixes": [],
+  "stats": {
+    "nodes": 4,
+    "connections": 2,
+    "hasTrigger": true,
+    "hasWebhook": true,
+    "hasRespond": true,
+    "codeNodes": 0
+  },
+  "notes": [
+    "Static validation only. The workflow was NOT imported into n8n.",
+    "Behavioural execution was NOT performed."
+  ]
+}

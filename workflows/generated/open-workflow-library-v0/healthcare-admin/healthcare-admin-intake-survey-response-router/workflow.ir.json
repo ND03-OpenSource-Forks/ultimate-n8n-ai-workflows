@@ -1,0 +1,119 @@
+{
+  "id": "53009ede-9a61-56d2-a668-950e5603a31c",
+  "name": "Intake Survey Response Router (Template)",
+  "description": "Intake Survey Response Router: a reusable healthcare administration template that run on an hourly schedule and notify a channel when work is available, otherwise stop.",
+  "frameworkSource": "generated",
+  "goal": "Run on an hourly schedule",
+  "trigger": {
+    "kind": "cron",
+    "config": {}
+  },
+  "steps": [
+    {
+      "id": "trigger",
+      "kind": "source",
+      "name": "Hourly Schedule",
+      "frameworkNodeType": "n8n-nodes-base.scheduleTrigger",
+      "params": {},
+      "next": [
+        "fetch"
+      ]
+    },
+    {
+      "id": "fetch",
+      "kind": "http",
+      "name": "Fetch Records",
+      "frameworkNodeType": "n8n-nodes-base.httpRequest",
+      "params": {},
+      "next": [
+        "aggregate"
+      ]
+    },
+    {
+      "id": "aggregate",
+      "kind": "code",
+      "name": "Aggregate Results",
+      "frameworkNodeType": "n8n-nodes-base.code",
+      "params": {},
+      "next": [
+        "check"
+      ]
+    },
+    {
+      "id": "check",
+      "kind": "branch",
+      "name": "Has Results",
+      "frameworkNodeType": "n8n-nodes-base.if",
+      "params": {},
+      "next": [
+        "notify",
+        "noop"
+      ]
+    },
+    {
+      "id": "notify",
+      "kind": "http",
+      "name": "Notify Channel",
+      "frameworkNodeType": "n8n-nodes-base.httpRequest",
+      "params": {},
+      "next": []
+    },
+    {
+      "id": "noop",
+      "kind": "sink",
+      "name": "No Work",
+      "frameworkNodeType": "n8n-nodes-base.noOp",
+      "params": {},
+      "next": []
+    }
+  ],
+  "integrations": [
+    "ehr",
+    "http",
+    "inline-code",
+    "survey"
+  ],
+  "credentialsRequired": [
+    {
+      "name": "generic_http_credentials",
+      "kind": "apiKey",
+      "service": "survey"
+    },
+    {
+      "name": "generic_http_credentials",
+      "kind": "apiKey",
+      "service": "ehr"
+    }
+  ],
+  "inputs": [
+    {
+      "name": "payload",
+      "type": "object",
+      "required": true,
+      "description": "Workflow input payload. Shape depends on trigger and pattern."
+    }
+  ],
+  "outputs": [
+    {
+      "name": "result",
+      "type": "object",
+      "description": "Final status object produced by the workflow."
+    }
+  ],
+  "risks": [
+    "risk-level:medium",
+    "uses-placeholder-credentials",
+    "not-production-tested"
+  ],
+  "tags": [
+    "category:healthcare-admin",
+    "pattern:schedule-fetch-aggregate",
+    "expansion-pack-v0",
+    "generated"
+  ],
+  "sourceWorkflowPath": "workflows/generated/open-workflow-library-v0/healthcare-admin/healthcare-admin-intake-survey-response-router/workflow.json",
+  "generationStatus": "generated",
+  "validationStatus": "unvalidated",
+  "createdAt": "2026-05-24T00:00:00Z",
+  "updatedAt": "2026-05-24T00:00:00Z"
+}

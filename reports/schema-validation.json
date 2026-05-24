@@ -1,0 +1,68 @@
+{
+  "generatedAt": "2026-05-24T10:35:12Z",
+  "mode": "lightweight-required-fields-and-enums",
+  "limitations": "jsonschema is not installed; only top-level required-field and enum checks are performed.",
+  "schemaFiles": [
+    {
+      "file": "schemas/learning-event.schema.json",
+      "ok": true,
+      "error": null
+    },
+    {
+      "file": "schemas/repair-proposal.schema.json",
+      "ok": true,
+      "error": null
+    },
+    {
+      "file": "schemas/workflow-ir.schema.json",
+      "ok": true,
+      "error": null
+    },
+    {
+      "file": "schemas/workflow-metadata.schema.json",
+      "ok": true,
+      "error": null
+    }
+  ],
+  "catalogChecks": [
+    {
+      "file": "catalog/workflows.index.json",
+      "exists": true,
+      "parse_ok": true,
+      "entries": 3181,
+      "sampled": 50,
+      "entriesWithErrors": 0,
+      "errorsSample": []
+    },
+    {
+      "file": "catalog/generated-workflows.index.json",
+      "exists": true,
+      "parse_ok": true,
+      "entries": 420,
+      "sampled": 50,
+      "entriesWithErrors": 0,
+      "errorsSample": []
+    },
+    {
+      "file": "catalog/unified-workflows.index.json",
+      "exists": true,
+      "parse_ok": true,
+      "entries": 3181,
+      "sampled": 50,
+      "entriesWithErrors": 0,
+      "errorsSample": []
+    }
+  ],
+  "generatedIrChecks": {
+    "checked": 60,
+    "total": 420,
+    "errors": []
+  },
+  "passChecks": {
+    "schemasParse": true,
+    "catalogsParse": true,
+    "catalogEntriesValid": true,
+    "generatedIrValid": true
+  },
+  "allPassed": true
+}

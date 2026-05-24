@@ -1,0 +1,142 @@
+{
+  "id": "dbee6a69-7ed6-5381-a8f8-74ad232f5588",
+  "name": "Ticket Sync To Warehouse (Template)",
+  "description": "Ticket Sync To Warehouse: a reusable customer support operations template that receive a record to be scored via webhook and update the appropriate downstream path and respond.",
+  "frameworkSource": "generated",
+  "goal": "Receive a record to be scored via webhook",
+  "trigger": {
+    "kind": "webhook",
+    "config": {}
+  },
+  "steps": [
+    {
+      "id": "trigger",
+      "kind": "source",
+      "name": "Score Webhook",
+      "frameworkNodeType": "n8n-nodes-base.webhook",
+      "params": {},
+      "next": [
+        "enrich"
+      ]
+    },
+    {
+      "id": "enrich",
+      "kind": "http",
+      "name": "Enrich From Source",
+      "frameworkNodeType": "n8n-nodes-base.httpRequest",
+      "params": {},
+      "next": [
+        "score"
+      ]
+    },
+    {
+      "id": "score",
+      "kind": "code",
+      "name": "Score Record",
+      "frameworkNodeType": "n8n-nodes-base.code",
+      "params": {},
+      "next": [
+        "branch"
+      ]
+    },
+    {
+      "id": "branch",
+      "kind": "branch",
+      "name": "High Score",
+      "frameworkNodeType": "n8n-nodes-base.if",
+      "params": {},
+      "next": [
+        "high",
+        "low"
+      ]
+    },
+    {
+      "id": "high",
+      "kind": "http",
+      "name": "Update High Path",
+      "frameworkNodeType": "n8n-nodes-base.httpRequest",
+      "params": {},
+      "next": [
+        "merge"
+      ]
+    },
+    {
+      "id": "low",
+      "kind": "http",
+      "name": "Update Low Path",
+      "frameworkNodeType": "n8n-nodes-base.httpRequest",
+      "params": {},
+      "next": [
+        "merge"
+      ]
+    },
+    {
+      "id": "merge",
+      "kind": "merge",
+      "name": "Merge Paths",
+      "frameworkNodeType": "n8n-nodes-base.merge",
+      "params": {},
+      "next": [
+        "respond"
+      ]
+    },
+    {
+      "id": "respond",
+      "kind": "respond",
+      "name": "Respond Done",
+      "frameworkNodeType": "n8n-nodes-base.respondToWebhook",
+      "params": {},
+      "next": []
+    }
+  ],
+  "integrations": [
+    "helpdesk",
+    "http",
+    "inline-code",
+    "warehouse",
+    "webhook"
+  ],
+  "credentialsRequired": [
+    {
+      "name": "generic_http_credentials",
+      "kind": "apiKey",
+      "service": "helpdesk"
+    },
+    {
+      "name": "generic_http_credentials",
+      "kind": "apiKey",
+      "service": "warehouse"
+    }
+  ],
+  "inputs": [
+    {
+      "name": "payload",
+      "type": "object",
+      "required": true,
+      "description": "Workflow input payload. Shape depends on trigger and pattern."
+    }
+  ],
+  "outputs": [
+    {
+      "name": "result",
+      "type": "object",
+      "description": "Final status object produced by the workflow."
+    }
+  ],
+  "risks": [
+    "risk-level:high",
+    "uses-placeholder-credentials",
+    "not-production-tested"
+  ],
+  "tags": [
+    "category:customer-support",
+    "pattern:webhook-enrich-score-branch",
+    "expansion-pack-v0",
+    "generated"
+  ],
+  "sourceWorkflowPath": "workflows/generated/open-workflow-library-v0/customer-support/customer-support-ticket-sync-to-warehouse/workflow.json",
+  "generationStatus": "generated",
+  "validationStatus": "unvalidated",
+  "createdAt": "2026-05-24T00:00:00Z",
+  "updatedAt": "2026-05-24T00:00:00Z"
+}

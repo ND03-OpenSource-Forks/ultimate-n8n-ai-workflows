@@ -1,0 +1,113 @@
+{
+  "id": "0b13e5e3-d878-5649-8d9e-8107a212e507",
+  "name": "Guardrail Checklist Reminder (Template)",
+  "description": "Guardrail Checklist Reminder: a reusable AI agent operations template that receive payload via webhook and respond with success or invalid status.",
+  "frameworkSource": "generated",
+  "goal": "Receive payload via webhook",
+  "trigger": {
+    "kind": "webhook",
+    "config": {}
+  },
+  "steps": [
+    {
+      "id": "trigger",
+      "kind": "source",
+      "name": "Webhook Trigger",
+      "frameworkNodeType": "n8n-nodes-base.webhook",
+      "params": {},
+      "next": [
+        "normalize"
+      ]
+    },
+    {
+      "id": "normalize",
+      "kind": "transform",
+      "name": "Normalize Input",
+      "frameworkNodeType": "n8n-nodes-base.set",
+      "params": {},
+      "next": [
+        "validate"
+      ]
+    },
+    {
+      "id": "validate",
+      "kind": "branch",
+      "name": "Validate Input",
+      "frameworkNodeType": "n8n-nodes-base.if",
+      "params": {},
+      "next": [
+        "forward",
+        "respond_invalid"
+      ]
+    },
+    {
+      "id": "forward",
+      "kind": "http",
+      "name": "Forward To Service",
+      "frameworkNodeType": "n8n-nodes-base.httpRequest",
+      "params": {},
+      "next": [
+        "respond_ok"
+      ]
+    },
+    {
+      "id": "respond_ok",
+      "kind": "respond",
+      "name": "Respond Success",
+      "frameworkNodeType": "n8n-nodes-base.respondToWebhook",
+      "params": {},
+      "next": []
+    },
+    {
+      "id": "respond_invalid",
+      "kind": "respond",
+      "name": "Respond Invalid",
+      "frameworkNodeType": "n8n-nodes-base.respondToWebhook",
+      "params": {},
+      "next": []
+    }
+  ],
+  "integrations": [
+    "http",
+    "llm-service",
+    "webhook"
+  ],
+  "credentialsRequired": [
+    {
+      "name": "generic_http_credentials",
+      "kind": "apiKey",
+      "service": "llm-service"
+    }
+  ],
+  "inputs": [
+    {
+      "name": "payload",
+      "type": "object",
+      "required": true,
+      "description": "Workflow input payload. Shape depends on trigger and pattern."
+    }
+  ],
+  "outputs": [
+    {
+      "name": "result",
+      "type": "object",
+      "description": "Final status object produced by the workflow."
+    }
+  ],
+  "risks": [
+    "risk-level:medium",
+    "uses-placeholder-credentials",
+    "not-production-tested"
+  ],
+  "tags": [
+    "category:ai-agents",
+    "pattern:webhook-intake-validate",
+    "expansion-pack-v0",
+    "generated"
+  ],
+  "sourceWorkflowPath": "workflows/generated/open-workflow-library-v0/ai-agents/ai-agents-guardrail-checklist-reminder/workflow.json",
+  "generationStatus": "generated",
+  "validationStatus": "unvalidated",
+  "createdAt": "2026-05-24T00:00:00Z",
+  "updatedAt": "2026-05-24T00:00:00Z"
+}

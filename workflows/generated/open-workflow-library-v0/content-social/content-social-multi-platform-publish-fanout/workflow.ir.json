@@ -1,0 +1,119 @@
+{
+  "id": "96fad2b2-8b9a-51a2-9a29-b07393f7515b",
+  "name": "Multi-Platform Publish Fan-Out (Template)",
+  "description": "Multi-Platform Publish Fan-Out: a reusable content and social operations template that poll the target status on a schedule and send the alert to the configured channel.",
+  "frameworkSource": "generated",
+  "goal": "Poll the target status on a schedule",
+  "trigger": {
+    "kind": "cron",
+    "config": {}
+  },
+  "steps": [
+    {
+      "id": "trigger",
+      "kind": "source",
+      "name": "Status Schedule",
+      "frameworkNodeType": "n8n-nodes-base.scheduleTrigger",
+      "params": {},
+      "next": [
+        "check"
+      ]
+    },
+    {
+      "id": "check",
+      "kind": "http",
+      "name": "Check Status",
+      "frameworkNodeType": "n8n-nodes-base.httpRequest",
+      "params": {},
+      "next": [
+        "branch"
+      ]
+    },
+    {
+      "id": "branch",
+      "kind": "branch",
+      "name": "Status OK",
+      "frameworkNodeType": "n8n-nodes-base.if",
+      "params": {},
+      "next": [
+        "healthy",
+        "build_alert"
+      ]
+    },
+    {
+      "id": "healthy",
+      "kind": "sink",
+      "name": "Healthy",
+      "frameworkNodeType": "n8n-nodes-base.noOp",
+      "params": {},
+      "next": []
+    },
+    {
+      "id": "build_alert",
+      "kind": "code",
+      "name": "Build Alert",
+      "frameworkNodeType": "n8n-nodes-base.code",
+      "params": {},
+      "next": [
+        "send_alert"
+      ]
+    },
+    {
+      "id": "send_alert",
+      "kind": "http",
+      "name": "Send Alert",
+      "frameworkNodeType": "n8n-nodes-base.httpRequest",
+      "params": {},
+      "next": []
+    }
+  ],
+  "integrations": [
+    "cms",
+    "http",
+    "inline-code",
+    "social"
+  ],
+  "credentialsRequired": [
+    {
+      "name": "generic_http_credentials",
+      "kind": "apiKey",
+      "service": "cms"
+    },
+    {
+      "name": "generic_http_credentials",
+      "kind": "apiKey",
+      "service": "social"
+    }
+  ],
+  "inputs": [
+    {
+      "name": "payload",
+      "type": "object",
+      "required": true,
+      "description": "Workflow input payload. Shape depends on trigger and pattern."
+    }
+  ],
+  "outputs": [
+    {
+      "name": "result",
+      "type": "object",
+      "description": "Final status object produced by the workflow."
+    }
+  ],
+  "risks": [
+    "risk-level:medium",
+    "uses-placeholder-credentials",
+    "not-production-tested"
+  ],
+  "tags": [
+    "category:content-social",
+    "pattern:schedule-status-alert",
+    "expansion-pack-v0",
+    "generated"
+  ],
+  "sourceWorkflowPath": "workflows/generated/open-workflow-library-v0/content-social/content-social-multi-platform-publish-fanout/workflow.json",
+  "generationStatus": "generated",
+  "validationStatus": "unvalidated",
+  "createdAt": "2026-05-24T00:00:00Z",
+  "updatedAt": "2026-05-24T00:00:00Z"
+}

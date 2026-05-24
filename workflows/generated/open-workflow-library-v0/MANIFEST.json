@@ -1,0 +1,2971 @@
+{
+  "pack": "open-workflow-library-v0",
+  "generatedAt": "2026-05-24T00:00:00Z",
+  "totalWorkflows": 420,
+  "perCategory": {
+    "sales": 20,
+    "marketing": 20,
+    "customer-support": 20,
+    "ecommerce": 20,
+    "healthcare-admin": 20,
+    "homecare-admin": 20,
+    "hr-recruiting": 20,
+    "finance-admin": 20,
+    "legal-admin": 20,
+    "education": 20,
+    "real-estate": 20,
+    "saas-ops": 20,
+    "devops": 20,
+    "data-engineering": 20,
+    "content-social": 20,
+    "it-ops-security": 20,
+    "project-management": 20,
+    "customer-success": 20,
+    "logistics-operations": 20,
+    "internal-tools": 20,
+    "ai-agents": 20
+  },
+  "patternCount": 8,
+  "entries": [
+    {
+      "slug": "sales-new-lead-intake-router",
+      "category": "sales",
+      "folder": "workflows/generated/open-workflow-library-v0/sales/sales-new-lead-intake-router",
+      "pattern": "webhook-intake-validate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "sales-deal-stage-change-notifier",
+      "category": "sales",
+      "folder": "workflows/generated/open-workflow-library-v0/sales/sales-deal-stage-change-notifier",
+      "pattern": "schedule-fetch-aggregate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "sales-pipeline-weekly-digest",
+      "category": "sales",
+      "folder": "workflows/generated/open-workflow-library-v0/sales/sales-pipeline-weekly-digest",
+      "pattern": "manual-sample-transform-store",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "sales-stalled-deal-monitor",
+      "category": "sales",
+      "folder": "workflows/generated/open-workflow-library-v0/sales/sales-stalled-deal-monitor",
+      "pattern": "webhook-form-crm-create",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "sales-quote-follow-up-reminder",
+      "category": "sales",
+      "folder": "workflows/generated/open-workflow-library-v0/sales/sales-quote-follow-up-reminder",
+      "pattern": "schedule-digest-format",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "sales-contact-sync-to-spreadsheet",
+      "category": "sales",
+      "folder": "workflows/generated/open-workflow-library-v0/sales/sales-contact-sync-to-spreadsheet",
+      "pattern": "webhook-enrich-score-branch",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "sales-lost-deal-feedback-fanout",
+      "category": "sales",
+      "folder": "workflows/generated/open-workflow-library-v0/sales/sales-lost-deal-feedback-fanout",
+      "pattern": "schedule-status-alert",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "sales-inbound-demo-request-router",
+      "category": "sales",
+      "folder": "workflows/generated/open-workflow-library-v0/sales/sales-inbound-demo-request-router",
+      "pattern": "webhook-idempotent-action",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "sales-renewal-watch-checklist",
+      "category": "sales",
+      "folder": "workflows/generated/open-workflow-library-v0/sales/sales-renewal-watch-checklist",
+      "pattern": "webhook-intake-validate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "sales-commission-discrepancy-escalation",
+      "category": "sales",
+      "folder": "workflows/generated/open-workflow-library-v0/sales/sales-commission-discrepancy-escalation",
+      "pattern": "schedule-fetch-aggregate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "sales-daily-activity-rollup",
+      "category": "sales",
+      "folder": "workflows/generated/open-workflow-library-v0/sales/sales-daily-activity-rollup",
+      "pattern": "manual-sample-transform-store",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "sales-duplicate-contact-sweep",
+      "category": "sales",
+      "folder": "workflows/generated/open-workflow-library-v0/sales/sales-duplicate-contact-sweep",
+      "pattern": "webhook-form-crm-create",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "sales-enrichment-lookup-on-new-lead",
+      "category": "sales",
+      "folder": "workflows/generated/open-workflow-library-v0/sales/sales-enrichment-lookup-on-new-lead",
+      "pattern": "schedule-digest-format",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "sales-auto-tagger-account-tier",
+      "category": "sales",
+      "folder": "workflows/generated/open-workflow-library-v0/sales/sales-auto-tagger-account-tier",
+      "pattern": "webhook-enrich-score-branch",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "sales-sla-response-breach-alert",
+      "category": "sales",
+      "folder": "workflows/generated/open-workflow-library-v0/sales/sales-sla-response-breach-alert",
+      "pattern": "schedule-status-alert",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "sales-stale-opportunity-archival",
+      "category": "sales",
+      "folder": "workflows/generated/open-workflow-library-v0/sales/sales-stale-opportunity-archival",
+      "pattern": "webhook-idempotent-action",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "sales-new-account-onboarding-trigger",
+      "category": "sales",
+      "folder": "workflows/generated/open-workflow-library-v0/sales/sales-new-account-onboarding-trigger",
+      "pattern": "webhook-intake-validate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "sales-nps-survey-response-router",
+      "category": "sales",
+      "folder": "workflows/generated/open-workflow-library-v0/sales/sales-nps-survey-response-router",
+      "pattern": "schedule-fetch-aggregate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "sales-territory-assignment-broadcast",
+      "category": "sales",
+      "folder": "workflows/generated/open-workflow-library-v0/sales/sales-territory-assignment-broadcast",
+      "pattern": "manual-sample-transform-store",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "sales-crm-integration-health-probe",
+      "category": "sales",
+      "folder": "workflows/generated/open-workflow-library-v0/sales/sales-crm-integration-health-probe",
+      "pattern": "webhook-form-crm-create",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "marketing-campaign-launch-notifier",
+      "category": "marketing",
+      "folder": "workflows/generated/open-workflow-library-v0/marketing/marketing-campaign-launch-notifier",
+      "pattern": "webhook-intake-validate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "marketing-utm-tagged-link-intake",
+      "category": "marketing",
+      "folder": "workflows/generated/open-workflow-library-v0/marketing/marketing-utm-tagged-link-intake",
+      "pattern": "schedule-fetch-aggregate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "marketing-weekly-campaign-digest",
+      "category": "marketing",
+      "folder": "workflows/generated/open-workflow-library-v0/marketing/marketing-weekly-campaign-digest",
+      "pattern": "manual-sample-transform-store",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "marketing-ad-performance-monitor",
+      "category": "marketing",
+      "folder": "workflows/generated/open-workflow-library-v0/marketing/marketing-ad-performance-monitor",
+      "pattern": "webhook-form-crm-create",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "marketing-abandoned-cart-follow-up",
+      "category": "marketing",
+      "folder": "workflows/generated/open-workflow-library-v0/marketing/marketing-abandoned-cart-follow-up",
+      "pattern": "schedule-digest-format",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "marketing-subscriber-sync-to-list",
+      "category": "marketing",
+      "folder": "workflows/generated/open-workflow-library-v0/marketing/marketing-subscriber-sync-to-list",
+      "pattern": "webhook-enrich-score-branch",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "marketing-multi-channel-launch-fanout",
+      "category": "marketing",
+      "folder": "workflows/generated/open-workflow-library-v0/marketing/marketing-multi-channel-launch-fanout",
+      "pattern": "schedule-status-alert",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "marketing-lead-magnet-form-processor",
+      "category": "marketing",
+      "folder": "workflows/generated/open-workflow-library-v0/marketing/marketing-lead-magnet-form-processor",
+      "pattern": "webhook-idempotent-action",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "marketing-content-checklist-reminder",
+      "category": "marketing",
+      "folder": "workflows/generated/open-workflow-library-v0/marketing/marketing-content-checklist-reminder",
+      "pattern": "webhook-intake-validate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "marketing-campaign-budget-overrun-escalation",
+      "category": "marketing",
+      "folder": "workflows/generated/open-workflow-library-v0/marketing/marketing-campaign-budget-overrun-escalation",
+      "pattern": "schedule-fetch-aggregate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "marketing-daily-engagement-summary",
+      "category": "marketing",
+      "folder": "workflows/generated/open-workflow-library-v0/marketing/marketing-daily-engagement-summary",
+      "pattern": "manual-sample-transform-store",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "marketing-duplicate-subscriber-sweep",
+      "category": "marketing",
+      "folder": "workflows/generated/open-workflow-library-v0/marketing/marketing-duplicate-subscriber-sweep",
+      "pattern": "webhook-form-crm-create",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "marketing-utm-source-enrichment",
+      "category": "marketing",
+      "folder": "workflows/generated/open-workflow-library-v0/marketing/marketing-utm-source-enrichment",
+      "pattern": "schedule-digest-format",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "marketing-audience-segment-auto-tagger",
+      "category": "marketing",
+      "folder": "workflows/generated/open-workflow-library-v0/marketing/marketing-audience-segment-auto-tagger",
+      "pattern": "webhook-enrich-score-branch",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "marketing-email-deliverability-breach-alert",
+      "category": "marketing",
+      "folder": "workflows/generated/open-workflow-library-v0/marketing/marketing-email-deliverability-breach-alert",
+      "pattern": "schedule-status-alert",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "marketing-expired-asset-archival",
+      "category": "marketing",
+      "folder": "workflows/generated/open-workflow-library-v0/marketing/marketing-expired-asset-archival",
+      "pattern": "webhook-idempotent-action",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "marketing-new-subscriber-welcome-trigger",
+      "category": "marketing",
+      "folder": "workflows/generated/open-workflow-library-v0/marketing/marketing-new-subscriber-welcome-trigger",
+      "pattern": "webhook-intake-validate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "marketing-brand-mention-routing",
+      "category": "marketing",
+      "folder": "workflows/generated/open-workflow-library-v0/marketing/marketing-brand-mention-routing",
+      "pattern": "schedule-fetch-aggregate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "marketing-event-rsvp-broadcast",
+      "category": "marketing",
+      "folder": "workflows/generated/open-workflow-library-v0/marketing/marketing-event-rsvp-broadcast",
+      "pattern": "manual-sample-transform-store",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "marketing-marketing-stack-health-probe",
+      "category": "marketing",
+      "folder": "workflows/generated/open-workflow-library-v0/marketing/marketing-marketing-stack-health-probe",
+      "pattern": "webhook-form-crm-create",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "customer-support-inbound-ticket-router",
+      "category": "customer-support",
+      "folder": "workflows/generated/open-workflow-library-v0/customer-support/customer-support-inbound-ticket-router",
+      "pattern": "webhook-intake-validate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "customer-support-priority-change-notifier",
+      "category": "customer-support",
+      "folder": "workflows/generated/open-workflow-library-v0/customer-support/customer-support-priority-change-notifier",
+      "pattern": "schedule-fetch-aggregate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "customer-support-weekly-support-digest",
+      "category": "customer-support",
+      "folder": "workflows/generated/open-workflow-library-v0/customer-support/customer-support-weekly-support-digest",
+      "pattern": "manual-sample-transform-store",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "customer-support-open-ticket-aging-monitor",
+      "category": "customer-support",
+      "folder": "workflows/generated/open-workflow-library-v0/customer-support/customer-support-open-ticket-aging-monitor",
+      "pattern": "webhook-form-crm-create",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "customer-support-first-response-reminder",
+      "category": "customer-support",
+      "folder": "workflows/generated/open-workflow-library-v0/customer-support/customer-support-first-response-reminder",
+      "pattern": "schedule-digest-format",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "customer-support-ticket-sync-to-warehouse",
+      "category": "customer-support",
+      "folder": "workflows/generated/open-workflow-library-v0/customer-support/customer-support-ticket-sync-to-warehouse",
+      "pattern": "webhook-enrich-score-branch",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "customer-support-ticket-escalation-fanout",
+      "category": "customer-support",
+      "folder": "workflows/generated/open-workflow-library-v0/customer-support/customer-support-ticket-escalation-fanout",
+      "pattern": "schedule-status-alert",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "customer-support-contact-form-ticket-processor",
+      "category": "customer-support",
+      "folder": "workflows/generated/open-workflow-library-v0/customer-support/customer-support-contact-form-ticket-processor",
+      "pattern": "webhook-idempotent-action",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "customer-support-post-resolution-checklist",
+      "category": "customer-support",
+      "folder": "workflows/generated/open-workflow-library-v0/customer-support/customer-support-post-resolution-checklist",
+      "pattern": "webhook-intake-validate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "customer-support-vip-customer-escalation",
+      "category": "customer-support",
+      "folder": "workflows/generated/open-workflow-library-v0/customer-support/customer-support-vip-customer-escalation",
+      "pattern": "schedule-fetch-aggregate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "customer-support-daily-csat-summary",
+      "category": "customer-support",
+      "folder": "workflows/generated/open-workflow-library-v0/customer-support/customer-support-daily-csat-summary",
+      "pattern": "manual-sample-transform-store",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "customer-support-duplicate-ticket-sweep",
+      "category": "customer-support",
+      "folder": "workflows/generated/open-workflow-library-v0/customer-support/customer-support-duplicate-ticket-sweep",
+      "pattern": "webhook-form-crm-create",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "customer-support-contact-enrichment-on-ticket",
+      "category": "customer-support",
+      "folder": "workflows/generated/open-workflow-library-v0/customer-support/customer-support-contact-enrichment-on-ticket",
+      "pattern": "schedule-digest-format",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "customer-support-ticket-category-auto-tagger",
+      "category": "customer-support",
+      "folder": "workflows/generated/open-workflow-library-v0/customer-support/customer-support-ticket-category-auto-tagger",
+      "pattern": "webhook-enrich-score-branch",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "customer-support-sla-breach-alert",
+      "category": "customer-support",
+      "folder": "workflows/generated/open-workflow-library-v0/customer-support/customer-support-sla-breach-alert",
+      "pattern": "schedule-status-alert",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "customer-support-stale-pending-ticket-archival",
+      "category": "customer-support",
+      "folder": "workflows/generated/open-workflow-library-v0/customer-support/customer-support-stale-pending-ticket-archival",
+      "pattern": "webhook-idempotent-action",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "customer-support-new-customer-welcome-trigger",
+      "category": "customer-support",
+      "folder": "workflows/generated/open-workflow-library-v0/customer-support/customer-support-new-customer-welcome-trigger",
+      "pattern": "webhook-intake-validate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "customer-support-csat-survey-response-router",
+      "category": "customer-support",
+      "folder": "workflows/generated/open-workflow-library-v0/customer-support/customer-support-csat-survey-response-router",
+      "pattern": "schedule-fetch-aggregate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "customer-support-status-page-incident-broadcast",
+      "category": "customer-support",
+      "folder": "workflows/generated/open-workflow-library-v0/customer-support/customer-support-status-page-incident-broadcast",
+      "pattern": "manual-sample-transform-store",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "customer-support-helpdesk-integration-health-probe",
+      "category": "customer-support",
+      "folder": "workflows/generated/open-workflow-library-v0/customer-support/customer-support-helpdesk-integration-health-probe",
+      "pattern": "webhook-form-crm-create",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "ecommerce-new-order-intake-router",
+      "category": "ecommerce",
+      "folder": "workflows/generated/open-workflow-library-v0/ecommerce/ecommerce-new-order-intake-router",
+      "pattern": "webhook-intake-validate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "ecommerce-order-status-change-notifier",
+      "category": "ecommerce",
+      "folder": "workflows/generated/open-workflow-library-v0/ecommerce/ecommerce-order-status-change-notifier",
+      "pattern": "schedule-fetch-aggregate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "ecommerce-weekly-sales-digest",
+      "category": "ecommerce",
+      "folder": "workflows/generated/open-workflow-library-v0/ecommerce/ecommerce-weekly-sales-digest",
+      "pattern": "manual-sample-transform-store",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "ecommerce-low-stock-monitor",
+      "category": "ecommerce",
+      "folder": "workflows/generated/open-workflow-library-v0/ecommerce/ecommerce-low-stock-monitor",
+      "pattern": "webhook-form-crm-create",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "ecommerce-post-purchase-follow-up",
+      "category": "ecommerce",
+      "folder": "workflows/generated/open-workflow-library-v0/ecommerce/ecommerce-post-purchase-follow-up",
+      "pattern": "schedule-digest-format",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "ecommerce-orders-sync-to-spreadsheet",
+      "category": "ecommerce",
+      "folder": "workflows/generated/open-workflow-library-v0/ecommerce/ecommerce-orders-sync-to-spreadsheet",
+      "pattern": "webhook-enrich-score-branch",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "ecommerce-refund-request-fanout",
+      "category": "ecommerce",
+      "folder": "workflows/generated/open-workflow-library-v0/ecommerce/ecommerce-refund-request-fanout",
+      "pattern": "schedule-status-alert",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "ecommerce-checkout-form-processor",
+      "category": "ecommerce",
+      "folder": "workflows/generated/open-workflow-library-v0/ecommerce/ecommerce-checkout-form-processor",
+      "pattern": "webhook-idempotent-action",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "ecommerce-shipping-checklist-reminder",
+      "category": "ecommerce",
+      "folder": "workflows/generated/open-workflow-library-v0/ecommerce/ecommerce-shipping-checklist-reminder",
+      "pattern": "webhook-intake-validate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "ecommerce-chargeback-escalation",
+      "category": "ecommerce",
+      "folder": "workflows/generated/open-workflow-library-v0/ecommerce/ecommerce-chargeback-escalation",
+      "pattern": "schedule-fetch-aggregate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "ecommerce-daily-revenue-summary",
+      "category": "ecommerce",
+      "folder": "workflows/generated/open-workflow-library-v0/ecommerce/ecommerce-daily-revenue-summary",
+      "pattern": "manual-sample-transform-store",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "ecommerce-duplicate-order-sweep",
+      "category": "ecommerce",
+      "folder": "workflows/generated/open-workflow-library-v0/ecommerce/ecommerce-duplicate-order-sweep",
+      "pattern": "webhook-form-crm-create",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "ecommerce-customer-enrichment-on-purchase",
+      "category": "ecommerce",
+      "folder": "workflows/generated/open-workflow-library-v0/ecommerce/ecommerce-customer-enrichment-on-purchase",
+      "pattern": "schedule-digest-format",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "ecommerce-order-tag-auto-classifier",
+      "category": "ecommerce",
+      "folder": "workflows/generated/open-workflow-library-v0/ecommerce/ecommerce-order-tag-auto-classifier",
+      "pattern": "webhook-enrich-score-branch",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "ecommerce-fulfillment-sla-alert",
+      "category": "ecommerce",
+      "folder": "workflows/generated/open-workflow-library-v0/ecommerce/ecommerce-fulfillment-sla-alert",
+      "pattern": "schedule-status-alert",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "ecommerce-inactive-customer-archival",
+      "category": "ecommerce",
+      "folder": "workflows/generated/open-workflow-library-v0/ecommerce/ecommerce-inactive-customer-archival",
+      "pattern": "webhook-idempotent-action",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "ecommerce-new-customer-welcome-trigger",
+      "category": "ecommerce",
+      "folder": "workflows/generated/open-workflow-library-v0/ecommerce/ecommerce-new-customer-welcome-trigger",
+      "pattern": "webhook-intake-validate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "ecommerce-product-review-router",
+      "category": "ecommerce",
+      "folder": "workflows/generated/open-workflow-library-v0/ecommerce/ecommerce-product-review-router",
+      "pattern": "schedule-fetch-aggregate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "ecommerce-flash-sale-launch-broadcast",
+      "category": "ecommerce",
+      "folder": "workflows/generated/open-workflow-library-v0/ecommerce/ecommerce-flash-sale-launch-broadcast",
+      "pattern": "manual-sample-transform-store",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "ecommerce-store-integration-health-probe",
+      "category": "ecommerce",
+      "folder": "workflows/generated/open-workflow-library-v0/ecommerce/ecommerce-store-integration-health-probe",
+      "pattern": "webhook-form-crm-create",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "healthcare-admin-patient-intake-form-routing",
+      "category": "healthcare-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/healthcare-admin/healthcare-admin-patient-intake-form-routing",
+      "pattern": "webhook-intake-validate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "healthcare-admin-referral-status-change-notifier",
+      "category": "healthcare-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/healthcare-admin/healthcare-admin-referral-status-change-notifier",
+      "pattern": "schedule-fetch-aggregate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "healthcare-admin-weekly-admin-digest",
+      "category": "healthcare-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/healthcare-admin/healthcare-admin-weekly-admin-digest",
+      "pattern": "manual-sample-transform-store",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "healthcare-admin-missed-call-follow-up-monitor",
+      "category": "healthcare-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/healthcare-admin/healthcare-admin-missed-call-follow-up-monitor",
+      "pattern": "webhook-form-crm-create",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "healthcare-admin-appointment-reminder-followup",
+      "category": "healthcare-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/healthcare-admin/healthcare-admin-appointment-reminder-followup",
+      "pattern": "schedule-digest-format",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "healthcare-admin-intake-records-sync-to-warehouse",
+      "category": "healthcare-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/healthcare-admin/healthcare-admin-intake-records-sync-to-warehouse",
+      "pattern": "webhook-enrich-score-branch",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "healthcare-admin-front-desk-escalation-fanout",
+      "category": "healthcare-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/healthcare-admin/healthcare-admin-front-desk-escalation-fanout",
+      "pattern": "schedule-status-alert",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "healthcare-admin-new-patient-form-processor",
+      "category": "healthcare-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/healthcare-admin/healthcare-admin-new-patient-form-processor",
+      "pattern": "webhook-idempotent-action",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "healthcare-admin-document-checklist-reminder",
+      "category": "healthcare-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/healthcare-admin/healthcare-admin-document-checklist-reminder",
+      "pattern": "webhook-intake-validate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "healthcare-admin-billing-question-escalation",
+      "category": "healthcare-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/healthcare-admin/healthcare-admin-billing-question-escalation",
+      "pattern": "schedule-fetch-aggregate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "healthcare-admin-daily-no-show-summary",
+      "category": "healthcare-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/healthcare-admin/healthcare-admin-daily-no-show-summary",
+      "pattern": "manual-sample-transform-store",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "healthcare-admin-duplicate-patient-record-sweep",
+      "category": "healthcare-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/healthcare-admin/healthcare-admin-duplicate-patient-record-sweep",
+      "pattern": "webhook-form-crm-create",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "healthcare-admin-payer-eligibility-lookup",
+      "category": "healthcare-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/healthcare-admin/healthcare-admin-payer-eligibility-lookup",
+      "pattern": "schedule-digest-format",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "healthcare-admin-intake-priority-auto-tagger",
+      "category": "healthcare-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/healthcare-admin/healthcare-admin-intake-priority-auto-tagger",
+      "pattern": "webhook-enrich-score-branch",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "healthcare-admin-response-time-breach-alert",
+      "category": "healthcare-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/healthcare-admin/healthcare-admin-response-time-breach-alert",
+      "pattern": "schedule-status-alert",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "healthcare-admin-inactive-patient-record-archival",
+      "category": "healthcare-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/healthcare-admin/healthcare-admin-inactive-patient-record-archival",
+      "pattern": "webhook-idempotent-action",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "healthcare-admin-new-patient-onboarding-trigger",
+      "category": "healthcare-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/healthcare-admin/healthcare-admin-new-patient-onboarding-trigger",
+      "pattern": "webhook-intake-validate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "healthcare-admin-intake-survey-response-router",
+      "category": "healthcare-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/healthcare-admin/healthcare-admin-intake-survey-response-router",
+      "pattern": "schedule-fetch-aggregate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "healthcare-admin-appointment-change-broadcast",
+      "category": "healthcare-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/healthcare-admin/healthcare-admin-appointment-change-broadcast",
+      "pattern": "manual-sample-transform-store",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "healthcare-admin-ehr-integration-health-probe",
+      "category": "healthcare-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/healthcare-admin/healthcare-admin-ehr-integration-health-probe",
+      "pattern": "webhook-form-crm-create",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "homecare-admin-caregiver-shift-intake-router",
+      "category": "homecare-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/homecare-admin/homecare-admin-caregiver-shift-intake-router",
+      "pattern": "webhook-intake-validate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "homecare-admin-visit-status-change-notifier",
+      "category": "homecare-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/homecare-admin/homecare-admin-visit-status-change-notifier",
+      "pattern": "schedule-fetch-aggregate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "homecare-admin-weekly-staffing-digest",
+      "category": "homecare-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/homecare-admin/homecare-admin-weekly-staffing-digest",
+      "pattern": "manual-sample-transform-store",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "homecare-admin-missed-evv-clock-in-monitor",
+      "category": "homecare-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/homecare-admin/homecare-admin-missed-evv-clock-in-monitor",
+      "pattern": "webhook-form-crm-create",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "homecare-admin-family-followup-reminder",
+      "category": "homecare-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/homecare-admin/homecare-admin-family-followup-reminder",
+      "pattern": "schedule-digest-format",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "homecare-admin-shift-records-sync-to-spreadsheet",
+      "category": "homecare-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/homecare-admin/homecare-admin-shift-records-sync-to-spreadsheet",
+      "pattern": "webhook-enrich-score-branch",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "homecare-admin-escalation-fanout-to-on-call",
+      "category": "homecare-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/homecare-admin/homecare-admin-escalation-fanout-to-on-call",
+      "pattern": "schedule-status-alert",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "homecare-admin-referral-intake-form-processor",
+      "category": "homecare-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/homecare-admin/homecare-admin-referral-intake-form-processor",
+      "pattern": "webhook-idempotent-action",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "homecare-admin-compliance-document-checklist",
+      "category": "homecare-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/homecare-admin/homecare-admin-compliance-document-checklist",
+      "pattern": "webhook-intake-validate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "homecare-admin-complaint-escalation",
+      "category": "homecare-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/homecare-admin/homecare-admin-complaint-escalation",
+      "pattern": "schedule-fetch-aggregate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "homecare-admin-daily-coverage-summary",
+      "category": "homecare-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/homecare-admin/homecare-admin-daily-coverage-summary",
+      "pattern": "manual-sample-transform-store",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "homecare-admin-duplicate-client-record-sweep",
+      "category": "homecare-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/homecare-admin/homecare-admin-duplicate-client-record-sweep",
+      "pattern": "webhook-form-crm-create",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "homecare-admin-caregiver-credential-lookup",
+      "category": "homecare-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/homecare-admin/homecare-admin-caregiver-credential-lookup",
+      "pattern": "schedule-digest-format",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "homecare-admin-visit-priority-auto-tagger",
+      "category": "homecare-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/homecare-admin/homecare-admin-visit-priority-auto-tagger",
+      "pattern": "webhook-enrich-score-branch",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "homecare-admin-evv-late-clock-in-alert",
+      "category": "homecare-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/homecare-admin/homecare-admin-evv-late-clock-in-alert",
+      "pattern": "schedule-status-alert",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "homecare-admin-inactive-client-archival",
+      "category": "homecare-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/homecare-admin/homecare-admin-inactive-client-archival",
+      "pattern": "webhook-idempotent-action",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "homecare-admin-new-client-onboarding-trigger",
+      "category": "homecare-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/homecare-admin/homecare-admin-new-client-onboarding-trigger",
+      "pattern": "webhook-intake-validate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "homecare-admin-family-faq-routing",
+      "category": "homecare-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/homecare-admin/homecare-admin-family-faq-routing",
+      "pattern": "schedule-fetch-aggregate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "homecare-admin-shift-change-broadcast",
+      "category": "homecare-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/homecare-admin/homecare-admin-shift-change-broadcast",
+      "pattern": "manual-sample-transform-store",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "homecare-admin-scheduling-integration-health-probe",
+      "category": "homecare-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/homecare-admin/homecare-admin-scheduling-integration-health-probe",
+      "pattern": "webhook-form-crm-create",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "hr-recruiting-applicant-intake-router",
+      "category": "hr-recruiting",
+      "folder": "workflows/generated/open-workflow-library-v0/hr-recruiting/hr-recruiting-applicant-intake-router",
+      "pattern": "webhook-intake-validate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "hr-recruiting-interview-stage-change-notifier",
+      "category": "hr-recruiting",
+      "folder": "workflows/generated/open-workflow-library-v0/hr-recruiting/hr-recruiting-interview-stage-change-notifier",
+      "pattern": "schedule-fetch-aggregate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "hr-recruiting-weekly-pipeline-digest",
+      "category": "hr-recruiting",
+      "folder": "workflows/generated/open-workflow-library-v0/hr-recruiting/hr-recruiting-weekly-pipeline-digest",
+      "pattern": "manual-sample-transform-store",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "hr-recruiting-stalled-candidate-monitor",
+      "category": "hr-recruiting",
+      "folder": "workflows/generated/open-workflow-library-v0/hr-recruiting/hr-recruiting-stalled-candidate-monitor",
+      "pattern": "webhook-form-crm-create",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "hr-recruiting-post-interview-followup",
+      "category": "hr-recruiting",
+      "folder": "workflows/generated/open-workflow-library-v0/hr-recruiting/hr-recruiting-post-interview-followup",
+      "pattern": "schedule-digest-format",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "hr-recruiting-candidate-sync-to-spreadsheet",
+      "category": "hr-recruiting",
+      "folder": "workflows/generated/open-workflow-library-v0/hr-recruiting/hr-recruiting-candidate-sync-to-spreadsheet",
+      "pattern": "webhook-enrich-score-branch",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "hr-recruiting-offer-approval-fanout",
+      "category": "hr-recruiting",
+      "folder": "workflows/generated/open-workflow-library-v0/hr-recruiting/hr-recruiting-offer-approval-fanout",
+      "pattern": "schedule-status-alert",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "hr-recruiting-careers-form-processor",
+      "category": "hr-recruiting",
+      "folder": "workflows/generated/open-workflow-library-v0/hr-recruiting/hr-recruiting-careers-form-processor",
+      "pattern": "webhook-idempotent-action",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "hr-recruiting-onboarding-document-checklist",
+      "category": "hr-recruiting",
+      "folder": "workflows/generated/open-workflow-library-v0/hr-recruiting/hr-recruiting-onboarding-document-checklist",
+      "pattern": "webhook-intake-validate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "hr-recruiting-background-check-escalation",
+      "category": "hr-recruiting",
+      "folder": "workflows/generated/open-workflow-library-v0/hr-recruiting/hr-recruiting-background-check-escalation",
+      "pattern": "schedule-fetch-aggregate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "hr-recruiting-daily-recruiter-rollup",
+      "category": "hr-recruiting",
+      "folder": "workflows/generated/open-workflow-library-v0/hr-recruiting/hr-recruiting-daily-recruiter-rollup",
+      "pattern": "manual-sample-transform-store",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "hr-recruiting-duplicate-candidate-sweep",
+      "category": "hr-recruiting",
+      "folder": "workflows/generated/open-workflow-library-v0/hr-recruiting/hr-recruiting-duplicate-candidate-sweep",
+      "pattern": "webhook-form-crm-create",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "hr-recruiting-resume-skills-enrichment",
+      "category": "hr-recruiting",
+      "folder": "workflows/generated/open-workflow-library-v0/hr-recruiting/hr-recruiting-resume-skills-enrichment",
+      "pattern": "schedule-digest-format",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "hr-recruiting-candidate-stage-auto-tagger",
+      "category": "hr-recruiting",
+      "folder": "workflows/generated/open-workflow-library-v0/hr-recruiting/hr-recruiting-candidate-stage-auto-tagger",
+      "pattern": "webhook-enrich-score-branch",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "hr-recruiting-time-to-hire-breach-alert",
+      "category": "hr-recruiting",
+      "folder": "workflows/generated/open-workflow-library-v0/hr-recruiting/hr-recruiting-time-to-hire-breach-alert",
+      "pattern": "schedule-status-alert",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "hr-recruiting-inactive-candidate-archival",
+      "category": "hr-recruiting",
+      "folder": "workflows/generated/open-workflow-library-v0/hr-recruiting/hr-recruiting-inactive-candidate-archival",
+      "pattern": "webhook-idempotent-action",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "hr-recruiting-new-hire-onboarding-trigger",
+      "category": "hr-recruiting",
+      "folder": "workflows/generated/open-workflow-library-v0/hr-recruiting/hr-recruiting-new-hire-onboarding-trigger",
+      "pattern": "webhook-intake-validate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "hr-recruiting-exit-interview-response-router",
+      "category": "hr-recruiting",
+      "folder": "workflows/generated/open-workflow-library-v0/hr-recruiting/hr-recruiting-exit-interview-response-router",
+      "pattern": "schedule-fetch-aggregate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "hr-recruiting-offer-letter-broadcast",
+      "category": "hr-recruiting",
+      "folder": "workflows/generated/open-workflow-library-v0/hr-recruiting/hr-recruiting-offer-letter-broadcast",
+      "pattern": "manual-sample-transform-store",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "hr-recruiting-ats-integration-health-probe",
+      "category": "hr-recruiting",
+      "folder": "workflows/generated/open-workflow-library-v0/hr-recruiting/hr-recruiting-ats-integration-health-probe",
+      "pattern": "webhook-form-crm-create",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "finance-admin-invoice-intake-router",
+      "category": "finance-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/finance-admin/finance-admin-invoice-intake-router",
+      "pattern": "webhook-intake-validate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "finance-admin-invoice-status-change-notifier",
+      "category": "finance-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/finance-admin/finance-admin-invoice-status-change-notifier",
+      "pattern": "schedule-fetch-aggregate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "finance-admin-weekly-finance-digest",
+      "category": "finance-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/finance-admin/finance-admin-weekly-finance-digest",
+      "pattern": "manual-sample-transform-store",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "finance-admin-overdue-invoice-monitor",
+      "category": "finance-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/finance-admin/finance-admin-overdue-invoice-monitor",
+      "pattern": "webhook-form-crm-create",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "finance-admin-payment-reminder-followup",
+      "category": "finance-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/finance-admin/finance-admin-payment-reminder-followup",
+      "pattern": "schedule-digest-format",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "finance-admin-transactions-sync-to-warehouse",
+      "category": "finance-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/finance-admin/finance-admin-transactions-sync-to-warehouse",
+      "pattern": "webhook-enrich-score-branch",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "finance-admin-expense-approval-fanout",
+      "category": "finance-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/finance-admin/finance-admin-expense-approval-fanout",
+      "pattern": "schedule-status-alert",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "finance-admin-vendor-form-processor",
+      "category": "finance-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/finance-admin/finance-admin-vendor-form-processor",
+      "pattern": "webhook-idempotent-action",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "finance-admin-month-end-close-checklist",
+      "category": "finance-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/finance-admin/finance-admin-month-end-close-checklist",
+      "pattern": "webhook-intake-validate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "finance-admin-budget-variance-escalation",
+      "category": "finance-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/finance-admin/finance-admin-budget-variance-escalation",
+      "pattern": "schedule-fetch-aggregate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "finance-admin-daily-cashflow-summary",
+      "category": "finance-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/finance-admin/finance-admin-daily-cashflow-summary",
+      "pattern": "manual-sample-transform-store",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "finance-admin-duplicate-vendor-sweep",
+      "category": "finance-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/finance-admin/finance-admin-duplicate-vendor-sweep",
+      "pattern": "webhook-form-crm-create",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "finance-admin-vendor-enrichment-lookup",
+      "category": "finance-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/finance-admin/finance-admin-vendor-enrichment-lookup",
+      "pattern": "schedule-digest-format",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "finance-admin-expense-category-auto-tagger",
+      "category": "finance-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/finance-admin/finance-admin-expense-category-auto-tagger",
+      "pattern": "webhook-enrich-score-branch",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "finance-admin-ap-aging-breach-alert",
+      "category": "finance-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/finance-admin/finance-admin-ap-aging-breach-alert",
+      "pattern": "schedule-status-alert",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "finance-admin-closed-account-archival",
+      "category": "finance-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/finance-admin/finance-admin-closed-account-archival",
+      "pattern": "webhook-idempotent-action",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "finance-admin-new-vendor-onboarding-trigger",
+      "category": "finance-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/finance-admin/finance-admin-new-vendor-onboarding-trigger",
+      "pattern": "webhook-intake-validate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "finance-admin-audit-survey-response-router",
+      "category": "finance-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/finance-admin/finance-admin-audit-survey-response-router",
+      "pattern": "schedule-fetch-aggregate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "finance-admin-approval-decision-broadcast",
+      "category": "finance-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/finance-admin/finance-admin-approval-decision-broadcast",
+      "pattern": "manual-sample-transform-store",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "finance-admin-accounting-integration-health-probe",
+      "category": "finance-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/finance-admin/finance-admin-accounting-integration-health-probe",
+      "pattern": "webhook-form-crm-create",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "legal-admin-matter-intake-router",
+      "category": "legal-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/legal-admin/legal-admin-matter-intake-router",
+      "pattern": "webhook-intake-validate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "legal-admin-matter-status-change-notifier",
+      "category": "legal-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/legal-admin/legal-admin-matter-status-change-notifier",
+      "pattern": "schedule-fetch-aggregate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "legal-admin-weekly-matter-digest",
+      "category": "legal-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/legal-admin/legal-admin-weekly-matter-digest",
+      "pattern": "manual-sample-transform-store",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "legal-admin-stalled-matter-monitor",
+      "category": "legal-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/legal-admin/legal-admin-stalled-matter-monitor",
+      "pattern": "webhook-form-crm-create",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "legal-admin-court-deadline-reminder",
+      "category": "legal-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/legal-admin/legal-admin-court-deadline-reminder",
+      "pattern": "schedule-digest-format",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "legal-admin-contract-sync-to-spreadsheet",
+      "category": "legal-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/legal-admin/legal-admin-contract-sync-to-spreadsheet",
+      "pattern": "webhook-enrich-score-branch",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "legal-admin-conflict-check-fanout",
+      "category": "legal-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/legal-admin/legal-admin-conflict-check-fanout",
+      "pattern": "schedule-status-alert",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "legal-admin-client-intake-form-processor",
+      "category": "legal-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/legal-admin/legal-admin-client-intake-form-processor",
+      "pattern": "webhook-idempotent-action",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "legal-admin-compliance-document-checklist",
+      "category": "legal-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/legal-admin/legal-admin-compliance-document-checklist",
+      "pattern": "webhook-intake-validate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "legal-admin-nda-breach-escalation",
+      "category": "legal-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/legal-admin/legal-admin-nda-breach-escalation",
+      "pattern": "schedule-fetch-aggregate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "legal-admin-daily-billable-hours-rollup",
+      "category": "legal-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/legal-admin/legal-admin-daily-billable-hours-rollup",
+      "pattern": "manual-sample-transform-store",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "legal-admin-duplicate-matter-sweep",
+      "category": "legal-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/legal-admin/legal-admin-duplicate-matter-sweep",
+      "pattern": "webhook-form-crm-create",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "legal-admin-counterparty-enrichment-lookup",
+      "category": "legal-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/legal-admin/legal-admin-counterparty-enrichment-lookup",
+      "pattern": "schedule-digest-format",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "legal-admin-matter-area-auto-tagger",
+      "category": "legal-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/legal-admin/legal-admin-matter-area-auto-tagger",
+      "pattern": "webhook-enrich-score-branch",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "legal-admin-filing-sla-breach-alert",
+      "category": "legal-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/legal-admin/legal-admin-filing-sla-breach-alert",
+      "pattern": "schedule-status-alert",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "legal-admin-closed-matter-archival",
+      "category": "legal-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/legal-admin/legal-admin-closed-matter-archival",
+      "pattern": "webhook-idempotent-action",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "legal-admin-new-client-onboarding-trigger",
+      "category": "legal-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/legal-admin/legal-admin-new-client-onboarding-trigger",
+      "pattern": "webhook-intake-validate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "legal-admin-client-feedback-response-router",
+      "category": "legal-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/legal-admin/legal-admin-client-feedback-response-router",
+      "pattern": "schedule-fetch-aggregate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "legal-admin-filing-completion-broadcast",
+      "category": "legal-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/legal-admin/legal-admin-filing-completion-broadcast",
+      "pattern": "manual-sample-transform-store",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "legal-admin-matter-mgmt-integration-health-probe",
+      "category": "legal-admin",
+      "folder": "workflows/generated/open-workflow-library-v0/legal-admin/legal-admin-matter-mgmt-integration-health-probe",
+      "pattern": "webhook-form-crm-create",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "education-enrollment-intake-router",
+      "category": "education",
+      "folder": "workflows/generated/open-workflow-library-v0/education/education-enrollment-intake-router",
+      "pattern": "webhook-intake-validate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "education-enrollment-status-change-notifier",
+      "category": "education",
+      "folder": "workflows/generated/open-workflow-library-v0/education/education-enrollment-status-change-notifier",
+      "pattern": "schedule-fetch-aggregate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "education-weekly-academic-digest",
+      "category": "education",
+      "folder": "workflows/generated/open-workflow-library-v0/education/education-weekly-academic-digest",
+      "pattern": "manual-sample-transform-store",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "education-at-risk-student-monitor",
+      "category": "education",
+      "folder": "workflows/generated/open-workflow-library-v0/education/education-at-risk-student-monitor",
+      "pattern": "webhook-form-crm-create",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "education-assignment-reminder-followup",
+      "category": "education",
+      "folder": "workflows/generated/open-workflow-library-v0/education/education-assignment-reminder-followup",
+      "pattern": "schedule-digest-format",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "education-course-roster-sync-to-spreadsheet",
+      "category": "education",
+      "folder": "workflows/generated/open-workflow-library-v0/education/education-course-roster-sync-to-spreadsheet",
+      "pattern": "webhook-enrich-score-branch",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "education-parent-update-fanout",
+      "category": "education",
+      "folder": "workflows/generated/open-workflow-library-v0/education/education-parent-update-fanout",
+      "pattern": "schedule-status-alert",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "education-course-registration-form-processor",
+      "category": "education",
+      "folder": "workflows/generated/open-workflow-library-v0/education/education-course-registration-form-processor",
+      "pattern": "webhook-idempotent-action",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "education-onboarding-document-checklist",
+      "category": "education",
+      "folder": "workflows/generated/open-workflow-library-v0/education/education-onboarding-document-checklist",
+      "pattern": "webhook-intake-validate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "education-misconduct-escalation",
+      "category": "education",
+      "folder": "workflows/generated/open-workflow-library-v0/education/education-misconduct-escalation",
+      "pattern": "schedule-fetch-aggregate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "education-daily-attendance-summary",
+      "category": "education",
+      "folder": "workflows/generated/open-workflow-library-v0/education/education-daily-attendance-summary",
+      "pattern": "manual-sample-transform-store",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "education-duplicate-student-record-sweep",
+      "category": "education",
+      "folder": "workflows/generated/open-workflow-library-v0/education/education-duplicate-student-record-sweep",
+      "pattern": "webhook-form-crm-create",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "education-transcript-enrichment-lookup",
+      "category": "education",
+      "folder": "workflows/generated/open-workflow-library-v0/education/education-transcript-enrichment-lookup",
+      "pattern": "schedule-digest-format",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "education-course-track-auto-tagger",
+      "category": "education",
+      "folder": "workflows/generated/open-workflow-library-v0/education/education-course-track-auto-tagger",
+      "pattern": "webhook-enrich-score-branch",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "education-grade-submission-breach-alert",
+      "category": "education",
+      "folder": "workflows/generated/open-workflow-library-v0/education/education-grade-submission-breach-alert",
+      "pattern": "schedule-status-alert",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "education-inactive-account-archival",
+      "category": "education",
+      "folder": "workflows/generated/open-workflow-library-v0/education/education-inactive-account-archival",
+      "pattern": "webhook-idempotent-action",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "education-new-student-onboarding-trigger",
+      "category": "education",
+      "folder": "workflows/generated/open-workflow-library-v0/education/education-new-student-onboarding-trigger",
+      "pattern": "webhook-intake-validate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "education-course-survey-response-router",
+      "category": "education",
+      "folder": "workflows/generated/open-workflow-library-v0/education/education-course-survey-response-router",
+      "pattern": "schedule-fetch-aggregate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "education-schedule-change-broadcast",
+      "category": "education",
+      "folder": "workflows/generated/open-workflow-library-v0/education/education-schedule-change-broadcast",
+      "pattern": "manual-sample-transform-store",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "education-lms-integration-health-probe",
+      "category": "education",
+      "folder": "workflows/generated/open-workflow-library-v0/education/education-lms-integration-health-probe",
+      "pattern": "webhook-form-crm-create",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "real-estate-lead-intake-router",
+      "category": "real-estate",
+      "folder": "workflows/generated/open-workflow-library-v0/real-estate/real-estate-lead-intake-router",
+      "pattern": "webhook-intake-validate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "real-estate-listing-status-change-notifier",
+      "category": "real-estate",
+      "folder": "workflows/generated/open-workflow-library-v0/real-estate/real-estate-listing-status-change-notifier",
+      "pattern": "schedule-fetch-aggregate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "real-estate-weekly-listings-digest",
+      "category": "real-estate",
+      "folder": "workflows/generated/open-workflow-library-v0/real-estate/real-estate-weekly-listings-digest",
+      "pattern": "manual-sample-transform-store",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "real-estate-price-change-monitor",
+      "category": "real-estate",
+      "folder": "workflows/generated/open-workflow-library-v0/real-estate/real-estate-price-change-monitor",
+      "pattern": "webhook-form-crm-create",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "real-estate-showing-reminder-followup",
+      "category": "real-estate",
+      "folder": "workflows/generated/open-workflow-library-v0/real-estate/real-estate-showing-reminder-followup",
+      "pattern": "schedule-digest-format",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "real-estate-listings-sync-to-spreadsheet",
+      "category": "real-estate",
+      "folder": "workflows/generated/open-workflow-library-v0/real-estate/real-estate-listings-sync-to-spreadsheet",
+      "pattern": "webhook-enrich-score-branch",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "real-estate-offer-update-fanout",
+      "category": "real-estate",
+      "folder": "workflows/generated/open-workflow-library-v0/real-estate/real-estate-offer-update-fanout",
+      "pattern": "schedule-status-alert",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "real-estate-showing-request-form-processor",
+      "category": "real-estate",
+      "folder": "workflows/generated/open-workflow-library-v0/real-estate/real-estate-showing-request-form-processor",
+      "pattern": "webhook-idempotent-action",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "real-estate-closing-document-checklist",
+      "category": "real-estate",
+      "folder": "workflows/generated/open-workflow-library-v0/real-estate/real-estate-closing-document-checklist",
+      "pattern": "webhook-intake-validate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "real-estate-inspection-issue-escalation",
+      "category": "real-estate",
+      "folder": "workflows/generated/open-workflow-library-v0/real-estate/real-estate-inspection-issue-escalation",
+      "pattern": "schedule-fetch-aggregate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "real-estate-daily-pipeline-summary",
+      "category": "real-estate",
+      "folder": "workflows/generated/open-workflow-library-v0/real-estate/real-estate-daily-pipeline-summary",
+      "pattern": "manual-sample-transform-store",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "real-estate-duplicate-listing-sweep",
+      "category": "real-estate",
+      "folder": "workflows/generated/open-workflow-library-v0/real-estate/real-estate-duplicate-listing-sweep",
+      "pattern": "webhook-form-crm-create",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "real-estate-property-enrichment-lookup",
+      "category": "real-estate",
+      "folder": "workflows/generated/open-workflow-library-v0/real-estate/real-estate-property-enrichment-lookup",
+      "pattern": "schedule-digest-format",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "real-estate-listing-type-auto-tagger",
+      "category": "real-estate",
+      "folder": "workflows/generated/open-workflow-library-v0/real-estate/real-estate-listing-type-auto-tagger",
+      "pattern": "webhook-enrich-score-branch",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "real-estate-offer-response-sla-alert",
+      "category": "real-estate",
+      "folder": "workflows/generated/open-workflow-library-v0/real-estate/real-estate-offer-response-sla-alert",
+      "pattern": "schedule-status-alert",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "real-estate-expired-listing-archival",
+      "category": "real-estate",
+      "folder": "workflows/generated/open-workflow-library-v0/real-estate/real-estate-expired-listing-archival",
+      "pattern": "webhook-idempotent-action",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "real-estate-new-client-onboarding-trigger",
+      "category": "real-estate",
+      "folder": "workflows/generated/open-workflow-library-v0/real-estate/real-estate-new-client-onboarding-trigger",
+      "pattern": "webhook-intake-validate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "real-estate-buyer-survey-response-router",
+      "category": "real-estate",
+      "folder": "workflows/generated/open-workflow-library-v0/real-estate/real-estate-buyer-survey-response-router",
+      "pattern": "schedule-fetch-aggregate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "real-estate-open-house-broadcast",
+      "category": "real-estate",
+      "folder": "workflows/generated/open-workflow-library-v0/real-estate/real-estate-open-house-broadcast",
+      "pattern": "manual-sample-transform-store",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "real-estate-mls-integration-health-probe",
+      "category": "real-estate",
+      "folder": "workflows/generated/open-workflow-library-v0/real-estate/real-estate-mls-integration-health-probe",
+      "pattern": "webhook-form-crm-create",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "saas-ops-trial-signup-intake-router",
+      "category": "saas-ops",
+      "folder": "workflows/generated/open-workflow-library-v0/saas-ops/saas-ops-trial-signup-intake-router",
+      "pattern": "webhook-intake-validate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "saas-ops-plan-change-notifier",
+      "category": "saas-ops",
+      "folder": "workflows/generated/open-workflow-library-v0/saas-ops/saas-ops-plan-change-notifier",
+      "pattern": "schedule-fetch-aggregate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "saas-ops-weekly-usage-digest",
+      "category": "saas-ops",
+      "folder": "workflows/generated/open-workflow-library-v0/saas-ops/saas-ops-weekly-usage-digest",
+      "pattern": "manual-sample-transform-store",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "saas-ops-low-engagement-monitor",
+      "category": "saas-ops",
+      "folder": "workflows/generated/open-workflow-library-v0/saas-ops/saas-ops-low-engagement-monitor",
+      "pattern": "webhook-form-crm-create",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "saas-ops-trial-end-reminder",
+      "category": "saas-ops",
+      "folder": "workflows/generated/open-workflow-library-v0/saas-ops/saas-ops-trial-end-reminder",
+      "pattern": "schedule-digest-format",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "saas-ops-accounts-sync-to-warehouse",
+      "category": "saas-ops",
+      "folder": "workflows/generated/open-workflow-library-v0/saas-ops/saas-ops-accounts-sync-to-warehouse",
+      "pattern": "webhook-enrich-score-branch",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "saas-ops-seat-overage-fanout",
+      "category": "saas-ops",
+      "folder": "workflows/generated/open-workflow-library-v0/saas-ops/saas-ops-seat-overage-fanout",
+      "pattern": "schedule-status-alert",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "saas-ops-contact-sales-form-processor",
+      "category": "saas-ops",
+      "folder": "workflows/generated/open-workflow-library-v0/saas-ops/saas-ops-contact-sales-form-processor",
+      "pattern": "webhook-idempotent-action",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "saas-ops-provisioning-checklist-reminder",
+      "category": "saas-ops",
+      "folder": "workflows/generated/open-workflow-library-v0/saas-ops/saas-ops-provisioning-checklist-reminder",
+      "pattern": "webhook-intake-validate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "saas-ops-incident-escalation",
+      "category": "saas-ops",
+      "folder": "workflows/generated/open-workflow-library-v0/saas-ops/saas-ops-incident-escalation",
+      "pattern": "schedule-fetch-aggregate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "saas-ops-daily-churn-risk-rollup",
+      "category": "saas-ops",
+      "folder": "workflows/generated/open-workflow-library-v0/saas-ops/saas-ops-daily-churn-risk-rollup",
+      "pattern": "manual-sample-transform-store",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "saas-ops-duplicate-workspace-sweep",
+      "category": "saas-ops",
+      "folder": "workflows/generated/open-workflow-library-v0/saas-ops/saas-ops-duplicate-workspace-sweep",
+      "pattern": "webhook-form-crm-create",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "saas-ops-account-enrichment-on-signup",
+      "category": "saas-ops",
+      "folder": "workflows/generated/open-workflow-library-v0/saas-ops/saas-ops-account-enrichment-on-signup",
+      "pattern": "schedule-digest-format",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "saas-ops-feature-flag-auto-tagger",
+      "category": "saas-ops",
+      "folder": "workflows/generated/open-workflow-library-v0/saas-ops/saas-ops-feature-flag-auto-tagger",
+      "pattern": "webhook-enrich-score-branch",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "saas-ops-api-latency-breach-alert",
+      "category": "saas-ops",
+      "folder": "workflows/generated/open-workflow-library-v0/saas-ops/saas-ops-api-latency-breach-alert",
+      "pattern": "schedule-status-alert",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "saas-ops-cancelled-account-archival",
+      "category": "saas-ops",
+      "folder": "workflows/generated/open-workflow-library-v0/saas-ops/saas-ops-cancelled-account-archival",
+      "pattern": "webhook-idempotent-action",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "saas-ops-new-workspace-onboarding-trigger",
+      "category": "saas-ops",
+      "folder": "workflows/generated/open-workflow-library-v0/saas-ops/saas-ops-new-workspace-onboarding-trigger",
+      "pattern": "webhook-intake-validate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "saas-ops-nps-survey-response-router",
+      "category": "saas-ops",
+      "folder": "workflows/generated/open-workflow-library-v0/saas-ops/saas-ops-nps-survey-response-router",
+      "pattern": "schedule-fetch-aggregate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "saas-ops-release-notes-broadcast",
+      "category": "saas-ops",
+      "folder": "workflows/generated/open-workflow-library-v0/saas-ops/saas-ops-release-notes-broadcast",
+      "pattern": "manual-sample-transform-store",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "saas-ops-app-integration-health-probe",
+      "category": "saas-ops",
+      "folder": "workflows/generated/open-workflow-library-v0/saas-ops/saas-ops-app-integration-health-probe",
+      "pattern": "webhook-form-crm-create",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "devops-ci-failure-intake-router",
+      "category": "devops",
+      "folder": "workflows/generated/open-workflow-library-v0/devops/devops-ci-failure-intake-router",
+      "pattern": "webhook-intake-validate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "devops-deploy-status-change-notifier",
+      "category": "devops",
+      "folder": "workflows/generated/open-workflow-library-v0/devops/devops-deploy-status-change-notifier",
+      "pattern": "schedule-fetch-aggregate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "devops-weekly-deploy-digest",
+      "category": "devops",
+      "folder": "workflows/generated/open-workflow-library-v0/devops/devops-weekly-deploy-digest",
+      "pattern": "manual-sample-transform-store",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "devops-flaky-test-monitor",
+      "category": "devops",
+      "folder": "workflows/generated/open-workflow-library-v0/devops/devops-flaky-test-monitor",
+      "pattern": "webhook-form-crm-create",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "devops-stale-branch-reminder",
+      "category": "devops",
+      "folder": "workflows/generated/open-workflow-library-v0/devops/devops-stale-branch-reminder",
+      "pattern": "schedule-digest-format",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "devops-artifact-sync-to-storage",
+      "category": "devops",
+      "folder": "workflows/generated/open-workflow-library-v0/devops/devops-artifact-sync-to-storage",
+      "pattern": "webhook-enrich-score-branch",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "devops-incident-page-fanout",
+      "category": "devops",
+      "folder": "workflows/generated/open-workflow-library-v0/devops/devops-incident-page-fanout",
+      "pattern": "schedule-status-alert",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "devops-deploy-request-form-processor",
+      "category": "devops",
+      "folder": "workflows/generated/open-workflow-library-v0/devops/devops-deploy-request-form-processor",
+      "pattern": "webhook-idempotent-action",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "devops-release-readiness-checklist",
+      "category": "devops",
+      "folder": "workflows/generated/open-workflow-library-v0/devops/devops-release-readiness-checklist",
+      "pattern": "webhook-intake-validate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "devops-on-call-escalation",
+      "category": "devops",
+      "folder": "workflows/generated/open-workflow-library-v0/devops/devops-on-call-escalation",
+      "pattern": "schedule-fetch-aggregate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "devops-daily-build-summary",
+      "category": "devops",
+      "folder": "workflows/generated/open-workflow-library-v0/devops/devops-daily-build-summary",
+      "pattern": "manual-sample-transform-store",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "devops-duplicate-pipeline-sweep",
+      "category": "devops",
+      "folder": "workflows/generated/open-workflow-library-v0/devops/devops-duplicate-pipeline-sweep",
+      "pattern": "webhook-form-crm-create",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "devops-commit-author-enrichment",
+      "category": "devops",
+      "folder": "workflows/generated/open-workflow-library-v0/devops/devops-commit-author-enrichment",
+      "pattern": "schedule-digest-format",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "devops-pipeline-stage-auto-tagger",
+      "category": "devops",
+      "folder": "workflows/generated/open-workflow-library-v0/devops/devops-pipeline-stage-auto-tagger",
+      "pattern": "webhook-enrich-score-branch",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "devops-deploy-frequency-breach-alert",
+      "category": "devops",
+      "folder": "workflows/generated/open-workflow-library-v0/devops/devops-deploy-frequency-breach-alert",
+      "pattern": "schedule-status-alert",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "devops-retired-pipeline-archival",
+      "category": "devops",
+      "folder": "workflows/generated/open-workflow-library-v0/devops/devops-retired-pipeline-archival",
+      "pattern": "webhook-idempotent-action",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "devops-new-repo-onboarding-trigger",
+      "category": "devops",
+      "folder": "workflows/generated/open-workflow-library-v0/devops/devops-new-repo-onboarding-trigger",
+      "pattern": "webhook-intake-validate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "devops-postmortem-survey-response-router",
+      "category": "devops",
+      "folder": "workflows/generated/open-workflow-library-v0/devops/devops-postmortem-survey-response-router",
+      "pattern": "schedule-fetch-aggregate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "devops-release-broadcast",
+      "category": "devops",
+      "folder": "workflows/generated/open-workflow-library-v0/devops/devops-release-broadcast",
+      "pattern": "manual-sample-transform-store",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "devops-ci-integration-health-probe",
+      "category": "devops",
+      "folder": "workflows/generated/open-workflow-library-v0/devops/devops-ci-integration-health-probe",
+      "pattern": "webhook-form-crm-create",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "data-engineering-pipeline-failure-intake-router",
+      "category": "data-engineering",
+      "folder": "workflows/generated/open-workflow-library-v0/data-engineering/data-engineering-pipeline-failure-intake-router",
+      "pattern": "webhook-intake-validate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "data-engineering-dataset-update-notifier",
+      "category": "data-engineering",
+      "folder": "workflows/generated/open-workflow-library-v0/data-engineering/data-engineering-dataset-update-notifier",
+      "pattern": "schedule-fetch-aggregate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "data-engineering-weekly-pipeline-digest",
+      "category": "data-engineering",
+      "folder": "workflows/generated/open-workflow-library-v0/data-engineering/data-engineering-weekly-pipeline-digest",
+      "pattern": "manual-sample-transform-store",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "data-engineering-stale-dataset-monitor",
+      "category": "data-engineering",
+      "folder": "workflows/generated/open-workflow-library-v0/data-engineering/data-engineering-stale-dataset-monitor",
+      "pattern": "webhook-form-crm-create",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "data-engineering-backfill-reminder",
+      "category": "data-engineering",
+      "folder": "workflows/generated/open-workflow-library-v0/data-engineering/data-engineering-backfill-reminder",
+      "pattern": "schedule-digest-format",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "data-engineering-metrics-sync-to-warehouse",
+      "category": "data-engineering",
+      "folder": "workflows/generated/open-workflow-library-v0/data-engineering/data-engineering-metrics-sync-to-warehouse",
+      "pattern": "webhook-enrich-score-branch",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "data-engineering-schema-change-fanout",
+      "category": "data-engineering",
+      "folder": "workflows/generated/open-workflow-library-v0/data-engineering/data-engineering-schema-change-fanout",
+      "pattern": "schedule-status-alert",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "data-engineering-data-request-form-processor",
+      "category": "data-engineering",
+      "folder": "workflows/generated/open-workflow-library-v0/data-engineering/data-engineering-data-request-form-processor",
+      "pattern": "webhook-idempotent-action",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "data-engineering-data-quality-checklist",
+      "category": "data-engineering",
+      "folder": "workflows/generated/open-workflow-library-v0/data-engineering/data-engineering-data-quality-checklist",
+      "pattern": "webhook-intake-validate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "data-engineering-data-incident-escalation",
+      "category": "data-engineering",
+      "folder": "workflows/generated/open-workflow-library-v0/data-engineering/data-engineering-data-incident-escalation",
+      "pattern": "schedule-fetch-aggregate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "data-engineering-daily-row-count-summary",
+      "category": "data-engineering",
+      "folder": "workflows/generated/open-workflow-library-v0/data-engineering/data-engineering-daily-row-count-summary",
+      "pattern": "manual-sample-transform-store",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "data-engineering-duplicate-row-sweep",
+      "category": "data-engineering",
+      "folder": "workflows/generated/open-workflow-library-v0/data-engineering/data-engineering-duplicate-row-sweep",
+      "pattern": "webhook-form-crm-create",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "data-engineering-dimension-enrichment-lookup",
+      "category": "data-engineering",
+      "folder": "workflows/generated/open-workflow-library-v0/data-engineering/data-engineering-dimension-enrichment-lookup",
+      "pattern": "schedule-digest-format",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "data-engineering-dataset-owner-auto-tagger",
+      "category": "data-engineering",
+      "folder": "workflows/generated/open-workflow-library-v0/data-engineering/data-engineering-dataset-owner-auto-tagger",
+      "pattern": "webhook-enrich-score-branch",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "data-engineering-sla-freshness-breach-alert",
+      "category": "data-engineering",
+      "folder": "workflows/generated/open-workflow-library-v0/data-engineering/data-engineering-sla-freshness-breach-alert",
+      "pattern": "schedule-status-alert",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "data-engineering-deprecated-dataset-archival",
+      "category": "data-engineering",
+      "folder": "workflows/generated/open-workflow-library-v0/data-engineering/data-engineering-deprecated-dataset-archival",
+      "pattern": "webhook-idempotent-action",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "data-engineering-new-source-onboarding-trigger",
+      "category": "data-engineering",
+      "folder": "workflows/generated/open-workflow-library-v0/data-engineering/data-engineering-new-source-onboarding-trigger",
+      "pattern": "webhook-intake-validate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "data-engineering-data-trust-survey-router",
+      "category": "data-engineering",
+      "folder": "workflows/generated/open-workflow-library-v0/data-engineering/data-engineering-data-trust-survey-router",
+      "pattern": "schedule-fetch-aggregate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "data-engineering-dataset-release-broadcast",
+      "category": "data-engineering",
+      "folder": "workflows/generated/open-workflow-library-v0/data-engineering/data-engineering-dataset-release-broadcast",
+      "pattern": "manual-sample-transform-store",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "data-engineering-warehouse-integration-health-probe",
+      "category": "data-engineering",
+      "folder": "workflows/generated/open-workflow-library-v0/data-engineering/data-engineering-warehouse-integration-health-probe",
+      "pattern": "webhook-form-crm-create",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "content-social-content-idea-intake-router",
+      "category": "content-social",
+      "folder": "workflows/generated/open-workflow-library-v0/content-social/content-social-content-idea-intake-router",
+      "pattern": "webhook-intake-validate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "content-social-post-status-change-notifier",
+      "category": "content-social",
+      "folder": "workflows/generated/open-workflow-library-v0/content-social/content-social-post-status-change-notifier",
+      "pattern": "schedule-fetch-aggregate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "content-social-weekly-content-digest",
+      "category": "content-social",
+      "folder": "workflows/generated/open-workflow-library-v0/content-social/content-social-weekly-content-digest",
+      "pattern": "manual-sample-transform-store",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "content-social-low-engagement-post-monitor",
+      "category": "content-social",
+      "folder": "workflows/generated/open-workflow-library-v0/content-social/content-social-low-engagement-post-monitor",
+      "pattern": "webhook-form-crm-create",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "content-social-draft-review-reminder",
+      "category": "content-social",
+      "folder": "workflows/generated/open-workflow-library-v0/content-social/content-social-draft-review-reminder",
+      "pattern": "schedule-digest-format",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "content-social-posts-sync-to-spreadsheet",
+      "category": "content-social",
+      "folder": "workflows/generated/open-workflow-library-v0/content-social/content-social-posts-sync-to-spreadsheet",
+      "pattern": "webhook-enrich-score-branch",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "content-social-multi-platform-publish-fanout",
+      "category": "content-social",
+      "folder": "workflows/generated/open-workflow-library-v0/content-social/content-social-multi-platform-publish-fanout",
+      "pattern": "schedule-status-alert",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "content-social-guest-post-form-processor",
+      "category": "content-social",
+      "folder": "workflows/generated/open-workflow-library-v0/content-social/content-social-guest-post-form-processor",
+      "pattern": "webhook-idempotent-action",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "content-social-publishing-checklist-reminder",
+      "category": "content-social",
+      "folder": "workflows/generated/open-workflow-library-v0/content-social/content-social-publishing-checklist-reminder",
+      "pattern": "webhook-intake-validate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "content-social-comment-moderation-escalation",
+      "category": "content-social",
+      "folder": "workflows/generated/open-workflow-library-v0/content-social/content-social-comment-moderation-escalation",
+      "pattern": "schedule-fetch-aggregate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "content-social-daily-content-rollup",
+      "category": "content-social",
+      "folder": "workflows/generated/open-workflow-library-v0/content-social/content-social-daily-content-rollup",
+      "pattern": "manual-sample-transform-store",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "content-social-duplicate-post-sweep",
+      "category": "content-social",
+      "folder": "workflows/generated/open-workflow-library-v0/content-social/content-social-duplicate-post-sweep",
+      "pattern": "webhook-form-crm-create",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "content-social-topic-enrichment-lookup",
+      "category": "content-social",
+      "folder": "workflows/generated/open-workflow-library-v0/content-social/content-social-topic-enrichment-lookup",
+      "pattern": "schedule-digest-format",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "content-social-post-topic-auto-tagger",
+      "category": "content-social",
+      "folder": "workflows/generated/open-workflow-library-v0/content-social/content-social-post-topic-auto-tagger",
+      "pattern": "webhook-enrich-score-branch",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "content-social-publish-sla-breach-alert",
+      "category": "content-social",
+      "folder": "workflows/generated/open-workflow-library-v0/content-social/content-social-publish-sla-breach-alert",
+      "pattern": "schedule-status-alert",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "content-social-archived-post-cleanup",
+      "category": "content-social",
+      "folder": "workflows/generated/open-workflow-library-v0/content-social/content-social-archived-post-cleanup",
+      "pattern": "webhook-idempotent-action",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "content-social-new-contributor-onboarding-trigger",
+      "category": "content-social",
+      "folder": "workflows/generated/open-workflow-library-v0/content-social/content-social-new-contributor-onboarding-trigger",
+      "pattern": "webhook-intake-validate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "content-social-reader-survey-response-router",
+      "category": "content-social",
+      "folder": "workflows/generated/open-workflow-library-v0/content-social/content-social-reader-survey-response-router",
+      "pattern": "schedule-fetch-aggregate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "content-social-scheduled-post-broadcast",
+      "category": "content-social",
+      "folder": "workflows/generated/open-workflow-library-v0/content-social/content-social-scheduled-post-broadcast",
+      "pattern": "manual-sample-transform-store",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "content-social-cms-integration-health-probe",
+      "category": "content-social",
+      "folder": "workflows/generated/open-workflow-library-v0/content-social/content-social-cms-integration-health-probe",
+      "pattern": "webhook-form-crm-create",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "it-ops-security-ticket-intake-router",
+      "category": "it-ops-security",
+      "folder": "workflows/generated/open-workflow-library-v0/it-ops-security/it-ops-security-ticket-intake-router",
+      "pattern": "webhook-intake-validate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "it-ops-security-incident-status-notifier",
+      "category": "it-ops-security",
+      "folder": "workflows/generated/open-workflow-library-v0/it-ops-security/it-ops-security-incident-status-notifier",
+      "pattern": "schedule-fetch-aggregate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "it-ops-security-weekly-security-digest",
+      "category": "it-ops-security",
+      "folder": "workflows/generated/open-workflow-library-v0/it-ops-security/it-ops-security-weekly-security-digest",
+      "pattern": "manual-sample-transform-store",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "it-ops-security-failed-login-monitor",
+      "category": "it-ops-security",
+      "folder": "workflows/generated/open-workflow-library-v0/it-ops-security/it-ops-security-failed-login-monitor",
+      "pattern": "webhook-form-crm-create",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "it-ops-security-patch-window-reminder",
+      "category": "it-ops-security",
+      "folder": "workflows/generated/open-workflow-library-v0/it-ops-security/it-ops-security-patch-window-reminder",
+      "pattern": "schedule-digest-format",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "it-ops-security-asset-sync-to-cmdb",
+      "category": "it-ops-security",
+      "folder": "workflows/generated/open-workflow-library-v0/it-ops-security/it-ops-security-asset-sync-to-cmdb",
+      "pattern": "webhook-enrich-score-branch",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "it-ops-security-phishing-report-fanout",
+      "category": "it-ops-security",
+      "folder": "workflows/generated/open-workflow-library-v0/it-ops-security/it-ops-security-phishing-report-fanout",
+      "pattern": "schedule-status-alert",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "it-ops-security-access-request-form-processor",
+      "category": "it-ops-security",
+      "folder": "workflows/generated/open-workflow-library-v0/it-ops-security/it-ops-security-access-request-form-processor",
+      "pattern": "webhook-idempotent-action",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "it-ops-security-offboarding-checklist-reminder",
+      "category": "it-ops-security",
+      "folder": "workflows/generated/open-workflow-library-v0/it-ops-security/it-ops-security-offboarding-checklist-reminder",
+      "pattern": "webhook-intake-validate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "it-ops-security-severity-1-escalation",
+      "category": "it-ops-security",
+      "folder": "workflows/generated/open-workflow-library-v0/it-ops-security/it-ops-security-severity-1-escalation",
+      "pattern": "schedule-fetch-aggregate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "it-ops-security-daily-vuln-summary",
+      "category": "it-ops-security",
+      "folder": "workflows/generated/open-workflow-library-v0/it-ops-security/it-ops-security-daily-vuln-summary",
+      "pattern": "manual-sample-transform-store",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "it-ops-security-duplicate-asset-sweep",
+      "category": "it-ops-security",
+      "folder": "workflows/generated/open-workflow-library-v0/it-ops-security/it-ops-security-duplicate-asset-sweep",
+      "pattern": "webhook-form-crm-create",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "it-ops-security-ip-reputation-enrichment",
+      "category": "it-ops-security",
+      "folder": "workflows/generated/open-workflow-library-v0/it-ops-security/it-ops-security-ip-reputation-enrichment",
+      "pattern": "schedule-digest-format",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "it-ops-security-incident-severity-auto-tagger",
+      "category": "it-ops-security",
+      "folder": "workflows/generated/open-workflow-library-v0/it-ops-security/it-ops-security-incident-severity-auto-tagger",
+      "pattern": "webhook-enrich-score-branch",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "it-ops-security-mttr-breach-alert",
+      "category": "it-ops-security",
+      "folder": "workflows/generated/open-workflow-library-v0/it-ops-security/it-ops-security-mttr-breach-alert",
+      "pattern": "schedule-status-alert",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "it-ops-security-decommissioned-asset-archival",
+      "category": "it-ops-security",
+      "folder": "workflows/generated/open-workflow-library-v0/it-ops-security/it-ops-security-decommissioned-asset-archival",
+      "pattern": "webhook-idempotent-action",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "it-ops-security-new-employee-access-trigger",
+      "category": "it-ops-security",
+      "folder": "workflows/generated/open-workflow-library-v0/it-ops-security/it-ops-security-new-employee-access-trigger",
+      "pattern": "webhook-intake-validate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "it-ops-security-phishing-test-survey-router",
+      "category": "it-ops-security",
+      "folder": "workflows/generated/open-workflow-library-v0/it-ops-security/it-ops-security-phishing-test-survey-router",
+      "pattern": "schedule-fetch-aggregate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "it-ops-security-maintenance-window-broadcast",
+      "category": "it-ops-security",
+      "folder": "workflows/generated/open-workflow-library-v0/it-ops-security/it-ops-security-maintenance-window-broadcast",
+      "pattern": "manual-sample-transform-store",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "it-ops-security-siem-integration-health-probe",
+      "category": "it-ops-security",
+      "folder": "workflows/generated/open-workflow-library-v0/it-ops-security/it-ops-security-siem-integration-health-probe",
+      "pattern": "webhook-form-crm-create",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "project-management-task-intake-router",
+      "category": "project-management",
+      "folder": "workflows/generated/open-workflow-library-v0/project-management/project-management-task-intake-router",
+      "pattern": "webhook-intake-validate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "project-management-status-change-notifier",
+      "category": "project-management",
+      "folder": "workflows/generated/open-workflow-library-v0/project-management/project-management-status-change-notifier",
+      "pattern": "schedule-fetch-aggregate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "project-management-weekly-status-digest",
+      "category": "project-management",
+      "folder": "workflows/generated/open-workflow-library-v0/project-management/project-management-weekly-status-digest",
+      "pattern": "manual-sample-transform-store",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "project-management-blocked-task-monitor",
+      "category": "project-management",
+      "folder": "workflows/generated/open-workflow-library-v0/project-management/project-management-blocked-task-monitor",
+      "pattern": "webhook-form-crm-create",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "project-management-upcoming-due-date-reminder",
+      "category": "project-management",
+      "folder": "workflows/generated/open-workflow-library-v0/project-management/project-management-upcoming-due-date-reminder",
+      "pattern": "schedule-digest-format",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "project-management-tasks-sync-to-spreadsheet",
+      "category": "project-management",
+      "folder": "workflows/generated/open-workflow-library-v0/project-management/project-management-tasks-sync-to-spreadsheet",
+      "pattern": "webhook-enrich-score-branch",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "project-management-milestone-completion-fanout",
+      "category": "project-management",
+      "folder": "workflows/generated/open-workflow-library-v0/project-management/project-management-milestone-completion-fanout",
+      "pattern": "schedule-status-alert",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "project-management-request-form-processor",
+      "category": "project-management",
+      "folder": "workflows/generated/open-workflow-library-v0/project-management/project-management-request-form-processor",
+      "pattern": "webhook-idempotent-action",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "project-management-kickoff-checklist-reminder",
+      "category": "project-management",
+      "folder": "workflows/generated/open-workflow-library-v0/project-management/project-management-kickoff-checklist-reminder",
+      "pattern": "webhook-intake-validate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "project-management-blocker-escalation",
+      "category": "project-management",
+      "folder": "workflows/generated/open-workflow-library-v0/project-management/project-management-blocker-escalation",
+      "pattern": "schedule-fetch-aggregate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "project-management-daily-standup-rollup",
+      "category": "project-management",
+      "folder": "workflows/generated/open-workflow-library-v0/project-management/project-management-daily-standup-rollup",
+      "pattern": "manual-sample-transform-store",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "project-management-duplicate-task-sweep",
+      "category": "project-management",
+      "folder": "workflows/generated/open-workflow-library-v0/project-management/project-management-duplicate-task-sweep",
+      "pattern": "webhook-form-crm-create",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "project-management-assignee-enrichment-lookup",
+      "category": "project-management",
+      "folder": "workflows/generated/open-workflow-library-v0/project-management/project-management-assignee-enrichment-lookup",
+      "pattern": "schedule-digest-format",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "project-management-project-area-auto-tagger",
+      "category": "project-management",
+      "folder": "workflows/generated/open-workflow-library-v0/project-management/project-management-project-area-auto-tagger",
+      "pattern": "webhook-enrich-score-branch",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "project-management-milestone-sla-breach-alert",
+      "category": "project-management",
+      "folder": "workflows/generated/open-workflow-library-v0/project-management/project-management-milestone-sla-breach-alert",
+      "pattern": "schedule-status-alert",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "project-management-archived-project-cleanup",
+      "category": "project-management",
+      "folder": "workflows/generated/open-workflow-library-v0/project-management/project-management-archived-project-cleanup",
+      "pattern": "webhook-idempotent-action",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "project-management-new-project-onboarding-trigger",
+      "category": "project-management",
+      "folder": "workflows/generated/open-workflow-library-v0/project-management/project-management-new-project-onboarding-trigger",
+      "pattern": "webhook-intake-validate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "project-management-retrospective-survey-router",
+      "category": "project-management",
+      "folder": "workflows/generated/open-workflow-library-v0/project-management/project-management-retrospective-survey-router",
+      "pattern": "schedule-fetch-aggregate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "project-management-status-update-broadcast",
+      "category": "project-management",
+      "folder": "workflows/generated/open-workflow-library-v0/project-management/project-management-status-update-broadcast",
+      "pattern": "manual-sample-transform-store",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "project-management-project-tracker-integration-health-probe",
+      "category": "project-management",
+      "folder": "workflows/generated/open-workflow-library-v0/project-management/project-management-project-tracker-integration-health-probe",
+      "pattern": "webhook-form-crm-create",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "customer-success-new-account-intake-router",
+      "category": "customer-success",
+      "folder": "workflows/generated/open-workflow-library-v0/customer-success/customer-success-new-account-intake-router",
+      "pattern": "webhook-intake-validate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "customer-success-health-score-change-notifier",
+      "category": "customer-success",
+      "folder": "workflows/generated/open-workflow-library-v0/customer-success/customer-success-health-score-change-notifier",
+      "pattern": "schedule-fetch-aggregate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "customer-success-weekly-account-digest",
+      "category": "customer-success",
+      "folder": "workflows/generated/open-workflow-library-v0/customer-success/customer-success-weekly-account-digest",
+      "pattern": "manual-sample-transform-store",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "customer-success-low-activity-monitor",
+      "category": "customer-success",
+      "folder": "workflows/generated/open-workflow-library-v0/customer-success/customer-success-low-activity-monitor",
+      "pattern": "webhook-form-crm-create",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "customer-success-renewal-followup-reminder",
+      "category": "customer-success",
+      "folder": "workflows/generated/open-workflow-library-v0/customer-success/customer-success-renewal-followup-reminder",
+      "pattern": "schedule-digest-format",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "customer-success-accounts-sync-to-warehouse",
+      "category": "customer-success",
+      "folder": "workflows/generated/open-workflow-library-v0/customer-success/customer-success-accounts-sync-to-warehouse",
+      "pattern": "webhook-enrich-score-branch",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "customer-success-expansion-opportunity-fanout",
+      "category": "customer-success",
+      "folder": "workflows/generated/open-workflow-library-v0/customer-success/customer-success-expansion-opportunity-fanout",
+      "pattern": "schedule-status-alert",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "customer-success-feedback-form-processor",
+      "category": "customer-success",
+      "folder": "workflows/generated/open-workflow-library-v0/customer-success/customer-success-feedback-form-processor",
+      "pattern": "webhook-idempotent-action",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "customer-success-onboarding-checklist-reminder",
+      "category": "customer-success",
+      "folder": "workflows/generated/open-workflow-library-v0/customer-success/customer-success-onboarding-checklist-reminder",
+      "pattern": "webhook-intake-validate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "customer-success-at-risk-escalation",
+      "category": "customer-success",
+      "folder": "workflows/generated/open-workflow-library-v0/customer-success/customer-success-at-risk-escalation",
+      "pattern": "schedule-fetch-aggregate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "customer-success-daily-csm-rollup",
+      "category": "customer-success",
+      "folder": "workflows/generated/open-workflow-library-v0/customer-success/customer-success-daily-csm-rollup",
+      "pattern": "manual-sample-transform-store",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "customer-success-duplicate-account-sweep",
+      "category": "customer-success",
+      "folder": "workflows/generated/open-workflow-library-v0/customer-success/customer-success-duplicate-account-sweep",
+      "pattern": "webhook-form-crm-create",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "customer-success-account-enrichment-lookup",
+      "category": "customer-success",
+      "folder": "workflows/generated/open-workflow-library-v0/customer-success/customer-success-account-enrichment-lookup",
+      "pattern": "schedule-digest-format",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "customer-success-segment-auto-tagger",
+      "category": "customer-success",
+      "folder": "workflows/generated/open-workflow-library-v0/customer-success/customer-success-segment-auto-tagger",
+      "pattern": "webhook-enrich-score-branch",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "customer-success-renewal-sla-breach-alert",
+      "category": "customer-success",
+      "folder": "workflows/generated/open-workflow-library-v0/customer-success/customer-success-renewal-sla-breach-alert",
+      "pattern": "schedule-status-alert",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "customer-success-churned-account-archival",
+      "category": "customer-success",
+      "folder": "workflows/generated/open-workflow-library-v0/customer-success/customer-success-churned-account-archival",
+      "pattern": "webhook-idempotent-action",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "customer-success-new-customer-onboarding-trigger",
+      "category": "customer-success",
+      "folder": "workflows/generated/open-workflow-library-v0/customer-success/customer-success-new-customer-onboarding-trigger",
+      "pattern": "webhook-intake-validate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "customer-success-qbr-survey-response-router",
+      "category": "customer-success",
+      "folder": "workflows/generated/open-workflow-library-v0/customer-success/customer-success-qbr-survey-response-router",
+      "pattern": "schedule-fetch-aggregate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "customer-success-product-update-broadcast",
+      "category": "customer-success",
+      "folder": "workflows/generated/open-workflow-library-v0/customer-success/customer-success-product-update-broadcast",
+      "pattern": "manual-sample-transform-store",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "customer-success-cs-platform-integration-health-probe",
+      "category": "customer-success",
+      "folder": "workflows/generated/open-workflow-library-v0/customer-success/customer-success-cs-platform-integration-health-probe",
+      "pattern": "webhook-form-crm-create",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "logistics-operations-shipment-intake-router",
+      "category": "logistics-operations",
+      "folder": "workflows/generated/open-workflow-library-v0/logistics-operations/logistics-operations-shipment-intake-router",
+      "pattern": "webhook-intake-validate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "logistics-operations-shipment-status-change-notifier",
+      "category": "logistics-operations",
+      "folder": "workflows/generated/open-workflow-library-v0/logistics-operations/logistics-operations-shipment-status-change-notifier",
+      "pattern": "schedule-fetch-aggregate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "logistics-operations-weekly-operations-digest",
+      "category": "logistics-operations",
+      "folder": "workflows/generated/open-workflow-library-v0/logistics-operations/logistics-operations-weekly-operations-digest",
+      "pattern": "manual-sample-transform-store",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "logistics-operations-delayed-shipment-monitor",
+      "category": "logistics-operations",
+      "folder": "workflows/generated/open-workflow-library-v0/logistics-operations/logistics-operations-delayed-shipment-monitor",
+      "pattern": "webhook-form-crm-create",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "logistics-operations-pickup-reminder",
+      "category": "logistics-operations",
+      "folder": "workflows/generated/open-workflow-library-v0/logistics-operations/logistics-operations-pickup-reminder",
+      "pattern": "schedule-digest-format",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "logistics-operations-inventory-sync-to-spreadsheet",
+      "category": "logistics-operations",
+      "folder": "workflows/generated/open-workflow-library-v0/logistics-operations/logistics-operations-inventory-sync-to-spreadsheet",
+      "pattern": "webhook-enrich-score-branch",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "logistics-operations-delivery-exception-fanout",
+      "category": "logistics-operations",
+      "folder": "workflows/generated/open-workflow-library-v0/logistics-operations/logistics-operations-delivery-exception-fanout",
+      "pattern": "schedule-status-alert",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "logistics-operations-carrier-form-processor",
+      "category": "logistics-operations",
+      "folder": "workflows/generated/open-workflow-library-v0/logistics-operations/logistics-operations-carrier-form-processor",
+      "pattern": "webhook-idempotent-action",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "logistics-operations-loading-checklist-reminder",
+      "category": "logistics-operations",
+      "folder": "workflows/generated/open-workflow-library-v0/logistics-operations/logistics-operations-loading-checklist-reminder",
+      "pattern": "webhook-intake-validate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "logistics-operations-damaged-goods-escalation",
+      "category": "logistics-operations",
+      "folder": "workflows/generated/open-workflow-library-v0/logistics-operations/logistics-operations-damaged-goods-escalation",
+      "pattern": "schedule-fetch-aggregate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "logistics-operations-daily-shipping-rollup",
+      "category": "logistics-operations",
+      "folder": "workflows/generated/open-workflow-library-v0/logistics-operations/logistics-operations-daily-shipping-rollup",
+      "pattern": "manual-sample-transform-store",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "logistics-operations-duplicate-shipment-sweep",
+      "category": "logistics-operations",
+      "folder": "workflows/generated/open-workflow-library-v0/logistics-operations/logistics-operations-duplicate-shipment-sweep",
+      "pattern": "webhook-form-crm-create",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "logistics-operations-address-validation-enrichment",
+      "category": "logistics-operations",
+      "folder": "workflows/generated/open-workflow-library-v0/logistics-operations/logistics-operations-address-validation-enrichment",
+      "pattern": "schedule-digest-format",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "logistics-operations-carrier-auto-tagger",
+      "category": "logistics-operations",
+      "folder": "workflows/generated/open-workflow-library-v0/logistics-operations/logistics-operations-carrier-auto-tagger",
+      "pattern": "webhook-enrich-score-branch",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "logistics-operations-delivery-sla-breach-alert",
+      "category": "logistics-operations",
+      "folder": "workflows/generated/open-workflow-library-v0/logistics-operations/logistics-operations-delivery-sla-breach-alert",
+      "pattern": "schedule-status-alert",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "logistics-operations-inactive-route-archival",
+      "category": "logistics-operations",
+      "folder": "workflows/generated/open-workflow-library-v0/logistics-operations/logistics-operations-inactive-route-archival",
+      "pattern": "webhook-idempotent-action",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "logistics-operations-new-warehouse-onboarding-trigger",
+      "category": "logistics-operations",
+      "folder": "workflows/generated/open-workflow-library-v0/logistics-operations/logistics-operations-new-warehouse-onboarding-trigger",
+      "pattern": "webhook-intake-validate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "logistics-operations-carrier-survey-response-router",
+      "category": "logistics-operations",
+      "folder": "workflows/generated/open-workflow-library-v0/logistics-operations/logistics-operations-carrier-survey-response-router",
+      "pattern": "schedule-fetch-aggregate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "logistics-operations-route-change-broadcast",
+      "category": "logistics-operations",
+      "folder": "workflows/generated/open-workflow-library-v0/logistics-operations/logistics-operations-route-change-broadcast",
+      "pattern": "manual-sample-transform-store",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "logistics-operations-wms-integration-health-probe",
+      "category": "logistics-operations",
+      "folder": "workflows/generated/open-workflow-library-v0/logistics-operations/logistics-operations-wms-integration-health-probe",
+      "pattern": "webhook-form-crm-create",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "internal-tools-internal-request-intake-router",
+      "category": "internal-tools",
+      "folder": "workflows/generated/open-workflow-library-v0/internal-tools/internal-tools-internal-request-intake-router",
+      "pattern": "webhook-intake-validate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "internal-tools-request-status-change-notifier",
+      "category": "internal-tools",
+      "folder": "workflows/generated/open-workflow-library-v0/internal-tools/internal-tools-request-status-change-notifier",
+      "pattern": "schedule-fetch-aggregate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "internal-tools-weekly-internal-digest",
+      "category": "internal-tools",
+      "folder": "workflows/generated/open-workflow-library-v0/internal-tools/internal-tools-weekly-internal-digest",
+      "pattern": "manual-sample-transform-store",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "internal-tools-stalled-request-monitor",
+      "category": "internal-tools",
+      "folder": "workflows/generated/open-workflow-library-v0/internal-tools/internal-tools-stalled-request-monitor",
+      "pattern": "webhook-form-crm-create",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "internal-tools-policy-acknowledgement-reminder",
+      "category": "internal-tools",
+      "folder": "workflows/generated/open-workflow-library-v0/internal-tools/internal-tools-policy-acknowledgement-reminder",
+      "pattern": "schedule-digest-format",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "internal-tools-approvals-sync-to-spreadsheet",
+      "category": "internal-tools",
+      "folder": "workflows/generated/open-workflow-library-v0/internal-tools/internal-tools-approvals-sync-to-spreadsheet",
+      "pattern": "webhook-enrich-score-branch",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "internal-tools-announcement-fanout",
+      "category": "internal-tools",
+      "folder": "workflows/generated/open-workflow-library-v0/internal-tools/internal-tools-announcement-fanout",
+      "pattern": "schedule-status-alert",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "internal-tools-supply-request-form-processor",
+      "category": "internal-tools",
+      "folder": "workflows/generated/open-workflow-library-v0/internal-tools/internal-tools-supply-request-form-processor",
+      "pattern": "webhook-idempotent-action",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "internal-tools-hardware-checklist-reminder",
+      "category": "internal-tools",
+      "folder": "workflows/generated/open-workflow-library-v0/internal-tools/internal-tools-hardware-checklist-reminder",
+      "pattern": "webhook-intake-validate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "internal-tools-urgent-internal-escalation",
+      "category": "internal-tools",
+      "folder": "workflows/generated/open-workflow-library-v0/internal-tools/internal-tools-urgent-internal-escalation",
+      "pattern": "schedule-fetch-aggregate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "internal-tools-daily-internal-rollup",
+      "category": "internal-tools",
+      "folder": "workflows/generated/open-workflow-library-v0/internal-tools/internal-tools-daily-internal-rollup",
+      "pattern": "manual-sample-transform-store",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "internal-tools-duplicate-request-sweep",
+      "category": "internal-tools",
+      "folder": "workflows/generated/open-workflow-library-v0/internal-tools/internal-tools-duplicate-request-sweep",
+      "pattern": "webhook-form-crm-create",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "internal-tools-requester-enrichment-lookup",
+      "category": "internal-tools",
+      "folder": "workflows/generated/open-workflow-library-v0/internal-tools/internal-tools-requester-enrichment-lookup",
+      "pattern": "schedule-digest-format",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "internal-tools-request-type-auto-tagger",
+      "category": "internal-tools",
+      "folder": "workflows/generated/open-workflow-library-v0/internal-tools/internal-tools-request-type-auto-tagger",
+      "pattern": "webhook-enrich-score-branch",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "internal-tools-approval-sla-breach-alert",
+      "category": "internal-tools",
+      "folder": "workflows/generated/open-workflow-library-v0/internal-tools/internal-tools-approval-sla-breach-alert",
+      "pattern": "schedule-status-alert",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "internal-tools-closed-request-archival",
+      "category": "internal-tools",
+      "folder": "workflows/generated/open-workflow-library-v0/internal-tools/internal-tools-closed-request-archival",
+      "pattern": "webhook-idempotent-action",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "internal-tools-new-employee-tools-trigger",
+      "category": "internal-tools",
+      "folder": "workflows/generated/open-workflow-library-v0/internal-tools/internal-tools-new-employee-tools-trigger",
+      "pattern": "webhook-intake-validate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "internal-tools-employee-survey-response-router",
+      "category": "internal-tools",
+      "folder": "workflows/generated/open-workflow-library-v0/internal-tools/internal-tools-employee-survey-response-router",
+      "pattern": "schedule-fetch-aggregate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "internal-tools-policy-update-broadcast",
+      "category": "internal-tools",
+      "folder": "workflows/generated/open-workflow-library-v0/internal-tools/internal-tools-policy-update-broadcast",
+      "pattern": "manual-sample-transform-store",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "internal-tools-ticketing-integration-health-probe",
+      "category": "internal-tools",
+      "folder": "workflows/generated/open-workflow-library-v0/internal-tools/internal-tools-ticketing-integration-health-probe",
+      "pattern": "webhook-form-crm-create",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "ai-agents-inbound-query-intake-router",
+      "category": "ai-agents",
+      "folder": "workflows/generated/open-workflow-library-v0/ai-agents/ai-agents-inbound-query-intake-router",
+      "pattern": "webhook-intake-validate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "ai-agents-answer-quality-change-notifier",
+      "category": "ai-agents",
+      "folder": "workflows/generated/open-workflow-library-v0/ai-agents/ai-agents-answer-quality-change-notifier",
+      "pattern": "schedule-fetch-aggregate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "ai-agents-weekly-usage-digest",
+      "category": "ai-agents",
+      "folder": "workflows/generated/open-workflow-library-v0/ai-agents/ai-agents-weekly-usage-digest",
+      "pattern": "manual-sample-transform-store",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "ai-agents-low-confidence-answer-monitor",
+      "category": "ai-agents",
+      "folder": "workflows/generated/open-workflow-library-v0/ai-agents/ai-agents-low-confidence-answer-monitor",
+      "pattern": "webhook-form-crm-create",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "ai-agents-follow-up-question-reminder",
+      "category": "ai-agents",
+      "folder": "workflows/generated/open-workflow-library-v0/ai-agents/ai-agents-follow-up-question-reminder",
+      "pattern": "schedule-digest-format",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "ai-agents-conversations-sync-to-warehouse",
+      "category": "ai-agents",
+      "folder": "workflows/generated/open-workflow-library-v0/ai-agents/ai-agents-conversations-sync-to-warehouse",
+      "pattern": "webhook-enrich-score-branch",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "ai-agents-escalation-to-human-fanout",
+      "category": "ai-agents",
+      "folder": "workflows/generated/open-workflow-library-v0/ai-agents/ai-agents-escalation-to-human-fanout",
+      "pattern": "schedule-status-alert",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "ai-agents-prompt-feedback-form-processor",
+      "category": "ai-agents",
+      "folder": "workflows/generated/open-workflow-library-v0/ai-agents/ai-agents-prompt-feedback-form-processor",
+      "pattern": "webhook-idempotent-action",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "ai-agents-guardrail-checklist-reminder",
+      "category": "ai-agents",
+      "folder": "workflows/generated/open-workflow-library-v0/ai-agents/ai-agents-guardrail-checklist-reminder",
+      "pattern": "webhook-intake-validate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "ai-agents-policy-violation-escalation",
+      "category": "ai-agents",
+      "folder": "workflows/generated/open-workflow-library-v0/ai-agents/ai-agents-policy-violation-escalation",
+      "pattern": "schedule-fetch-aggregate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "ai-agents-daily-agent-rollup",
+      "category": "ai-agents",
+      "folder": "workflows/generated/open-workflow-library-v0/ai-agents/ai-agents-daily-agent-rollup",
+      "pattern": "manual-sample-transform-store",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "ai-agents-duplicate-conversation-sweep",
+      "category": "ai-agents",
+      "folder": "workflows/generated/open-workflow-library-v0/ai-agents/ai-agents-duplicate-conversation-sweep",
+      "pattern": "webhook-form-crm-create",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "ai-agents-user-context-enrichment-lookup",
+      "category": "ai-agents",
+      "folder": "workflows/generated/open-workflow-library-v0/ai-agents/ai-agents-user-context-enrichment-lookup",
+      "pattern": "schedule-digest-format",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "ai-agents-intent-auto-tagger",
+      "category": "ai-agents",
+      "folder": "workflows/generated/open-workflow-library-v0/ai-agents/ai-agents-intent-auto-tagger",
+      "pattern": "webhook-enrich-score-branch",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "ai-agents-latency-breach-alert",
+      "category": "ai-agents",
+      "folder": "workflows/generated/open-workflow-library-v0/ai-agents/ai-agents-latency-breach-alert",
+      "pattern": "schedule-status-alert",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "ai-agents-stale-conversation-archival",
+      "category": "ai-agents",
+      "folder": "workflows/generated/open-workflow-library-v0/ai-agents/ai-agents-stale-conversation-archival",
+      "pattern": "webhook-idempotent-action",
+      "riskLevel": "high"
+    },
+    {
+      "slug": "ai-agents-new-agent-onboarding-trigger",
+      "category": "ai-agents",
+      "folder": "workflows/generated/open-workflow-library-v0/ai-agents/ai-agents-new-agent-onboarding-trigger",
+      "pattern": "webhook-intake-validate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "ai-agents-rating-survey-response-router",
+      "category": "ai-agents",
+      "folder": "workflows/generated/open-workflow-library-v0/ai-agents/ai-agents-rating-survey-response-router",
+      "pattern": "schedule-fetch-aggregate",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "ai-agents-model-update-broadcast",
+      "category": "ai-agents",
+      "folder": "workflows/generated/open-workflow-library-v0/ai-agents/ai-agents-model-update-broadcast",
+      "pattern": "manual-sample-transform-store",
+      "riskLevel": "medium"
+    },
+    {
+      "slug": "ai-agents-llm-service-integration-health-probe",
+      "category": "ai-agents",
+      "folder": "workflows/generated/open-workflow-library-v0/ai-agents/ai-agents-llm-service-integration-health-probe",
+      "pattern": "webhook-form-crm-create",
+      "riskLevel": "medium"
+    }
+  ]
+}

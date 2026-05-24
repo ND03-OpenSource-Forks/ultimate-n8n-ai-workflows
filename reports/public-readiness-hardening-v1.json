@@ -1,0 +1,135 @@
+{
+  "schema": "open-workflow-library/public-readiness-hardening-v1",
+  "generatedAt": "2026-05-24T00:00:00Z",
+  "summary": {
+    "phase": "Public Readiness Hardening V1",
+    "scope": "hardening pass, not a feature expansion",
+    "committed": false,
+    "pushed": false,
+    "branched": false,
+    "gitInit": false
+  },
+  "filesCreated": [
+    ".gitignore",
+    "SECURITY.md",
+    ".github/PULL_REQUEST_TEMPLATE.md",
+    ".github/ISSUE_TEMPLATE/bug_report.yml",
+    ".github/ISSUE_TEMPLATE/workflow_submission.yml",
+    ".github/ISSUE_TEMPLATE/feature_request.yml",
+    "docs/demo.md",
+    "docs/review-queue.md",
+    "docs/roadmap.md",
+    "docs/maintainer-release-checklist.md",
+    "docs/status.md",
+    "docs/license-note.md",
+    "tools/audit_public_claims.py",
+    "tools/final_readiness_check.py",
+    "reports/public-claims-audit.json",
+    "reports/public-claims-audit.md",
+    "reports/final-readiness-check.json",
+    "reports/final-readiness-check.md",
+    "reports/public-readiness-hardening-v1.json",
+    "reports/public-readiness-hardening-v1.md"
+  ],
+  "filesModified": [
+    "README.md",
+    "CONTRIBUTING.md",
+    "docs/security.md",
+    ".github/workflows/audit.yml"
+  ],
+  "readmeChanges": [
+    "Added a Quickstart section with six representative commands.",
+    "Added an Honest status table covering implemented / partial / not-implemented capabilities.",
+    "Updated the Repository layout description for the runtime-proof reports and the new tool surface."
+  ],
+  "docsAddedOrUpdated": [
+    "docs/demo.md (new) — local demo walkthrough",
+    "docs/review-queue.md (new) — review queue handling",
+    "docs/roadmap.md (new) — authoritative roadmap (root roadmap.md left in place but superseded)",
+    "docs/maintainer-release-checklist.md (new) — hard gates and push checklist",
+    "docs/status.md (new) — single-page implemented / partial / not-implemented table",
+    "docs/license-note.md (new) — LICENSE reading, OSI compatibility flag",
+    "docs/security.md (updated) — generators section now reflects the deterministic MVP and the static validator's rules"
+  ],
+  "githubTemplatesAdded": [
+    ".github/ISSUE_TEMPLATE/bug_report.yml",
+    ".github/ISSUE_TEMPLATE/workflow_submission.yml",
+    ".github/ISSUE_TEMPLATE/feature_request.yml",
+    ".github/PULL_REQUEST_TEMPLATE.md"
+  ],
+  "contributingAndSecurityChanges": [
+    "CONTRIBUTING.md rewritten to align with the actual toolchain (audit, validate_generated_pack, schema validator, review queue, final readiness check).",
+    "SECURITY.md created at repo root with reporting process, no invented email, safety boundaries, and responsible-disclosure expectations."
+  ],
+  "licenseNoteSummary": {
+    "detected": "MIT-style header",
+    "standardMit": false,
+    "extraClauses": [
+      "modifications must be clearly marked",
+      "commercial use requires attribution",
+      "name cannot be used to endorse without prior written permission"
+    ],
+    "recommendation": "maintainer / legal review before public release; consider relabelling if extra clauses are intended"
+  },
+  "publicClaimsAuditResult": {
+    "filesScanned": 45,
+    "matchesTotal": 23,
+    "risky": 0,
+    "review": 0,
+    "allowed": 23,
+    "exit": 0
+  },
+  "finalReadinessCheckResult": {
+    "hardGatesAllPassed": true,
+    "softWarnings": ["review queue has 159 pending items (informational only)"],
+    "metrics": {
+      "audit": {"possibleSecretFindings": 0, "invalidJsonFiles": 0},
+      "promptToN8nSmoke": {
+        "slug": "final-readiness-smoke",
+        "validationPassed": true,
+        "errors": 0,
+        "warnings": 0
+      },
+      "publicClaims": {"riskyCount": 0},
+      "reviewQueue": {"total": 159}
+    }
+  },
+  "commandsRun": [
+    "python tools/audit_workflows.py",
+    "python tools/validate_generated_pack.py",
+    "python tools/build_unified_catalog.py",
+    "python tools/validate_schemas.py",
+    "python tools/analyze_duplicates.py",
+    "python tools/build_review_queue.py",
+    "python tools/audit_public_claims.py",
+    "python tools/search_workflows.py --query 'lead qualification' --top 5",
+    "python tools/prompt_to_n8n.py 'Create a workflow that receives website leads, scores them, saves them to CRM, and alerts Slack.'",
+    "python tools/final_readiness_check.py"
+  ],
+  "remainingWarnings": [
+    "Review queue has 159 pending items (expected; reviewable not failing).",
+    "289 exact-content duplicate groups in the existing collection (unchanged in this pass).",
+    "Top-level roadmap.md and changelog.md retain stale 'Ultimate n8n AI Workflows' positioning. The authoritative roadmap is now docs/roadmap.md; maintainers may want to retire the stale top-level files in a follow-up pass.",
+    "LICENSE contains non-standard MIT clauses; see docs/license-note.md and consider relabelling before public release.",
+    "validate_schemas.py runs in lightweight mode because jsonschema is not installed locally."
+  ],
+  "whatIsStillNotLaunchReady": [
+    "No workflow has been imported into n8n or executed; behavioural validation is unfinished.",
+    "Multi-framework export remains unimplemented.",
+    "Prompt-to-IR is deterministic and keyword-rule; LLM-backed prompt-to-workflow is not implemented.",
+    "Learning events do not promote into curated wiki rules automatically; that is by design and requires human PRs.",
+    "Production / regulatory certification is not in scope for this repository."
+  ],
+  "recommendedCommitSequence": [
+    "1. tools/ (audit_public_claims.py, final_readiness_check.py)",
+    "2. .github/ (issue templates, PR template, audit.yml updates)",
+    "3. docs/ (demo, review-queue, roadmap, maintainer-release-checklist, status, license-note, security update)",
+    "4. CONTRIBUTING.md rewrite",
+    "5. SECURITY.md (new)",
+    "6. .gitignore (new)",
+    "7. README.md (Quickstart + Honest status table)",
+    "8. reports/ (public-claims-audit, final-readiness-check, public-readiness-hardening-v1)"
+  ],
+  "recommendedNextStep": "Maintainer review of LICENSE (decide whether the additional MIT-style clauses are intended; relabel or restore standard MIT accordingly), then a small follow-up pass to retire or rewrite root-level roadmap.md and changelog.md so the README/docs/* roadmap is the only roadmap.",
+  "finalJudgment": "READY FOR HUMAN DIFF REVIEW"
+}

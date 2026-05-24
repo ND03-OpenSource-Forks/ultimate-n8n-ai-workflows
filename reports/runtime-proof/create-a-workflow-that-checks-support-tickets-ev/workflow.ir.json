@@ -1,0 +1,73 @@
+{
+  "id": "01731d1d-bde4-5aea-a9f2-e59b5ec42a02",
+  "name": "Draft from prompt: Create a workflow that checks support tickets every morning,",
+  "description": "Create a workflow that checks support tickets every morning, summarizes urgent tickets, and sends a manager digest.",
+  "frameworkSource": "generated",
+  "goal": "Create a workflow that checks support tickets every morning, summarizes urgent tickets, and sends a manager digest.",
+  "trigger": {
+    "kind": "cron",
+    "config": {}
+  },
+  "steps": [
+    {
+      "id": "trigger",
+      "kind": "source",
+      "name": "Schedule Trigger",
+      "frameworkNodeType": "draft-trigger-cron",
+      "params": {},
+      "next": [
+        "step-1"
+      ]
+    },
+    {
+      "id": "step-1",
+      "kind": "http",
+      "name": "Create Record",
+      "frameworkNodeType": "draft-http",
+      "params": {},
+      "next": [
+        "step-2"
+      ]
+    },
+    {
+      "id": "step-2",
+      "kind": "code",
+      "name": "Summarize Items",
+      "frameworkNodeType": "draft-code",
+      "params": {},
+      "next": []
+    }
+  ],
+  "integrations": [],
+  "credentialsRequired": [],
+  "inputs": [
+    {
+      "name": "payload",
+      "type": "object",
+      "required": true,
+      "description": "Draft input payload. Shape not validated."
+    }
+  ],
+  "outputs": [
+    {
+      "name": "result",
+      "type": "object",
+      "description": "Draft output object. Not validated."
+    }
+  ],
+  "risks": [
+    "draft-only",
+    "not-validated",
+    "rule-based-inference"
+  ],
+  "tags": [
+    "category:customer-support",
+    "prompt-to-ir-mvp",
+    "draft"
+  ],
+  "sourceWorkflowPath": "",
+  "generationStatus": "planned",
+  "validationStatus": "needs-review",
+  "createdAt": "2026-05-24T00:00:00Z",
+  "updatedAt": "2026-05-24T00:00:00Z"
+}

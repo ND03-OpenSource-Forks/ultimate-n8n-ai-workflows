@@ -1,0 +1,26 @@
+{
+  "schema": "open-workflow-library/static-n8n-validator-v1",
+  "generatedAt": "2026-05-24T00:48:34Z",
+  "sourcePath": "reports/runtime-proof/create-a-workflow-that-checks-support-tickets-ev/workflow.n8n.json",
+  "passed": true,
+  "errors": [],
+  "warnings": [
+    "workflow contains 1 code node(s); flagged for review"
+  ],
+  "reviewFlags": [
+    "code-node-needs-review:Summarize Items"
+  ],
+  "suggestedFixes": [],
+  "stats": {
+    "nodes": 4,
+    "connections": 2,
+    "hasTrigger": true,
+    "hasWebhook": false,
+    "hasRespond": false,
+    "codeNodes": 1
+  },
+  "notes": [
+    "Static validation only. The workflow was NOT imported into n8n.",
+    "Behavioural execution was NOT performed."
+  ]
+}

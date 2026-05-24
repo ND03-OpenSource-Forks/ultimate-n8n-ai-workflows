@@ -1,0 +1,477 @@
+{
+  "generatedAt": "2026-05-24T10:35:08Z",
+  "startedAt": "2026-05-24T10:34:46Z",
+  "repoRoot": ".",
+  "summary": {
+    "totalJsonFiles": 3613,
+    "likelyWorkflowFiles": 3181,
+    "invalidJsonFiles": 0,
+    "duplicateGroups": 262,
+    "credentialReferenceCount": 8867,
+    "possibleSecretFindings": 0,
+    "codeNodeWorkflows": 1159,
+    "webhookWorkflows": 618
+  },
+  "topIntegrations": [
+    {
+      "type": "stickyNote",
+      "count": 1566
+    },
+    {
+      "type": "set",
+      "count": 1544
+    },
+    {
+      "type": "httpRequest",
+      "count": 1541
+    },
+    {
+      "type": "manualTrigger",
+      "count": 1194
+    },
+    {
+      "type": "if",
+      "count": 1188
+    },
+    {
+      "type": "code",
+      "count": 891
+    },
+    {
+      "type": "webhook",
+      "count": 618
+    },
+    {
+      "type": "noOp",
+      "count": 542
+    },
+    {
+      "type": "scheduleTrigger",
+      "count": 499
+    },
+    {
+      "type": "lmChatOpenAi",
+      "count": 478
+    },
+    {
+      "type": "merge",
+      "count": 460
+    },
+    {
+      "type": "agent",
+      "count": 413
+    },
+    {
+      "type": "respondToWebhook",
+      "count": 406
+    },
+    {
+      "type": "googleSheets",
+      "count": 366
+    },
+    {
+      "type": "splitOut",
+      "count": 331
+    },
+    {
+      "type": "splitInBatches",
+      "count": 281
+    },
+    {
+      "type": "switch",
+      "count": 270
+    },
+    {
+      "type": "openAi",
+      "count": 244
+    },
+    {
+      "type": "function",
+      "count": 233
+    },
+    {
+      "type": "filter",
+      "count": 224
+    },
+    {
+      "type": "telegram",
+      "count": 216
+    },
+    {
+      "type": "chainLlm",
+      "count": 216
+    },
+    {
+      "type": "memoryBufferWindow",
+      "count": 211
+    },
+    {
+      "type": "googleDrive",
+      "count": 202
+    },
+    {
+      "type": "chatTrigger",
+      "count": 202
+    }
+  ],
+  "riskSummary": {
+    "low": 1637,
+    "medium": 1311,
+    "high": 233,
+    "unknown": 0
+  },
+  "invalidJson": [],
+  "duplicateGroupsSample": [
+    {
+      "sha256": "c036c5d3ad979f4e00bbf023ec974179b9419a431983cfa3b243a3ad1c91c279",
+      "paths": [
+        "automation/1410_Webhook_Discord_Automate_Webhook.json",
+        "workflows/ai-agents/0270_Webhook_Discord_Automate_Webhook.json"
+      ]
+    },
+    {
+      "sha256": "f0367b213ebd231b6f15b121c09ad49cb9ca54667b03e8424122106b6e67f967",
+      "paths": [
+        "automation/1415_Webhook_Respondtowebhook_Create_Webhook.json",
+        "automation/1416_Webhook_Respondtowebhook_Create_Webhook.json"
+      ]
+    },
+    {
+      "sha256": "361df9b2bf1a6d83a46a274e7a57481b2ecfaf82dc4395e6a2e07e0d53d4513d",
+      "paths": [
+        "automation/1428_Code_Schedule_Send_Scheduled.json",
+        "automation/1429_Code_Schedule_Send_Scheduled.json"
+      ]
+    },
+    {
+      "sha256": "7f2246a32c5a6f386a0c47e958fefbf87f84db305d92e4d7c2597bd0d71bc371",
+      "paths": [
+        "automation/1432_Webhook_Respondtowebhook_Automate_Webhook.json",
+        "automation/1433_Webhook_Respondtowebhook_Automate_Webhook.json"
+      ]
+    },
+    {
+      "sha256": "ee6c3c193da3dbf6fa7964378c8946e47c8e10ebae5d31076286b013c76b456c",
+      "paths": [
+        "automation/1441_Form_Automation_Triggered.json",
+        "workflows/1348_Form_Automation_Triggered.json"
+      ]
+    },
+    {
+      "sha256": "ebfee7c8dc1c41e4db5cc0d45b39974de115c776886732b28f9af0d52f384b56",
+      "paths": [
+        "automation/1474_Respondtowebhook_Stickynote_Create_Webhook.json",
+        "automation/1577_Respondtowebhook_Stickynote_Create_Webhook.json"
+      ]
+    },
+    {
+      "sha256": "4d8a1a1882d0e03bcb35339721676e1b644b8182a21b239ac1706ee40a076210",
+      "paths": [
+        "automation/1476_Respondtowebhook_Stickynote_Import_Webhook.json",
+        "automation/1803_Respondtowebhook_Stickynote_Import_Webhook.json"
+      ]
+    },
+    {
+      "sha256": "7796dac5de1e66d88e5f60cf79806b3ef6a3424caa667d61ec6a64e9eba1b693",
+      "paths": [
+        "automation/1480_Googleanalytics_Code_Automation_Webhook.json",
+        "automation/1652_Googleanalytics_Code_Automation_Webhook.json"
+      ]
+    },
+    {
+      "sha256": "48f03edf8c18c65316b7b14eb5915d524fe2192abbc458f04c4f404fadeca6b8",
+      "paths": [
+        "automation/1512_Wait_Splitout_Process_Webhook.json",
+        "automation/1513_Wait_Splitout_Process_Webhook.json"
+      ]
+    },
+    {
+      "sha256": "ba1e0c2f41271ec2b57a72080631313435515f972c72c0ee05e81bc92eaf3bd9",
+      "paths": [
+        "automation/1527_Limit_Schedule_Automation_Scheduled.json",
+        "automation/1716_Limit_Schedule_Automation_Scheduled.json"
+      ]
+    },
+    {
+      "sha256": "a26a52265e9e62713160595b6da0c470c2d784f00e83ab7d424f2e21c039e9d3",
+      "paths": [
+        "automation/1530_HTTP_Stickynote_Automation_Webhook.json",
+        "workflows/ai-agents/0566_HTTP_Stickynote_Automate_Webhook.json"
+      ]
+    },
+    {
+      "sha256": "6dc3ba9a0c2f457d8b8df6e0540da697e36ae4f62da2fa8a0f16c41c4cfa755c",
+      "paths": [
+        "automation/1537_Form_GoogleSheets_Automation_Triggered.json",
+        "automation/1554_Form_GoogleSheets_Automation_Triggered.json"
+      ]
+    },
+    {
+      "sha256": "79ad1296de1f64a5ce7c972efad8d2dedf279d05eea3bc7f06cc9ebb37027efc",
+      "paths": [
+        "automation/1542_Splitout_HTTP_Create_Webhook.json",
+        "workflows/ai-agents/0680_Splitout_HTTP_Send_Webhook.json"
+      ]
+    },
+    {
+      "sha256": "d5514f186cf2b55bca755ecc05b0df7ab6731aac486636d4fc1104b5ce4afc15",
+      "paths": [
+        "automation/1543_Manual_Openai_Automation_Triggered.json",
+        "automation/1669_Manual_Openai_Automation_Triggered.json"
+      ]
+    },
+    {
+      "sha256": "81cb3b541eaa0956239f9e59614091d319776d84b80052cdd199d8511c33cec9",
+      "paths": [
+        "automation/1604_Manual_Openai_Automation_Triggered.json",
+        "workflows/1102_Manual_Openai_Automation_Triggered.json"
+      ]
+    },
+    {
+      "sha256": "6c9e9d84a89bb914191e2c1c77c5a19f818dc02f27dc5481706971466a1f4e91",
+      "paths": [
+        "automation/1608_Respondtowebhook_Stickynote_Automation_Webhook.json",
+        "workflows/1311_Respondtowebhook_Stickynote_Automation_Webhook.json"
+      ]
+    },
+    {
+      "sha256": "825a08fbcb757cdb0cf2a0e07343dbb6d350ce054cf02c60f048edb9ae899c4e",
+      "paths": [
+        "automation/1618_Openai_GoogleSheets_Create_Triggered.json",
+        "workflows/1177_Openai_GoogleSheets_Create_Triggered.json"
+      ]
+    },
+    {
+      "sha256": "eb30af755fbc8213baa5c90cf65b2142a69414287afdd3b6d52c3feef85e32f5",
+      "paths": [
+        "automation/1626_Stickynote_GoogleDrive_Automate_Triggered.json",
+        "workflows/1141_Stickynote_GoogleDrive_Automate_Triggered.json"
+      ]
+    },
+    {
+      "sha256": "8ae09836ea594ccaf58976e1d824538646c6e7ebc26a6f809b2cf6ef015ba8b1",
+      "paths": [
+        "automation/1654_HTTP_Telegram_Send_Webhook.json",
+        "workflows/ai-agents/0162_HTTP_Telegram_Send_Webhook.json"
+      ]
+    },
+    {
+      "sha256": "d973b4e02120db23b41c0d8a149430d2c86dc8fe6f600cc3dba41a935aad5416",
+      "paths": [
+        "automation/1657_Splitout_Schedule_Monitor_Scheduled.json",
+        "automation/1658_Splitout_Schedule_Monitor_Scheduled.json"
+      ]
+    },
+    {
+      "sha256": "f0f68c03dc6e2d728ae66c9b9f16bb74817146b06a2690b9cd3ea5ad220b0e8c",
+      "paths": [
+        "automation/1662_Respondtowebhook_Stickynote_Automation_Webhook.json",
+        "workflows/ai-agents/0586_Respondtowebhook_Stickynote_Automate_Webhook.json"
+      ]
+    },
+    {
+      "sha256": "bcda7923b0d46a100c386d7080cd376a7fcfe69795788819c7df4bd532b1fb7c",
+      "paths": [
+        "automation/1674_HTTP_Emailreadimap_Send_Webhook.json",
+        "automation/1675_HTTP_Emailreadimap_Send_Webhook.json"
+      ]
+    },
+    {
+      "sha256": "6c7154f321c6ef0fee5c58f750f3e922f4b18b57f3b5620171f2cb52f38b352b",
+      "paths": [
+        "automation/1683_Compression_Manual_Automation_Webhook.json",
+        "workflows/1294_Compression_Manual_Automation_Webhook.json"
+      ]
+    },
+    {
+      "sha256": "94b6394656dd992670bc073982b43e6f4d25625fb7a198dab9daa090d8b8347c",
+      "paths": [
+        "automation/1685_Openai_Telegram_Automate_Triggered.json",
+        "workflows/ai-agents/0248_Openai_Telegram_Automate_Triggered.json"
+      ]
+    },
+    {
+      "sha256": "3e8ecb4c9966c243d647d8969c72ac1ce605d23da4b1c9725a5b7e566dd41b22",
+      "paths": [
+        "automation/1687_HTTP_Telegram_Automate_Webhook.json",
+        "automation/1808_HTTP_Telegram_Automate_Webhook.json"
+      ]
+    },
+    {
+      "sha256": "adc2b754f1c38965f5f9b286c6838c3939d1dd89347d1e5be77ce7802cfbf93a",
+      "paths": [
+        "automation/1692_Respondtowebhook_Stickynote_Automate_Webhook.json",
+        "automation/1693_Respondtowebhook_Stickynote_Automate_Webhook.json"
+      ]
+    },
+    {
+      "sha256": "f6b27ecceec952c99a1acacdb6bd602ae8a56b5583d75d5b8a46829d90c52e65",
+      "paths": [
+        "automation/1714_Manual_Start_Update_Webhook.json",
+        "workflows/ai-agents/0131_Manual_Start_Automation_Webhook.json"
+      ]
+    },
+    {
+      "sha256": "97452e4e05d49f9b60d17760740752c5f4152c7fad2759019d5213cba4461f85",
+      "paths": [
+        "automation/1719_Stickynote_Automation_Triggered.json",
+        "automation/1734_Stickynote_Automation_Triggered.json"
+      ]
+    },
+    {
+      "sha256": "1b7cd8c8436c53241b8b4de865f45f4e32f835fefaf3c0a2c63bef4ef1e50333",
+      "paths": [
+        "automation/1729_HTTP_Executeworkflow_Automation_Webhook.json",
+        "automation/1730_HTTP_Executeworkflow_Automation_Webhook.json"
+      ]
+    },
+    {
+      "sha256": "84accacf3f299fbdde0e5e296e7bd3e0f50b94bf2024120e364440cb86146255",
+      "paths": [
+        "automation/1732_HTTP_Executeworkflow_Automation_Webhook.json",
+        "workflows/1340_HTTP_Executeworkflow_Automation_Webhook.json"
+      ]
+    },
+    {
+      "sha256": "3574c46c9bdce1df20e51651d81d6a7c89494b3cd9b47e186d4d9a8d6c2df9fd",
+      "paths": [
+        "automation/1922_Linkedin_Schedule_Automate_Webhook.json",
+        "workflows/1330_Linkedin_Schedule_Automate_Webhook.json"
+      ]
+    },
+    {
+      "sha256": "43847185c77134eab65a366f10a997a3844beda538cfd3c1c239602cf5b2f4d8",
+      "paths": [
+        "automation/1967_Respondtowebhook_Stickynote_Automation_Webhook.json",
+        "workflows/1266_Respondtowebhook_Stickynote_Automation_Webhook.json"
+      ]
+    },
+    {
+      "sha256": "d9fc90ab9c7f14353ecc7edf382c1bef2b6e87fbb3fcfe604530365eb7e91657",
+      "paths": [
+        "automation/1980_Splitout_Code_Automation_Webhook.json",
+        "workflows/1323_Splitout_Code_Automation_Webhook.json"
+      ]
+    },
+    {
+      "sha256": "d8de89682e1a4af5db24a07d5c0a29f4f8096390055477c55de0ce4a64421b45",
+      "paths": [
+        "automation/1996_HTTP_Manual_Automation_Webhook.json",
+        "workflows/1334_HTTP_Manual_Automation_Webhook.json"
+      ]
+    },
+    {
+      "sha256": "fe3b78596007c00b1df806ee3afcde02c27d8957ea38923ad3f1f3d2ade3dc3b",
+      "paths": [
+        "New Workflow/1047-send-location-updates-of-the-iss-every-minute-to-a-queue-in-aws-sqs/workflow.json",
+        "workflows/ai-agents/0021_HTTP_Awssqs_Automation_Scheduled.json"
+      ]
+    },
+    {
+      "sha256": "ba41df2f0fe6e3042d9d248d3f00ca10ca3480c4a623e9482846f4befd90169a",
+      "paths": [
+        "New Workflow/1048-create-update-and-get-an-item-from-webflow/workflow.json",
+        "workflows/ai-agents/0022_Manual_Webflow_Automate_Triggered.json"
+      ]
+    },
+    {
+      "sha256": "84fca185a1bdee747fcc0d85f2e28ff07ed4fde356d937dabbb897dd352c995e",
+      "paths": [
+        "New Workflow/1093-build-a-self-hosted-url-shortener-with-a-dashboard/workflow.json",
+        "workflows/ai-agents/0042_Crypto_Airtable_Update_Webhook.json"
+      ]
+    },
+    {
+      "sha256": "30c0bd6075cedc519656a06ce14569543cc31b95a714fea3886475b84438443f",
+      "paths": [
+        "New Workflow/1110-add-articles-to-a-notion-list-by-accessing-a-discord-slash-command/workflow.json",
+        "workflows/ai-agents/0048_HTTP_Htmlextract_Create_Webhook.json"
+      ]
+    },
+    {
+      "sha256": "3732478b423e917871c926e9f8be241f652d247820e49e0a2c18c3a8a894079b",
+      "paths": [
+        "New Workflow/1111-create-transcription-jobs-using-aws-transcribe/workflow.json",
+        "workflows/ai-agents/0049_Manual_Awss3_Automate_Triggered.json"
+      ]
+    },
+    {
+      "sha256": "9fd53fd18cc50057312d7c155bd921e5caa6de21f09a7843d801a2b908cb9540",
+      "paths": [
+        "New Workflow/1114-create-update-and-get-a-task-in-microsoft-to-do/workflow.json",
+        "workflows/ai-agents/0051_Manual_Microsofttodo_Automate_Triggered.json"
+      ]
+    },
+    {
+      "sha256": "4ec0043191df0169fd03b4bb74ab4a7c52d3c328434de7be4cc516d8eda68d91",
+      "paths": [
+        "New Workflow/1130-add-a-check-condition-for-a-loop-in-n8n/workflow.json",
+        "workflows/ai-agents/0059_Manual_Twitter_Automate_Triggered.json"
+      ]
+    },
+    {
+      "sha256": "45b19c4714d531efe0fac04a2f4ba8bfe66e79ee1e7f42b4491f953de1ca36a6",
+      "paths": [
+        "New Workflow/1132-trigger-a-build-in-travis-ci-when-code-changes-are-push-to-a-github-repo/workflow.json",
+        "workflows/ai-agents/0060_Travisci_GitHub_Automate_Triggered.json"
+      ]
+    },
+    {
+      "sha256": "9e52695e780f03af830d18fd8ecaca52515ae673970f68ce601c4b231fe6fedc",
+      "paths": [
+        "New Workflow/1160-merge-data-for-multiple-executions/workflow.json",
+        "workflows/ai-agents/0073_Manual_Rssfeedread_Automate_Triggered.json"
+      ]
+    },
+    {
+      "sha256": "351993231d5de0e105da78dcf1876a7471a58425b6d94c0b67222b9a9e41b5fa",
+      "paths": [
+        "New Workflow/1222-backup-workflows-to-github/workflow.json",
+        "workflows/ai-agents/0093_HTTP_GitHub_Create_Scheduled.json"
+      ]
+    },
+    {
+      "sha256": "a85b16146df026f6d11eaf12cc57567977e570a10ee5d52c5990235df7d147ce",
+      "paths": [
+        "New Workflow/1243-avoid-rate-limiting-by-batching-http-requests/workflow.json",
+        "workflows/ai-agents/0101_Wait_Manual_Automation_Webhook.json"
+      ]
+    },
+    {
+      "sha256": "632206656f0bf4513f0649cf71e9bd2635e5e67e064ef7515287f54ff7c2814a",
+      "paths": [
+        "New Workflow/1254-deploy-site-when-new-content-gets-added/workflow.json",
+        "workflows/ai-agents/0104_Netlify_Webhook_Automate_Webhook.json"
+      ]
+    },
+    {
+      "sha256": "0ecbb4bd245babe280bd06e3cb83f90f11b281cacd67a457a324466de56c4cb2",
+      "paths": [
+        "New Workflow/817-save-your-workflows-into-a-github-repository/workflow.json",
+        "workflows/1149_GitHub_Manual_Create_Scheduled.json"
+      ]
+    },
+    {
+      "sha256": "9112882d367a2ddfb2744aa4134e68083b6ca2a704cbe93c481ace18d1d37734",
+      "paths": [
+        "New Workflow/880-receive-updates-of-the-position-of-the-iss-every-minute/workflow.json",
+        "workflows/1171_HTTP_Cron_Automation_Scheduled.json"
+      ]
+    },
+    {
+      "sha256": "e4290374d6012343e9482531ec12bc3a4a275e0a37ff364826d7a5381fbf8097",
+      "paths": [
+        "New Workflow/930-create-update-and-get-a-post-via-discourse/workflow.json",
+        "workflows/1201_Manual_Discourse_Automate_Triggered.json"
+      ]
+    },
+    {
+      "sha256": "ee0a0142ec415243861766a5e03115a9bf100b2190c295a8d405d0cd527deafa",
+      "paths": [
+        "New Workflow/934-insert-and-retrieve-data-from-a-table-in-stackby/workflow.json",
+        "workflows/1203_Manual_Stackby_Automate_Triggered.json"
+      ]
+    }
+  ],
+  "secretFindings": []
+}

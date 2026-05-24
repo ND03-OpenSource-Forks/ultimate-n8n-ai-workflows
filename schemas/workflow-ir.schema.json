@@ -1,0 +1,192 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://open-workflow-library.dev/schemas/workflow-ir.schema.json",
+  "title": "Universal Workflow IR",
+  "description": "Universal intermediate representation for automation workflows across frameworks. Designed to be extensible and round-trippable for the frameworks that have explicit importers/exporters; currently practically validated against n8n only.",
+  "type": "object",
+  "required": ["id", "name", "frameworkSource", "steps"],
+  "additionalProperties": true,
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Stable identifier for this workflow within the catalog.",
+      "minLength": 1
+    },
+    "name": {
+      "type": "string",
+      "description": "Human-readable workflow name.",
+      "minLength": 1
+    },
+    "description": {
+      "type": "string",
+      "description": "Short prose description of what the workflow does."
+    },
+    "frameworkSource": {
+      "type": "string",
+      "description": "The framework this workflow was imported from, or `generated` for templates produced by the expansion-pack generator.",
+      "enum": [
+        "n8n",
+        "dify",
+        "langgraph",
+        "node-red",
+        "make",
+        "zapier",
+        "pipedream",
+        "airflow",
+        "temporal",
+        "generated",
+        "unknown"
+      ]
+    },
+    "goal": {
+      "type": "string",
+      "description": "One-sentence statement of the outcome the workflow is meant to produce."
+    },
+    "trigger": {
+      "type": "object",
+      "description": "How the workflow starts. Frameworks differ; this is the IR-level view.",
+      "required": ["kind"],
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": ["webhook", "cron", "manual", "event", "interval", "email", "unknown"]
+        },
+        "config": {
+          "type": "object",
+          "description": "Trigger-specific configuration (cron expression, webhook path, etc.).",
+          "additionalProperties": true
+        }
+      },
+      "additionalProperties": false
+    },
+    "steps": {
+      "type": "array",
+      "description": "Ordered list of steps. Branching is expressed via the `next` field rather than a flat sequence.",
+      "items": {
+        "type": "object",
+        "required": ["id", "kind"],
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "kind": {
+            "type": "string",
+            "description": "What category of step this is in IR terms.",
+            "enum": [
+              "http",
+              "llm",
+              "code",
+              "transform",
+              "branch",
+              "merge",
+              "loop",
+              "subworkflow",
+              "wait",
+              "respond",
+              "sink",
+              "source",
+              "unknown"
+            ]
+          },
+          "name": { "type": "string" },
+          "frameworkNodeType": {
+            "type": "string",
+            "description": "The original node type in the source framework, preserved for round-tripping."
+          },
+          "params": {
+            "type": "object",
+            "description": "Step-specific parameters.",
+            "additionalProperties": true
+          },
+          "next": {
+            "type": "array",
+            "description": "IDs of steps that follow this one. Branch steps may have more than one entry; terminal steps have an empty array.",
+            "items": { "type": "string" }
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "integrations": {
+      "type": "array",
+      "description": "Detected external services the workflow integrates with.",
+      "items": { "type": "string" }
+    },
+    "credentialsRequired": {
+      "type": "array",
+      "description": "Symbolic names of credentials required to run this workflow. Never the credential values themselves.",
+      "items": {
+        "type": "object",
+        "required": ["name"],
+        "properties": {
+          "name": { "type": "string" },
+          "kind": {
+            "type": "string",
+            "description": "Credential type, e.g. apiKey, oauth2, basicAuth, bearer, custom.",
+            "enum": ["apiKey", "oauth2", "basicAuth", "bearer", "custom", "unknown"]
+          },
+          "service": { "type": "string" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "inputs": {
+      "type": "array",
+      "description": "Declared workflow inputs (used by prompt-to-workflow and generated workflows).",
+      "items": {
+        "type": "object",
+        "required": ["name"],
+        "properties": {
+          "name": { "type": "string" },
+          "type": { "type": "string" },
+          "required": { "type": "boolean" },
+          "description": { "type": "string" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "outputs": {
+      "type": "array",
+      "description": "Declared workflow outputs.",
+      "items": {
+        "type": "object",
+        "required": ["name"],
+        "properties": {
+          "name": { "type": "string" },
+          "type": { "type": "string" },
+          "description": { "type": "string" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "risks": {
+      "type": "array",
+      "description": "Known or detected risks. Free-form short strings; the audit tool populates these heuristically.",
+      "items": { "type": "string" }
+    },
+    "tags": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "sourceWorkflowPath": {
+      "type": "string",
+      "description": "Path to the original workflow file inside this repository, if any."
+    },
+    "generationStatus": {
+      "type": "string",
+      "enum": ["imported", "generated", "repaired", "planned", "unknown"],
+      "default": "unknown"
+    },
+    "validationStatus": {
+      "type": "string",
+      "enum": ["unvalidated", "valid", "invalid", "needs-review", "unsupported", "unknown"],
+      "default": "unvalidated"
+    },
+    "createdAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "updatedAt": {
+      "type": "string",
+      "format": "date-time"
+    }
+  }
+}

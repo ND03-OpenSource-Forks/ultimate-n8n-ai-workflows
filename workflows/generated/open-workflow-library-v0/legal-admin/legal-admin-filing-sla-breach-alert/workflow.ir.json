@@ -1,0 +1,119 @@
+{
+  "id": "5ca0d2df-14b8-51cd-928c-261ce3a21a57",
+  "name": "Filing SLA Breach Alert (Template)",
+  "description": "Filing SLA Breach Alert: a reusable legal administration template that poll the target status on a schedule and send the alert to the configured channel.",
+  "frameworkSource": "generated",
+  "goal": "Poll the target status on a schedule",
+  "trigger": {
+    "kind": "cron",
+    "config": {}
+  },
+  "steps": [
+    {
+      "id": "trigger",
+      "kind": "source",
+      "name": "Status Schedule",
+      "frameworkNodeType": "n8n-nodes-base.scheduleTrigger",
+      "params": {},
+      "next": [
+        "check"
+      ]
+    },
+    {
+      "id": "check",
+      "kind": "http",
+      "name": "Check Status",
+      "frameworkNodeType": "n8n-nodes-base.httpRequest",
+      "params": {},
+      "next": [
+        "branch"
+      ]
+    },
+    {
+      "id": "branch",
+      "kind": "branch",
+      "name": "Status OK",
+      "frameworkNodeType": "n8n-nodes-base.if",
+      "params": {},
+      "next": [
+        "healthy",
+        "build_alert"
+      ]
+    },
+    {
+      "id": "healthy",
+      "kind": "sink",
+      "name": "Healthy",
+      "frameworkNodeType": "n8n-nodes-base.noOp",
+      "params": {},
+      "next": []
+    },
+    {
+      "id": "build_alert",
+      "kind": "code",
+      "name": "Build Alert",
+      "frameworkNodeType": "n8n-nodes-base.code",
+      "params": {},
+      "next": [
+        "send_alert"
+      ]
+    },
+    {
+      "id": "send_alert",
+      "kind": "http",
+      "name": "Send Alert",
+      "frameworkNodeType": "n8n-nodes-base.httpRequest",
+      "params": {},
+      "next": []
+    }
+  ],
+  "integrations": [
+    "http",
+    "inline-code",
+    "matter-mgmt",
+    "slack"
+  ],
+  "credentialsRequired": [
+    {
+      "name": "generic_http_credentials",
+      "kind": "apiKey",
+      "service": "matter-mgmt"
+    },
+    {
+      "name": "generic_http_credentials",
+      "kind": "apiKey",
+      "service": "slack"
+    }
+  ],
+  "inputs": [
+    {
+      "name": "payload",
+      "type": "object",
+      "required": true,
+      "description": "Workflow input payload. Shape depends on trigger and pattern."
+    }
+  ],
+  "outputs": [
+    {
+      "name": "result",
+      "type": "object",
+      "description": "Final status object produced by the workflow."
+    }
+  ],
+  "risks": [
+    "risk-level:medium",
+    "uses-placeholder-credentials",
+    "not-production-tested"
+  ],
+  "tags": [
+    "category:legal-admin",
+    "pattern:schedule-status-alert",
+    "expansion-pack-v0",
+    "generated"
+  ],
+  "sourceWorkflowPath": "workflows/generated/open-workflow-library-v0/legal-admin/legal-admin-filing-sla-breach-alert/workflow.json",
+  "generationStatus": "generated",
+  "validationStatus": "unvalidated",
+  "createdAt": "2026-05-24T00:00:00Z",
+  "updatedAt": "2026-05-24T00:00:00Z"
+}

@@ -1,0 +1,119 @@
+{
+  "id": "04c56753-102d-5c4d-a4a0-7be92435a0e7",
+  "name": "Dataset Update Notifier (Template)",
+  "description": "Dataset Update Notifier: a reusable data engineering operations template that run on an hourly schedule and notify a channel when work is available, otherwise stop.",
+  "frameworkSource": "generated",
+  "goal": "Run on an hourly schedule",
+  "trigger": {
+    "kind": "cron",
+    "config": {}
+  },
+  "steps": [
+    {
+      "id": "trigger",
+      "kind": "source",
+      "name": "Hourly Schedule",
+      "frameworkNodeType": "n8n-nodes-base.scheduleTrigger",
+      "params": {},
+      "next": [
+        "fetch"
+      ]
+    },
+    {
+      "id": "fetch",
+      "kind": "http",
+      "name": "Fetch Records",
+      "frameworkNodeType": "n8n-nodes-base.httpRequest",
+      "params": {},
+      "next": [
+        "aggregate"
+      ]
+    },
+    {
+      "id": "aggregate",
+      "kind": "code",
+      "name": "Aggregate Results",
+      "frameworkNodeType": "n8n-nodes-base.code",
+      "params": {},
+      "next": [
+        "check"
+      ]
+    },
+    {
+      "id": "check",
+      "kind": "branch",
+      "name": "Has Results",
+      "frameworkNodeType": "n8n-nodes-base.if",
+      "params": {},
+      "next": [
+        "notify",
+        "noop"
+      ]
+    },
+    {
+      "id": "notify",
+      "kind": "http",
+      "name": "Notify Channel",
+      "frameworkNodeType": "n8n-nodes-base.httpRequest",
+      "params": {},
+      "next": []
+    },
+    {
+      "id": "noop",
+      "kind": "sink",
+      "name": "No Work",
+      "frameworkNodeType": "n8n-nodes-base.noOp",
+      "params": {},
+      "next": []
+    }
+  ],
+  "integrations": [
+    "http",
+    "inline-code",
+    "slack",
+    "warehouse"
+  ],
+  "credentialsRequired": [
+    {
+      "name": "generic_http_credentials",
+      "kind": "apiKey",
+      "service": "warehouse"
+    },
+    {
+      "name": "generic_http_credentials",
+      "kind": "apiKey",
+      "service": "slack"
+    }
+  ],
+  "inputs": [
+    {
+      "name": "payload",
+      "type": "object",
+      "required": true,
+      "description": "Workflow input payload. Shape depends on trigger and pattern."
+    }
+  ],
+  "outputs": [
+    {
+      "name": "result",
+      "type": "object",
+      "description": "Final status object produced by the workflow."
+    }
+  ],
+  "risks": [
+    "risk-level:medium",
+    "uses-placeholder-credentials",
+    "not-production-tested"
+  ],
+  "tags": [
+    "category:data-engineering",
+    "pattern:schedule-fetch-aggregate",
+    "expansion-pack-v0",
+    "generated"
+  ],
+  "sourceWorkflowPath": "workflows/generated/open-workflow-library-v0/data-engineering/data-engineering-dataset-update-notifier/workflow.json",
+  "generationStatus": "generated",
+  "validationStatus": "unvalidated",
+  "createdAt": "2026-05-24T00:00:00Z",
+  "updatedAt": "2026-05-24T00:00:00Z"
+}

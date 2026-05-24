@@ -1,0 +1,120 @@
+{
+  "id": "7539c49f-cedd-5ca1-8f66-4fa59245bd13",
+  "name": "Model Update Broadcast (Template)",
+  "description": "Model Update Broadcast: a reusable AI agent operations template that trigger manually with a sample payload and store the transformed record downstream.",
+  "frameworkSource": "generated",
+  "goal": "Trigger manually with a sample payload",
+  "trigger": {
+    "kind": "manual",
+    "config": {}
+  },
+  "steps": [
+    {
+      "id": "trigger",
+      "kind": "source",
+      "name": "Manual Trigger",
+      "frameworkNodeType": "n8n-nodes-base.manualTrigger",
+      "params": {},
+      "next": [
+        "sample"
+      ]
+    },
+    {
+      "id": "sample",
+      "kind": "transform",
+      "name": "Sample Input",
+      "frameworkNodeType": "n8n-nodes-base.set",
+      "params": {},
+      "next": [
+        "lookup"
+      ]
+    },
+    {
+      "id": "lookup",
+      "kind": "http",
+      "name": "Lookup External",
+      "frameworkNodeType": "n8n-nodes-base.httpRequest",
+      "params": {},
+      "next": [
+        "transform"
+      ]
+    },
+    {
+      "id": "transform",
+      "kind": "code",
+      "name": "Transform Payload",
+      "frameworkNodeType": "n8n-nodes-base.code",
+      "params": {},
+      "next": [
+        "store"
+      ]
+    },
+    {
+      "id": "store",
+      "kind": "http",
+      "name": "Store Record",
+      "frameworkNodeType": "n8n-nodes-base.httpRequest",
+      "params": {},
+      "next": [
+        "done"
+      ]
+    },
+    {
+      "id": "done",
+      "kind": "sink",
+      "name": "Done",
+      "frameworkNodeType": "n8n-nodes-base.noOp",
+      "params": {},
+      "next": []
+    }
+  ],
+  "integrations": [
+    "http",
+    "inline-code",
+    "llm-service",
+    "slack"
+  ],
+  "credentialsRequired": [
+    {
+      "name": "generic_http_credentials",
+      "kind": "apiKey",
+      "service": "llm-service"
+    },
+    {
+      "name": "generic_http_credentials",
+      "kind": "apiKey",
+      "service": "slack"
+    }
+  ],
+  "inputs": [
+    {
+      "name": "payload",
+      "type": "object",
+      "required": true,
+      "description": "Workflow input payload. Shape depends on trigger and pattern."
+    }
+  ],
+  "outputs": [
+    {
+      "name": "result",
+      "type": "object",
+      "description": "Final status object produced by the workflow."
+    }
+  ],
+  "risks": [
+    "risk-level:medium",
+    "uses-placeholder-credentials",
+    "not-production-tested"
+  ],
+  "tags": [
+    "category:ai-agents",
+    "pattern:manual-sample-transform-store",
+    "expansion-pack-v0",
+    "generated"
+  ],
+  "sourceWorkflowPath": "workflows/generated/open-workflow-library-v0/ai-agents/ai-agents-model-update-broadcast/workflow.json",
+  "generationStatus": "generated",
+  "validationStatus": "unvalidated",
+  "createdAt": "2026-05-24T00:00:00Z",
+  "updatedAt": "2026-05-24T00:00:00Z"
+}

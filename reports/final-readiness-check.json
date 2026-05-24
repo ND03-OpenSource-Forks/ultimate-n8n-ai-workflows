@@ -1,0 +1,155 @@
+{
+  "generatedAt": "2026-05-24T10:35:15Z",
+  "schema": "open-workflow-library/final-readiness-v1",
+  "steps": [
+    {
+      "name": "audit",
+      "argv": [
+        "C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe",
+        "tools/audit_workflows.py"
+      ],
+      "startedAt": "2026-05-24T10:34:46Z",
+      "endedAt": "2026-05-24T10:35:08Z",
+      "exitCode": 0,
+      "stdoutTail": [],
+      "stderrTail": [
+        "[audit] scanning F:\\Open Workflow Library\\github-migration",
+        "[audit] done: 3613 json files, 3181 workflows, 0 invalid, 262 duplicate groups, 0 possible secret findings"
+      ]
+    },
+    {
+      "name": "validate_generated_pack",
+      "argv": [
+        "C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe",
+        "tools/validate_generated_pack.py"
+      ],
+      "startedAt": "2026-05-24T10:35:08Z",
+      "endedAt": "2026-05-24T10:35:11Z",
+      "exitCode": 0,
+      "stdoutTail": [],
+      "stderrTail": [
+        "[validate] total=420 valid_json=420 with_ir=420 with_readme=420 dup_slugs=0 dup_ids=0 secrets=0 structural=0 metadata=0",
+        "[validate] ALL CHECKS PASSED"
+      ]
+    },
+    {
+      "name": "build_unified_catalog",
+      "argv": [
+        "C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe",
+        "tools/build_unified_catalog.py"
+      ],
+      "startedAt": "2026-05-24T10:35:11Z",
+      "endedAt": "2026-05-24T10:35:11Z",
+      "exitCode": 0,
+      "stdoutTail": [],
+      "stderrTail": [
+        "[unified] entries=3181 origins={'generated-pack': 420, 'existing-library': 2761} review={'review-suggested': 381, 'ok-for-import': 2800} avg_quality=86.05"
+      ]
+    },
+    {
+      "name": "validate_schemas",
+      "argv": [
+        "C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe",
+        "tools/validate_schemas.py"
+      ],
+      "startedAt": "2026-05-24T10:35:11Z",
+      "endedAt": "2026-05-24T10:35:12Z",
+      "exitCode": 0,
+      "stdoutTail": [],
+      "stderrTail": [
+        "[schemas] mode=lightweight-required-fields-and-enums schemas_ok=True catalogs_ok=True catalog_entries_ok=True ir_ok=True"
+      ]
+    },
+    {
+      "name": "analyze_duplicates",
+      "argv": [
+        "C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe",
+        "tools/analyze_duplicates.py"
+      ],
+      "startedAt": "2026-05-24T10:35:12Z",
+      "endedAt": "2026-05-24T10:35:12Z",
+      "exitCode": 0,
+      "stdoutTail": [],
+      "stderrTail": [
+        "[duplicates] exact_in_report=50 title_clusters=275 gen_dup_ids=0 gen_dup_slugs=0"
+      ]
+    },
+    {
+      "name": "prompt_to_n8n_smoke",
+      "argv": [
+        "C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe",
+        "tools/prompt_to_n8n.py",
+        "--slug",
+        "final-readiness-smoke",
+        "Create a workflow that receives website leads, scores them, saves them to CRM, and alerts Slack."
+      ],
+      "startedAt": "2026-05-24T10:35:12Z",
+      "endedAt": "2026-05-24T10:35:12Z",
+      "exitCode": 0,
+      "stdoutTail": [],
+      "stderrTail": [
+        "[prompt2n8n] wrote reports/runtime-proof/final-readiness-smoke validation=PASS errors=0 warnings=0 nodes=6"
+      ]
+    },
+    {
+      "name": "build_review_queue",
+      "argv": [
+        "C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe",
+        "tools/build_review_queue.py"
+      ],
+      "startedAt": "2026-05-24T10:35:12Z",
+      "endedAt": "2026-05-24T10:35:13Z",
+      "exitCode": 0,
+      "stdoutTail": [],
+      "stderrTail": [
+        "[review-queue] total=159 types={'high-risk-workflow': 100, 'repair-proposal': 50, 'prompt-to-n8n-proof': 6, 'runtime-repair-proposal': 1, 'learning-event': 1, 'generated-pack-needs-behavioural-test': 1} sev={'high': 150, 'low': 6, 'medium': 3}"
+      ]
+    },
+    {
+      "name": "audit_public_claims",
+      "argv": [
+        "C:\\Users\\hp\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe",
+        "tools/audit_public_claims.py"
+      ],
+      "startedAt": "2026-05-24T10:35:13Z",
+      "endedAt": "2026-05-24T10:35:15Z",
+      "exitCode": 0,
+      "stdoutTail": [],
+      "stderrTail": [
+        "[public-claims] files=48 matches=28 risky=0 review=0 allowed=28"
+      ]
+    }
+  ],
+  "hardGates": {
+    "audit_exit_zero": true,
+    "audit_no_secret_findings": true,
+    "audit_no_invalid_json": true,
+    "validate_generated_pack_exit_zero": true,
+    "validate_schemas_exit_zero": true,
+    "prompt_to_n8n_smoke_exit_zero": true,
+    "prompt_to_n8n_smoke_validation_passed": true,
+    "public_claims_no_risky": true
+  },
+  "hardGatesAllPassed": true,
+  "softWarnings": [
+    "review queue has 159 pending items (informational only)"
+  ],
+  "metrics": {
+    "audit": {
+      "possibleSecretFindings": 0,
+      "invalidJsonFiles": 0
+    },
+    "promptToN8nSmoke": {
+      "slug": "final-readiness-smoke",
+      "validationPassed": true,
+      "errors": 0,
+      "warnings": 0
+    },
+    "publicClaims": {
+      "riskyCount": 0
+    },
+    "reviewQueue": {
+      "total": 159
+    }
+  }
+}

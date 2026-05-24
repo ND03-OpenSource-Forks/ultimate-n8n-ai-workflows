@@ -1,0 +1,62 @@
+name: Feature request
+description: Propose a new tool, schema field, exporter, validator, doc, or other change.
+title: "[feature] "
+labels:
+  - enhancement
+  - needs-triage
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please review [`docs/roadmap.md`](../docs/roadmap.md) before opening
+        a feature request — the roadmap lists what is in scope and what is
+        explicitly out of scope.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What is the concrete problem this feature would solve? Who is affected?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: What should change? Be specific about files, tools, schema fields, or docs.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+    validations:
+      required: false
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - audit / secret scan
+        - catalog / search
+        - schemas
+        - prompt-to-IR
+        - IR-to-n8n exporter
+        - static n8n validator
+        - repair proposals
+        - learning events
+        - review queue
+        - docs / wiki
+        - CI
+        - new exporter (Dify / LangGraph / Make / Zapier / other)
+        - other
+    validations:
+      required: true
+  - type: checkboxes
+    id: scope_check
+    attributes:
+      label: Scope check
+      options:
+        - label: I have read `docs/roadmap.md` and this feature is in scope, or I am proposing a scope change with rationale.
+          required: true
+        - label: I am not requesting autonomous self-improvement, regulatory certification, or behavioural-validation claims without an actual sandbox.
+          required: true

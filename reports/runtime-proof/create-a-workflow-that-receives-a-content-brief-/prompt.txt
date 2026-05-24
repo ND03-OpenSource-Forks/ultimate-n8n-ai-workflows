@@ -1,0 +1,1 @@
+Create a workflow that receives a content brief, creates a draft task, assigns it to a reviewer, and sends a status update.

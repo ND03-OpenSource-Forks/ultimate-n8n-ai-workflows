@@ -1,0 +1,71 @@
+{
+  "id": "4f08a450-25bd-5249-9824-2ebccaef7a88",
+  "name": "Draft from prompt: Create a workflow that monitors failed payments, updates a f",
+  "description": "Create a workflow that monitors failed payments, updates a finance tracker, and notifies the customer success team.",
+  "frameworkSource": "generated",
+  "goal": "Create a workflow that monitors failed payments, updates a finance tracker, and notifies the customer success team.",
+  "trigger": {
+    "kind": "manual",
+    "config": {}
+  },
+  "steps": [
+    {
+      "id": "trigger",
+      "kind": "source",
+      "name": "Manual Trigger",
+      "frameworkNodeType": "draft-trigger-manual",
+      "params": {},
+      "next": [
+        "step-1"
+      ]
+    },
+    {
+      "id": "step-1",
+      "kind": "http",
+      "name": "Create Record",
+      "frameworkNodeType": "draft-http",
+      "params": {},
+      "next": []
+    }
+  ],
+  "integrations": [
+    "payments"
+  ],
+  "credentialsRequired": [
+    {
+      "name": "payments_credentials",
+      "kind": "apiKey",
+      "service": "payments"
+    }
+  ],
+  "inputs": [
+    {
+      "name": "payload",
+      "type": "object",
+      "required": true,
+      "description": "Draft input payload. Shape not validated."
+    }
+  ],
+  "outputs": [
+    {
+      "name": "result",
+      "type": "object",
+      "description": "Draft output object. Not validated."
+    }
+  ],
+  "risks": [
+    "draft-only",
+    "not-validated",
+    "rule-based-inference"
+  ],
+  "tags": [
+    "category:finance-admin",
+    "prompt-to-ir-mvp",
+    "draft"
+  ],
+  "sourceWorkflowPath": "",
+  "generationStatus": "planned",
+  "validationStatus": "needs-review",
+  "createdAt": "2026-05-24T00:00:00Z",
+  "updatedAt": "2026-05-24T00:00:00Z"
+}

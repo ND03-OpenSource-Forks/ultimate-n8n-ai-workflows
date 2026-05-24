@@ -1,0 +1,126 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://open-workflow-library.dev/schemas/repair-proposal.schema.json",
+  "title": "Repair Proposal",
+  "description": "A human-reviewable proposal to repair a workflow. The repair engine MUST emit these and stop; it MUST NOT silently mutate workflow files. A proposal becomes a change only after a human marks it 'accepted' and the resulting patch is applied.",
+  "type": "object",
+  "required": [
+    "workflowId",
+    "sourcePath",
+    "framework",
+    "detectedIssue",
+    "severity",
+    "diagnosis",
+    "proposedFix",
+    "requiresHumanReview",
+    "status",
+    "createdAt"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "workflowId": {
+      "type": "string",
+      "description": "ID of the workflow the proposal applies to (matches catalog metadata id)."
+    },
+    "sourcePath": {
+      "type": "string",
+      "description": "Path to the workflow file, relative to repository root."
+    },
+    "framework": {
+      "type": "string",
+      "enum": [
+        "n8n",
+        "dify",
+        "langgraph",
+        "node-red",
+        "make",
+        "zapier",
+        "pipedream",
+        "airflow",
+        "temporal",
+        "unknown"
+      ]
+    },
+    "detectedIssue": {
+      "type": "string",
+      "description": "Short identifier of the rule or check that fired (e.g. 'n8n-http-missing-timeout')."
+    },
+    "severity": {
+      "type": "string",
+      "enum": ["low", "medium", "high", "critical"]
+    },
+    "diagnosis": {
+      "type": "string",
+      "description": "Human-readable explanation of what is wrong and why it matters."
+    },
+    "proposedFix": {
+      "type": "string",
+      "description": "Human-readable explanation of the proposed change."
+    },
+    "patchSummary": {
+      "type": "object",
+      "description": "Structured summary of the proposed change. The patch itself may be stored as a unified diff or a JSON patch under `patch`.",
+      "properties": {
+        "format": {
+          "type": "string",
+          "enum": ["unified-diff", "json-patch", "structured"]
+        },
+        "patch": {
+          "type": "string",
+          "description": "Encoded patch content."
+        },
+        "changedFields": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      },
+      "additionalProperties": false
+    },
+    "validationBefore": {
+      "type": "object",
+      "description": "Validation result for the workflow before the proposed fix.",
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": ["unvalidated", "valid", "invalid", "needs-review", "unsupported", "unknown"]
+        },
+        "errors": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      },
+      "additionalProperties": false
+    },
+    "validationAfter": {
+      "type": "object",
+      "description": "Validation result for the workflow after the proposed fix is applied (dry-run).",
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": ["unvalidated", "valid", "invalid", "needs-review", "unsupported", "unknown"]
+        },
+        "errors": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      },
+      "additionalProperties": false
+    },
+    "requiresHumanReview": {
+      "type": "boolean",
+      "description": "MUST be true unless a maintainer has explicitly opted a rule into auto-apply (currently no rule is auto-apply)."
+    },
+    "status": {
+      "type": "string",
+      "enum": ["proposed", "accepted", "rejected", "applied"]
+    },
+    "createdAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "updatedAt": {
+      "type": "string",
+      "format": "date-time"
+    }
+  }
+}

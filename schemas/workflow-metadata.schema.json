@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://open-workflow-library.dev/schemas/workflow-metadata.schema.json",
+  "title": "Workflow Catalog Metadata",
+  "description": "Indexed metadata for a single workflow in the catalog. Produced by the audit tool; consumed by the catalog, the wiki retrieval layer, and the future prompt-to-workflow generator.",
+  "type": "object",
+  "required": ["id", "title", "framework", "sourcePath", "status"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Stable identifier (typically derived from the source path).",
+      "minLength": 1
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "description": {
+      "type": "string"
+    },
+    "framework": {
+      "type": "string",
+      "enum": [
+        "n8n",
+        "dify",
+        "langgraph",
+        "node-red",
+        "make",
+        "zapier",
+        "pipedream",
+        "airflow",
+        "temporal",
+        "unknown"
+      ]
+    },
+    "category": {
+      "type": "string",
+      "description": "Subfolder or logical grouping the workflow belongs to."
+    },
+    "useCase": {
+      "type": "string",
+      "description": "Short, human-readable use-case label."
+    },
+    "integrations": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Detected integrations / node types / service names."
+    },
+    "triggerType": {
+      "type": "string",
+      "enum": ["webhook", "cron", "manual", "event", "interval", "email", "unknown"]
+    },
+    "credentialsRequired": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Symbolic names or detected categories of credentials. Never values."
+    },
+    "hasCodeNode": {
+      "type": "boolean",
+      "description": "Workflow contains an inline-code / function node."
+    },
+    "hasWebhook": {
+      "type": "boolean",
+      "description": "Workflow exposes a webhook endpoint."
+    },
+    "riskLevel": {
+      "type": "string",
+      "enum": ["low", "medium", "high", "unknown"]
+    },
+    "status": {
+      "type": "string",
+      "enum": ["raw", "indexed", "needs-review", "validated", "broken", "repaired", "deprecated"]
+    },
+    "sourcePath": {
+      "type": "string",
+      "description": "Path to the workflow file, relative to repository root."
+    },
+    "testedWith": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Versions / environments the workflow has been confirmed against."
+    },
+    "notes": {
+      "type": "string"
+    }
+  }
+}

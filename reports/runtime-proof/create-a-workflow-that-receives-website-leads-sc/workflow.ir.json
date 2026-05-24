@@ -1,0 +1,97 @@
+{
+  "id": "9e90e9b5-3dc7-5392-9a8f-c7426a823a2b",
+  "name": "Draft from prompt: Create a workflow that receives website leads, scores them, ",
+  "description": "Create a workflow that receives website leads, scores them, saves them to CRM, and alerts Slack.",
+  "frameworkSource": "generated",
+  "goal": "Create a workflow that receives website leads, scores them, saves them to CRM, and alerts Slack.",
+  "trigger": {
+    "kind": "webhook",
+    "config": {}
+  },
+  "steps": [
+    {
+      "id": "trigger",
+      "kind": "source",
+      "name": "Webhook Trigger",
+      "frameworkNodeType": "draft-trigger-webhook",
+      "params": {},
+      "next": [
+        "step-1"
+      ]
+    },
+    {
+      "id": "step-1",
+      "kind": "http",
+      "name": "Store Record",
+      "frameworkNodeType": "draft-http",
+      "params": {},
+      "next": [
+        "step-2"
+      ]
+    },
+    {
+      "id": "step-2",
+      "kind": "http",
+      "name": "Send Notification",
+      "frameworkNodeType": "draft-http",
+      "params": {},
+      "next": [
+        "step-3"
+      ]
+    },
+    {
+      "id": "step-3",
+      "kind": "http",
+      "name": "Create Record",
+      "frameworkNodeType": "draft-http",
+      "params": {},
+      "next": []
+    }
+  ],
+  "integrations": [
+    "slack",
+    "crm"
+  ],
+  "credentialsRequired": [
+    {
+      "name": "slack_credentials",
+      "kind": "apiKey",
+      "service": "slack"
+    },
+    {
+      "name": "crm_credentials",
+      "kind": "apiKey",
+      "service": "crm"
+    }
+  ],
+  "inputs": [
+    {
+      "name": "payload",
+      "type": "object",
+      "required": true,
+      "description": "Draft input payload. Shape not validated."
+    }
+  ],
+  "outputs": [
+    {
+      "name": "result",
+      "type": "object",
+      "description": "Draft output object. Not validated."
+    }
+  ],
+  "risks": [
+    "draft-only",
+    "not-validated",
+    "rule-based-inference"
+  ],
+  "tags": [
+    "category:sales",
+    "prompt-to-ir-mvp",
+    "draft"
+  ],
+  "sourceWorkflowPath": "",
+  "generationStatus": "planned",
+  "validationStatus": "needs-review",
+  "createdAt": "2026-05-24T00:00:00Z",
+  "updatedAt": "2026-05-24T00:00:00Z"
+}

@@ -1,0 +1,34 @@
+{
+  "generatedAt": "2026-05-24T00:48:38Z",
+  "schema": "schemas/repair-proposal.schema.json",
+  "slug": "create-a-workflow-that-checks-support-tickets-ev",
+  "total": 1,
+  "proposals": [
+    {
+      "workflowId": "d3ef2e09-5490-5795-8dd4-1512df8df6d0",
+      "sourcePath": "reports/runtime-proof/create-a-workflow-that-checks-support-tickets-ev/workflow.n8n.json",
+      "framework": "n8n",
+      "detectedIssue": "n8n-code-node-review",
+      "severity": "medium",
+      "diagnosis": "Workflow contains code nodes; these need explicit human review. (raw: workflow contains 1 code node(s); flagged for review)",
+      "proposedFix": "Reviewer: confirm each code node is necessary, cap input size, log enough to debug, and avoid putting secrets in jsCode.",
+      "patchSummary": {
+        "format": "structured",
+        "patch": "",
+        "changedFields": []
+      },
+      "validationBefore": {
+        "status": "needs-review",
+        "errors": []
+      },
+      "validationAfter": {
+        "status": "unvalidated",
+        "errors": []
+      },
+      "requiresHumanReview": true,
+      "status": "proposed",
+      "createdAt": "2026-05-24T00:48:38Z",
+      "updatedAt": "2026-05-24T00:48:38Z"
+    }
+  ]
+}

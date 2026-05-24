@@ -1,0 +1,82 @@
+{
+  "mode": "APPLY",
+  "totalReplacements": {
+    "bearer-token": 5,
+    "jwt-like": 2,
+    "google-api-key": 4
+  },
+  "modifiedFiles": [
+    {
+      "path": "automation/1756_Code_HTTP_Automation_Webhook.json",
+      "categoriesReplaced": {
+        "bearer-token": 1
+      }
+    },
+    {
+      "path": "automation/1862_Code_Respondtowebhook_Automation_Webhook.json",
+      "categoriesReplaced": {
+        "jwt-like": 1
+      }
+    },
+    {
+      "path": "automation/1895_Gitlab_Code_Automation_Webhook.json",
+      "categoriesReplaced": {
+        "bearer-token": 1
+      }
+    },
+    {
+      "path": "automation/1964_HTTP_Aggregate_Automation_Webhook.json",
+      "categoriesReplaced": {
+        "bearer-token": 1
+      }
+    },
+    {
+      "path": "automation/1986_Stickynote_Jira_Create_Webhook.json",
+      "categoriesReplaced": {
+        "jwt-like": 1
+      }
+    },
+    {
+      "path": "workflows/ai-agents/0156_HTTP_Awsrekognition_Automation_Webhook.json",
+      "categoriesReplaced": {
+        "google-api-key": 1
+      }
+    },
+    {
+      "path": "workflows/ai-agents/0742_Telegram_Splitout_Create_Webhook.json",
+      "categoriesReplaced": {
+        "google-api-key": 1
+      }
+    },
+    {
+      "path": "workflows/ai-agents/0858_Wait_Schedule_Update_Scheduled.json",
+      "categoriesReplaced": {
+        "bearer-token": 1
+      }
+    },
+    {
+      "path": "workflows/ai-agents/0863_Code_Schedule_Import_Webhook.json",
+      "categoriesReplaced": {
+        "bearer-token": 1
+      }
+    },
+    {
+      "path": "workflows/ai-agents/data-integration/1401-collect-and-label-images-and-send-to-google-sheets/workflow.json",
+      "categoriesReplaced": {
+        "google-api-key": 1
+      }
+    },
+    {
+      "path": "workflows/data-integration/1401-collect-and-label-images-and-send-to-google-sheets/workflow.json",
+      "categoriesReplaced": {
+        "google-api-key": 1
+      }
+    }
+  ],
+  "skippedFiles": [
+    {
+      "path": "workflows/ai-agents/0924_Code_Respondtowebhook_Process_Webhook.json",
+      "skippedReason": "no matches"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+name: Audit & Quality Gates
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    name: audit + validate + unify
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Show Python version
+        run: python --version
+
+      - name: Audit workflows (catalog + secret scan)
+        run: python tools/audit_workflows.py
+
+      - name: Fail if secret findings detected
+        run: |
+          python - <<'PY'
+          import json, sys, pathlib
+          p = pathlib.Path("reports/workflow-audit.json")
+          if not p.exists():
+              print("audit report missing", file=sys.stderr)
+              sys.exit(1)
+          doc = json.loads(p.read_text(encoding="utf-8"))
+          findings = doc.get("summary", {}).get("possibleSecretFindings", 0)
+          invalid = doc.get("summary", {}).get("invalidJsonFiles", 0)
+          print(f"possibleSecretFindings={findings} invalidJsonFiles={invalid}")
+          if findings > 0:
+              print("FAIL: possibleSecretFindings > 0", file=sys.stderr)
+              sys.exit(1)
+          if invalid > 0:
+              print("FAIL: invalidJsonFiles > 0", file=sys.stderr)
+              sys.exit(1)
+          PY
+
+      - name: Validate generated expansion pack
+        run: python tools/validate_generated_pack.py
+
+      - name: Build unified catalog
+        run: python tools/build_unified_catalog.py
+
+      - name: Validate schemas + catalogs + IR
+        run: python tools/validate_schemas.py
+
+      - name: Prompt-to-n8n smoke (runtime proof V1, does not require existing outputs)
+        run: |
+          python tools/prompt_to_n8n.py "Create a workflow that receives website leads, scores them, saves qualified leads to CRM, and alerts Slack." || exit 1
+
+      - name: Validate any runtime-proof n8n workflows (graceful if none present)
+        run: |
+          python - <<'PY'
+          import json, sys, pathlib, subprocess
+          root = pathlib.Path("reports/runtime-proof")
+          if not root.exists():
+              print("no runtime-proof outputs present; skipping")
+              sys.exit(0)
+          fails = 0
+          checked = 0
+          for d in sorted(p for p in root.iterdir() if p.is_dir()):
+              wf = d / "workflow.n8n.json"
+              if not wf.exists():
+                  continue
+              checked += 1
+              rc = subprocess.run(
+                  ["python", "tools/validate_n8n_workflow.py", str(wf)],
+                  check=False,
+              ).returncode
+              if rc != 0:
+                  fails += 1
+                  print(f"FAIL: {wf}", file=sys.stderr)
+          print(f"runtime-proof validation: checked={checked} fails={fails}")
+          sys.exit(1 if fails else 0)
+          PY
+
+      - name: Build human review queue (does not fail on pending items)
+        run: python tools/build_review_queue.py
+
+      - name: Public claims audit (fails on risky overclaiming language)
+        run: python tools/audit_public_claims.py
+
+      - name: Upload reports as artefacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: audit-reports
+          path: |
+            reports/workflow-audit.json
+            reports/workflow-audit.md
+            reports/expansion-pack-v0.json
+            reports/expansion-pack-v0.md
+            reports/unified-catalog-report.json
+            reports/unified-catalog-report.md
+            reports/schema-validation.json
+            reports/schema-validation.md
+            reports/review-queue.json
+            reports/review-queue.md
+            reports/runtime-proof/**/validation.json
+            reports/runtime-proof/**/validation.md
+            reports/runtime-proof/**/README.md
+            reports/public-claims-audit.json
+            reports/public-claims-audit.md
+          if-no-files-found: warn
